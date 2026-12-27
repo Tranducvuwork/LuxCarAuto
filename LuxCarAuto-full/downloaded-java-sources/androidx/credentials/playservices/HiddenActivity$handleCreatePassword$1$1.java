@@ -1,0 +1,40 @@
+package androidx.credentials.playservices;
+
+import android.content.IntentSender;
+import android.os.ResultReceiver;
+import androidx.credentials.playservices.controllers.CredentialProviderBaseController;
+import defpackage.a94;
+import defpackage.cd3;
+import defpackage.ru1;
+import defpackage.yd1;
+
+/* JADX INFO: loaded from: classes.dex */
+final class HiddenActivity$handleCreatePassword$1$1 extends ru1 implements yd1 {
+    final /* synthetic */ int $requestCode;
+    final /* synthetic */ HiddenActivity this$0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public HiddenActivity$handleCreatePassword$1$1(HiddenActivity hiddenActivity, int i) {
+        super(1);
+        this.this$0 = hiddenActivity;
+        this.$requestCode = i;
+    }
+
+    public final void invoke(cd3 cd3Var) {
+        try {
+            this.this$0.mWaitingForActivityResult = true;
+            this.this$0.startIntentSenderForResult(cd3Var.a.getIntentSender(), this.$requestCode, null, 0, 0, 0, null);
+        } catch (IntentSender.SendIntentException e) {
+            HiddenActivity hiddenActivity = this.this$0;
+            ResultReceiver resultReceiver = hiddenActivity.resultReceiver;
+            resultReceiver.getClass();
+            hiddenActivity.setupFailure(resultReceiver, CredentialProviderBaseController.CREATE_UNKNOWN, "During save password, found UI intent sender failure: " + e.getMessage());
+        }
+    }
+
+    @Override // defpackage.yd1
+    public /* bridge */ /* synthetic */ Object invoke(Object obj) {
+        invoke((cd3) obj);
+        return a94.a;
+    }
+}

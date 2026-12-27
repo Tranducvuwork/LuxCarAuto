@@ -1,0 +1,53 @@
+{
+ "id": "neon",
+ "version": 1,
+ "order": 50,
+ "name": {
+  "vi": "Đại lộ Neon",
+  "en": "Neon Boulevard"
+ },
+ "tagline": {
+  "vi": "Viền neon dày, chữ hẹp, lưới hoàng hôn",
+  "en": "Thick neon rims, condensed type, sunset grid"
+ },
+ "dark": {
+  "accent": "#FF4FD8",
+  "bg": [
+   "#0B0420",
+   "#2A0B3D"
+  ],
+  "panel": "#CC120A24",
+  "panelHigh": "#E61C1036",
+  "text": "#FFF0FB",
+  "textDim": "#B9A3C8",
+  "dock": "#E60A0616",
+  "cell": "#14FFFFFF",
+  "gridGlass": "#24FFFFFF",
+  "gridRim": "#1FFFFFFF",
+  "overlay": "#E6000000",
+  "menu": "#E61C1036",
+  "hairline": "#26FFFFFF",
+  "key": "#1FFFFFFF",
+  "ghost": "#33FFFFFF",
+  "scene": {
+   "kind": "synthwave",
+   "colors": [
+    "#FF3D7F",
+    "#FFD23F",
+    "#000000",
+    "#14062B",
+    "#FF4FD8"
+   ],
+   "speed": 1,
+   "density": 1
+  },
+  "rim": "#40FF4FD8",
+  "style": {
+   "radius": 14,
+   "corners": "round",
+   "font": "condensed",
+   "icons": "circle",
+   "rimWidth": 2
+  }
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "halong",
+ "version": 1,
+ "order": 60,
+ "name": {
+  "vi": "Vịnh Hạ Long",
+  "en": "Ha Long Bay"
+ },
+ "tagline": {
+  "vi": "Phong cảnh ngày/đêm, chữ đậm, ô bo rộng",
+  "en": "Day & night scenery, heavy type, wide rounded panes"
+ },
+ "dark": {
+  "accent": "#F5B84B",
+  "bg": [
+   "#0A1430",
+   "#1C2A4A"
+  ],
+  "panel": "#CC0A1420",
+  "panelHigh": "#E6122030",
+  "text": "#F2F4F8",
+  "textDim": "#A3ACBB",
+  "dock": "#E6060C14",
+  "cell": "#14FFFFFF",
+  "gridGlass": "#24FFFFFF",
+  "gridRim": "#1FFFFFFF",
+  "overlay": "#E6000000",
+  "menu": "#E6122030",
+  "hairline": "#26FFFFFF",
+  "key": "#1FFFFFFF",
+  "ghost": "#33FFFFFF",
+  "scene": {
+   "kind": "karst",
+   "colors": [
+    "#F5E6B8",
+    "#3A5580",
+    "#22385E",
+    "#0C1A33",
+    "#EA580C"
+   ],
+   "speed": 1,
+   "density": 1
+  },
+  "rim": "#33F5B84B",
+  "style": {
+   "radius": 28,
+   "corners": "round",
+   "font": "black",
+   "icons": "system",
+   "rimWidth": 1
+  }
+ },
+ "light": {
+  "accent": "#C2410C",
+  "bg": [
+   "#F8D9A8",
+   "#BFE3E8"
+  ],
+  "panel": "#D9FFFFFF",
+  "panelHigh": "#F2FFFFFF",
+  "text": "#14171C",
+  "textDim": "#5B6472",
+  "dock": "#E6F2F5F4",
+  "cell": "#0F000000",
+  "gridGlass": "#14000000",
+  "gridRim": "#1F000000",
+  "overlay": "#E6FFFFFF",
+  "menu": "#F2FFFFFF",
+  "hairline": "#1F000000",
+  "key": "#14000000",
+  "ghost": "#29000000",
+  "scene": {
+   "kind": "karst",
+   "colors": [
+    "#FFE3A3",
+    "#8FB3A8",
+    "#4E7A6C",
+    "#7FB6BC",
+    "#B91C1C"
+   ],
+   "speed": 1,
+   "density": 1
+  },
+  "style": {
+   "radius": 28,
+   "corners": "round",
+   "font": "black",
+   "icons": "system",
+   "rimWidth": 1
+  }
+ }
+}

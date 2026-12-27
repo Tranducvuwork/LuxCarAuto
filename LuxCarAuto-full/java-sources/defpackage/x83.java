@@ -1,0 +1,15 @@
+package defpackage;
+
+/* JADX INFO: loaded from: classes.dex */
+public abstract /* synthetic */ class x83 {
+    public static final /* synthetic */ int[] a;
+
+    static {
+        int[] iArr = new int[s83.values().length];
+        try {
+            iArr[2] = 1;
+        } catch (NoSuchFieldError unused) {
+        }
+        a = iArr;
+    }
+}

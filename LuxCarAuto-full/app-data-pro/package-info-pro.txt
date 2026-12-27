@@ -1,0 +1,5 @@
+    versionCode=10351 minSdk=26 targetSdk=37
+    versionName=1.0.351
+    lastUpdateTime=2026-12-26 17:39:15
+      firstInstallTime=2026-12-26 17:38:46
+      firstInstallTime=2026-12-26 17:38:46

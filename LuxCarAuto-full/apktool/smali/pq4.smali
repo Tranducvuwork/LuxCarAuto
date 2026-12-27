@@ -1,0 +1,169 @@
+.class public final synthetic Lpq4;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lwp2;
+
+
+# instance fields
+.field public final synthetic a:B
+
+.field public final synthetic b:Lds6;
+
+.field public final synthetic c:Lwp2;
+
+.field public final synthetic d:Lam1;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lds6;Lam1;Lwp2;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    iput-byte v0, p0, Lpq4;->a:B
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lpq4;->b:Lds6;
+
+    iput-object p2, p0, Lpq4;->d:Lam1;
+
+    iput-object p3, p0, Lpq4;->c:Lwp2;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lds6;Lwp2;Lam1;)V
+    .locals 1
+
+    .line 13
+    const/4 v0, 0x1
+
+    iput-byte v0, p0, Lpq4;->a:B
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lpq4;->b:Lds6;
+
+    iput-object p2, p0, Lpq4;->c:Lwp2;
+
+    iput-object p3, p0, Lpq4;->d:Lam1;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 7
+
+    iget-byte v0, p0, Lpq4;->a:B
+
+    sget-object v1, Lvq7;->a:Lvq7;
+
+    const/4 v2, 0x0
+
+    iget-object v3, p0, Lpq4;->d:Lam1;
+
+    iget-object v4, p0, Lpq4;->c:Lwp2;
+
+    iget-object p0, p0, Lpq4;->b:Lds6;
+
+    const/4 v5, 0x3
+
+    packed-switch v0, :pswitch_data_0
+
+    iget-object v0, p0, Lds6;->d:Lcg;
+
+    iget-object v0, v0, Lcg;->g:Lgf5;
+
+    invoke-virtual {v0}, Lgf5;->getValue()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Les6;
+
+    invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
+
+    move-result v0
+
+    const/4 v6, 0x1
+
+    if-eq v0, v6, :cond_1
+
+    const/4 v4, 0x2
+
+    if-eq v0, v4, :cond_0
+
+    new-instance v0, Luq4;
+
+    const/4 v4, 0x5
+
+    invoke-direct {v0, p0, v2, v4}, Luq4;-><init>(Lds6;Lnk1;B)V
+
+    invoke-static {v3, v2, v2, v0, v5}, Ljl8;->d(Lam1;Lu0;Ldm1;Lmq2;I)Lq37;
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v0, Luq4;
+
+    const/4 v4, 0x4
+
+    invoke-direct {v0, p0, v2, v4}, Luq4;-><init>(Lds6;Lnk1;B)V
+
+    invoke-static {v3, v2, v2, v0, v5}, Ljl8;->d(Lam1;Lu0;Ldm1;Lmq2;I)Lq37;
+
+    goto :goto_0
+
+    :cond_1
+    invoke-interface {v4}, Lwp2;->invoke()Ljava/lang/Object;
+
+    :goto_0
+    return-object v1
+
+    :pswitch_0
+    iget-object v0, p0, Lds6;->d:Lcg;
+
+    iget-object v0, v0, Lcg;->d:Lyp2;
+
+    sget-object v6, Les6;->a:Les6;
+
+    invoke-interface {v0, v6}, Lyp2;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/lang/Boolean;
+
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    new-instance v0, Luq4;
+
+    invoke-direct {v0, p0, v2, v5}, Luq4;-><init>(Lds6;Lnk1;B)V
+
+    invoke-static {v3, v2, v2, v0, v5}, Ljl8;->d(Lam1;Lu0;Ldm1;Lmq2;I)Lq37;
+
+    move-result-object v0
+
+    new-instance v2, Lrq4;
+
+    const/4 v3, 0x0
+
+    invoke-direct {v2, p0, v4, v3}, Lrq4;-><init>(Lds6;Lwp2;B)V
+
+    invoke-virtual {v0, v2}, Ldf3;->u(Lyp2;)Le12;
+
+    :cond_2
+    return-object v1
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

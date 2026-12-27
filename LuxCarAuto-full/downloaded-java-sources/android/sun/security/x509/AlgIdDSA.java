@@ -1,0 +1,114 @@
+package android.sun.security.x509;
+
+import android.sun.security.util.Debug;
+import android.sun.security.util.DerOutputStream;
+import android.sun.security.util.DerValue;
+import defpackage.b;
+import defpackage.xe2;
+import java.io.IOException;
+import java.math.BigInteger;
+import java.security.ProviderException;
+import java.security.interfaces.DSAParams;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class AlgIdDSA extends AlgorithmId implements DSAParams {
+    private static final long serialVersionUID = 3437177836797504046L;
+    private BigInteger g;
+    private BigInteger p;
+    private BigInteger q;
+
+    public AlgIdDSA(BigInteger bigInteger, BigInteger bigInteger2, BigInteger bigInteger3) {
+        super(AlgorithmId.DSA_oid);
+        if (bigInteger == null && bigInteger2 == null && bigInteger3 == null) {
+            return;
+        }
+        if (bigInteger == null || bigInteger2 == null || bigInteger3 == null) {
+            throw new ProviderException("Invalid parameters for DSS/DSA Algorithm ID");
+        }
+        try {
+            this.p = bigInteger;
+            this.q = bigInteger2;
+            this.g = bigInteger3;
+            initializeParams();
+        } catch (IOException unused) {
+            throw new ProviderException("Construct DSS/DSA Algorithm ID");
+        }
+    }
+
+    private void initializeParams() throws IOException {
+        DerOutputStream derOutputStream = new DerOutputStream();
+        derOutputStream.putInteger(this.p);
+        derOutputStream.putInteger(this.q);
+        derOutputStream.putInteger(this.g);
+        this.params = new DerValue((byte) 48, derOutputStream.toByteArray());
+    }
+
+    @Override // android.sun.security.x509.AlgorithmId
+    public void decodeParams() throws IOException {
+        DerValue derValue = this.params;
+        if (derValue == null) {
+            xe2.r("DSA alg params are null");
+            return;
+        }
+        if (derValue.tag != 48) {
+            xe2.r("DSA alg parsing error");
+            return;
+        }
+        derValue.data.reset();
+        this.p = this.params.data.getBigInteger();
+        this.q = this.params.data.getBigInteger();
+        this.g = this.params.data.getBigInteger();
+        if (this.params.data.available() == 0) {
+            return;
+        }
+        b.d(this.params.data.available(), "AlgIdDSA params, extra=");
+    }
+
+    @Override // java.security.interfaces.DSAParams
+    public BigInteger getG() {
+        return this.g;
+    }
+
+    @Override // android.sun.security.x509.AlgorithmId
+    public String getName() {
+        return "DSA";
+    }
+
+    @Override // java.security.interfaces.DSAParams
+    public BigInteger getP() {
+        return this.p;
+    }
+
+    @Override // java.security.interfaces.DSAParams
+    public BigInteger getQ() {
+        return this.q;
+    }
+
+    @Override // android.sun.security.x509.AlgorithmId
+    public String paramsToString() {
+        if (this.params == null) {
+            return " null\n";
+        }
+        return "\n    p:\n" + Debug.toHexString(this.p) + "\n    q:\n" + Debug.toHexString(this.q) + "\n    g:\n" + Debug.toHexString(this.g) + "\n";
+    }
+
+    @Override // android.sun.security.x509.AlgorithmId
+    public String toString() {
+        return paramsToString();
+    }
+
+    public AlgIdDSA(DerValue derValue) {
+        super(derValue.getOID());
+    }
+
+    public AlgIdDSA(byte[] bArr) {
+        super(new DerValue(bArr).getOID());
+    }
+
+    public AlgIdDSA(byte[] bArr, byte[] bArr2, byte[] bArr3) {
+        this(new BigInteger(1, bArr), new BigInteger(1, bArr2), new BigInteger(1, bArr3));
+    }
+
+    public AlgIdDSA() {
+    }
+}

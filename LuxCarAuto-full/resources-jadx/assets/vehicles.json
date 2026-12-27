@@ -1,0 +1,15 @@
+{
+  "_comment": "Rules LUXCAR ships for head units known to need them, same format as the user's vehicles.json (docs/vehicles.md). A user rule for the same head unit wins, field by field.",
+  "rules": [
+    {
+      "_comment": "VW Play (Visteon MIB Regio), e.g. the 2023 VW Polo GTS (#166): answers a SETUP on the microphone channel with 'unexpected message', then shows no video (#162).",
+      "match": { "make": "Volkswagen", "name": "MIB Regio" },
+      "apply": { "micSetup": false }
+    },
+    {
+      "_comment": "VinFast VF e34: offers 1920x1080@60 but stays on its 'starting Android Auto' screen with some phones' 1080p60 stream (HONOR ALI-NX1, qti encoder, H.264 level 4.2); 720p shows.",
+      "match": { "name": "VFe34" },
+      "apply": { "maxHeight": 720 }
+    }
+  ]
+}

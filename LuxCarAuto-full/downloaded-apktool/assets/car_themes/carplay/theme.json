@@ -1,0 +1,95 @@
+{
+ "id": "carplay",
+ "version": 2,
+ "order": 10,
+ "name": {
+  "vi": "Kính lỏng",
+  "en": "Liquid Glass"
+ },
+ "tagline": {
+  "vi": "Kiểu CarPlay: thanh bên dọc bên trái, icon bo kiểu iOS, thẻ kính mờ viền sáng, nền dải cong",
+  "en": "CarPlay-style: left sidebar, iOS-shaped icons, frosted cards with bright rims, curved-band wallpaper"
+ },
+ "dark": {
+  "accent": "#0A84FF",
+  "bg": [
+   "#141B2E",
+   "#2A3858"
+  ],
+  "panel": "#B3242A38",
+  "panelHigh": "#CC323A4C",
+  "text": "#FFFFFF",
+  "textDim": "#B3EBEBF5",
+  "dock": "#A61C2233",
+  "cell": "#14FFFFFF",
+  "gridGlass": "#1FFFFFFF",
+  "gridRim": "#26FFFFFF",
+  "overlay": "#D9141418",
+  "menu": "#E62A2A30",
+  "hairline": "#26FFFFFF",
+  "key": "#24FFFFFF",
+  "ghost": "#4DFFFFFF",
+  "scene": {
+   "kind": "glass",
+   "colors": [
+    "#2F4774",
+    "#4A64A0",
+    "#6A86C4",
+    "#93ABDD"
+   ],
+   "speed": 0.6,
+   "density": 1
+  },
+  "style": {
+   "radius": 26,
+   "corners": "smooth",
+   "font": "medium",
+   "icons": "squircle",
+   "glass": true,
+   "rimWidth": 1,
+   "dock": "left",
+   "bareIcons": true
+  }
+ },
+ "light": {
+  "accent": "#007AFF",
+  "bg": [
+   "#B9AFA4",
+   "#E9E3DC"
+  ],
+  "panel": "#E6F7F5F2",
+  "panelHigh": "#F2FFFFFF",
+  "text": "#1C1C1E",
+  "textDim": "#993C3C43",
+  "dock": "#D9F4F1EC",
+  "cell": "#0D000000",
+  "gridGlass": "#14000000",
+  "gridRim": "#1A000000",
+  "overlay": "#E6F2F2F7",
+  "menu": "#F2FFFFFF",
+  "hairline": "#1A000000",
+  "key": "#12000000",
+  "ghost": "#2E000000",
+  "scene": {
+   "kind": "glass",
+   "colors": [
+    "#FFFFFF",
+    "#DCD2C6",
+    "#F3EEE8",
+    "#C8BDB0"
+   ],
+   "speed": 0.5,
+   "density": 1
+  },
+  "style": {
+   "radius": 26,
+   "corners": "smooth",
+   "font": "medium",
+   "icons": "squircle",
+   "glass": true,
+   "rimWidth": 1,
+   "dock": "left",
+   "bareIcons": true
+  }
+ }
+}

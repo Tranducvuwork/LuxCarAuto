@@ -1,0 +1,32 @@
+package defpackage;
+
+/* JADX INFO: loaded from: classes.dex */
+public final /* synthetic */ class pg4 implements ng4 {
+    public final /* synthetic */ byte a;
+    public final /* synthetic */ qg4 b;
+    public final /* synthetic */ int c;
+    public final /* synthetic */ int d;
+
+    public /* synthetic */ pg4(qg4 qg4Var, int i, int i2, byte b) {
+        this.a = b;
+        this.b = qg4Var;
+        this.c = i;
+        this.d = i2;
+    }
+
+    @Override // defpackage.ng4
+    public final void b(g43 g43Var, int i) {
+        byte b = this.a;
+        int i2 = this.d;
+        int i3 = this.c;
+        qg4 qg4Var = this.b;
+        switch (b) {
+            case 0:
+                g43Var.T(qg4Var.a.c, i, i3, i2);
+                break;
+            default:
+                g43Var.T(qg4Var.a.c, i, i3, i2);
+                break;
+        }
+    }
+}

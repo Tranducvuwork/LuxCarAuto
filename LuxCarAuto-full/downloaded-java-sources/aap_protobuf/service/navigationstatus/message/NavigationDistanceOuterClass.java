@@ -1,0 +1,457 @@
+package aap_protobuf.service.navigationstatus.message;
+
+import defpackage.cv2;
+import defpackage.d61;
+import defpackage.h60;
+import defpackage.kh0;
+import defpackage.oq1;
+import defpackage.pq1;
+import defpackage.qq1;
+import defpackage.sf1;
+import defpackage.te2;
+import defpackage.ue2;
+import defpackage.uf1;
+import defpackage.yf1;
+import defpackage.zf1;
+import java.io.InputStream;
+import java.nio.ByteBuffer;
+import java.util.Objects;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class NavigationDistanceOuterClass {
+
+    /* JADX INFO: renamed from: aap_protobuf.service.navigationstatus.message.NavigationDistanceOuterClass$1, reason: invalid class name */
+    static /* synthetic */ class AnonymousClass1 {
+        static final /* synthetic */ int[] $SwitchMap$com$google$protobuf$GeneratedMessageLite$MethodToInvoke;
+
+        static {
+            int[] iArr = new int[yf1.values().length];
+            $SwitchMap$com$google$protobuf$GeneratedMessageLite$MethodToInvoke = iArr;
+            try {
+                iArr[3] = 1;
+            } catch (NoSuchFieldError unused) {
+            }
+            try {
+                $SwitchMap$com$google$protobuf$GeneratedMessageLite$MethodToInvoke[4] = 2;
+            } catch (NoSuchFieldError unused2) {
+            }
+            try {
+                $SwitchMap$com$google$protobuf$GeneratedMessageLite$MethodToInvoke[2] = 3;
+            } catch (NoSuchFieldError unused3) {
+            }
+            try {
+                $SwitchMap$com$google$protobuf$GeneratedMessageLite$MethodToInvoke[5] = 4;
+            } catch (NoSuchFieldError unused4) {
+            }
+            try {
+                $SwitchMap$com$google$protobuf$GeneratedMessageLite$MethodToInvoke[6] = 5;
+            } catch (NoSuchFieldError unused5) {
+            }
+            try {
+                $SwitchMap$com$google$protobuf$GeneratedMessageLite$MethodToInvoke[0] = 6;
+            } catch (NoSuchFieldError unused6) {
+            }
+            try {
+                $SwitchMap$com$google$protobuf$GeneratedMessageLite$MethodToInvoke[1] = 7;
+            } catch (NoSuchFieldError unused7) {
+            }
+        }
+    }
+
+    public interface NavigationDistanceOrBuilder extends ue2 {
+        @Override // defpackage.ue2
+        /* synthetic */ te2 getDefaultInstanceForType();
+
+        NavigationDistance.DistanceUnits getDisplayUnits();
+
+        String getDisplayValue();
+
+        h60 getDisplayValueBytes();
+
+        int getMeters();
+
+        boolean hasDisplayUnits();
+
+        boolean hasDisplayValue();
+
+        boolean hasMeters();
+
+        /* synthetic */ boolean isInitialized();
+    }
+
+    private NavigationDistanceOuterClass() {
+    }
+
+    public static void registerAllExtensions(d61 d61Var) {
+    }
+
+    public static final class NavigationDistance extends zf1 implements NavigationDistanceOrBuilder {
+        private static final NavigationDistance DEFAULT_INSTANCE;
+        public static final int DISPLAY_UNITS_FIELD_NUMBER = 3;
+        public static final int DISPLAY_VALUE_FIELD_NUMBER = 2;
+        public static final int METERS_FIELD_NUMBER = 1;
+        private static volatile cv2 PARSER;
+        private int bitField0_;
+        private int displayUnits_;
+        private String displayValue_ = "";
+        private int meters_;
+
+        static {
+            NavigationDistance navigationDistance = new NavigationDistance();
+            DEFAULT_INSTANCE = navigationDistance;
+            zf1.registerDefaultInstance(NavigationDistance.class, navigationDistance);
+        }
+
+        private NavigationDistance() {
+        }
+
+        /* JADX INFO: Access modifiers changed from: private */
+        public void clearDisplayUnits() {
+            this.bitField0_ &= -5;
+            this.displayUnits_ = 0;
+        }
+
+        /* JADX INFO: Access modifiers changed from: private */
+        public void clearDisplayValue() {
+            this.bitField0_ &= -3;
+            this.displayValue_ = getDefaultInstance().getDisplayValue();
+        }
+
+        /* JADX INFO: Access modifiers changed from: private */
+        public void clearMeters() {
+            this.bitField0_ &= -2;
+            this.meters_ = 0;
+        }
+
+        public static NavigationDistance getDefaultInstance() {
+            return DEFAULT_INSTANCE;
+        }
+
+        public static Builder newBuilder() {
+            return (Builder) DEFAULT_INSTANCE.createBuilder();
+        }
+
+        public static NavigationDistance parseDelimitedFrom(InputStream inputStream) {
+            return (NavigationDistance) zf1.parseDelimitedFrom(DEFAULT_INSTANCE, inputStream);
+        }
+
+        public static NavigationDistance parseFrom(ByteBuffer byteBuffer) {
+            return (NavigationDistance) zf1.parseFrom(DEFAULT_INSTANCE, byteBuffer);
+        }
+
+        public static cv2 parser() {
+            return DEFAULT_INSTANCE.getParserForType();
+        }
+
+        /* JADX INFO: Access modifiers changed from: private */
+        public void setDisplayUnits(DistanceUnits distanceUnits) {
+            this.displayUnits_ = distanceUnits.getNumber();
+            this.bitField0_ |= 4;
+        }
+
+        /* JADX INFO: Access modifiers changed from: private */
+        public void setDisplayValue(String str) {
+            Objects.requireNonNull(str);
+            this.bitField0_ |= 2;
+            this.displayValue_ = str;
+        }
+
+        /* JADX INFO: Access modifiers changed from: private */
+        public void setDisplayValueBytes(h60 h60Var) {
+            this.displayValue_ = h60Var.u();
+            this.bitField0_ |= 2;
+        }
+
+        /* JADX INFO: Access modifiers changed from: private */
+        public void setMeters(int i) {
+            this.bitField0_ |= 1;
+            this.meters_ = i;
+        }
+
+        @Override // defpackage.zf1
+        public final Object dynamicMethod(yf1 yf1Var, Object obj, Object obj2) {
+            cv2 uf1Var;
+            int iOrdinal = yf1Var.ordinal();
+            if (iOrdinal == 0) {
+                return (byte) 1;
+            }
+            if (iOrdinal == 2) {
+                return zf1.newMessageInfo(DEFAULT_INSTANCE, "\u0001\u0003\u0000\u0001\u0001\u0003\u0003\u0000\u0000\u0000\u0001င\u0000\u0002ဈ\u0001\u0003᠌\u0002", new Object[]{"bitField0_", "meters_", "displayValue_", "displayUnits_", DistanceUnits.internalGetVerifier()});
+            }
+            if (iOrdinal == 3) {
+                return new NavigationDistance();
+            }
+            if (iOrdinal == 4) {
+                return new Builder(0);
+            }
+            if (iOrdinal == 5) {
+                return DEFAULT_INSTANCE;
+            }
+            if (iOrdinal != 6) {
+                throw null;
+            }
+            cv2 cv2Var = PARSER;
+            if (cv2Var != null) {
+                return cv2Var;
+            }
+            synchronized (NavigationDistance.class) {
+                uf1Var = PARSER;
+                if (uf1Var == null) {
+                    uf1Var = new uf1(DEFAULT_INSTANCE);
+                    PARSER = uf1Var;
+                }
+            }
+            return uf1Var;
+        }
+
+        @Override // aap_protobuf.service.navigationstatus.message.NavigationDistanceOuterClass.NavigationDistanceOrBuilder
+        public DistanceUnits getDisplayUnits() {
+            DistanceUnits distanceUnitsForNumber = DistanceUnits.forNumber(this.displayUnits_);
+            return distanceUnitsForNumber == null ? DistanceUnits.UNKNOWN_DISTANCE_UNIT : distanceUnitsForNumber;
+        }
+
+        @Override // aap_protobuf.service.navigationstatus.message.NavigationDistanceOuterClass.NavigationDistanceOrBuilder
+        public String getDisplayValue() {
+            return this.displayValue_;
+        }
+
+        @Override // aap_protobuf.service.navigationstatus.message.NavigationDistanceOuterClass.NavigationDistanceOrBuilder
+        public h60 getDisplayValueBytes() {
+            return h60.i(this.displayValue_);
+        }
+
+        @Override // aap_protobuf.service.navigationstatus.message.NavigationDistanceOuterClass.NavigationDistanceOrBuilder
+        public int getMeters() {
+            return this.meters_;
+        }
+
+        @Override // aap_protobuf.service.navigationstatus.message.NavigationDistanceOuterClass.NavigationDistanceOrBuilder
+        public boolean hasDisplayUnits() {
+            return (this.bitField0_ & 4) != 0;
+        }
+
+        @Override // aap_protobuf.service.navigationstatus.message.NavigationDistanceOuterClass.NavigationDistanceOrBuilder
+        public boolean hasDisplayValue() {
+            return (this.bitField0_ & 2) != 0;
+        }
+
+        @Override // aap_protobuf.service.navigationstatus.message.NavigationDistanceOuterClass.NavigationDistanceOrBuilder
+        public boolean hasMeters() {
+            return (this.bitField0_ & 1) != 0;
+        }
+
+        public static final class Builder extends sf1 implements NavigationDistanceOrBuilder {
+            private Builder() {
+                super(NavigationDistance.DEFAULT_INSTANCE);
+            }
+
+            public Builder clearDisplayUnits() {
+                copyOnWrite();
+                ((NavigationDistance) this.instance).clearDisplayUnits();
+                return this;
+            }
+
+            public Builder clearDisplayValue() {
+                copyOnWrite();
+                ((NavigationDistance) this.instance).clearDisplayValue();
+                return this;
+            }
+
+            public Builder clearMeters() {
+                copyOnWrite();
+                ((NavigationDistance) this.instance).clearMeters();
+                return this;
+            }
+
+            @Override // aap_protobuf.service.navigationstatus.message.NavigationDistanceOuterClass.NavigationDistanceOrBuilder
+            public DistanceUnits getDisplayUnits() {
+                return ((NavigationDistance) this.instance).getDisplayUnits();
+            }
+
+            @Override // aap_protobuf.service.navigationstatus.message.NavigationDistanceOuterClass.NavigationDistanceOrBuilder
+            public String getDisplayValue() {
+                return ((NavigationDistance) this.instance).getDisplayValue();
+            }
+
+            @Override // aap_protobuf.service.navigationstatus.message.NavigationDistanceOuterClass.NavigationDistanceOrBuilder
+            public h60 getDisplayValueBytes() {
+                return ((NavigationDistance) this.instance).getDisplayValueBytes();
+            }
+
+            @Override // aap_protobuf.service.navigationstatus.message.NavigationDistanceOuterClass.NavigationDistanceOrBuilder
+            public int getMeters() {
+                return ((NavigationDistance) this.instance).getMeters();
+            }
+
+            @Override // aap_protobuf.service.navigationstatus.message.NavigationDistanceOuterClass.NavigationDistanceOrBuilder
+            public boolean hasDisplayUnits() {
+                return ((NavigationDistance) this.instance).hasDisplayUnits();
+            }
+
+            @Override // aap_protobuf.service.navigationstatus.message.NavigationDistanceOuterClass.NavigationDistanceOrBuilder
+            public boolean hasDisplayValue() {
+                return ((NavigationDistance) this.instance).hasDisplayValue();
+            }
+
+            @Override // aap_protobuf.service.navigationstatus.message.NavigationDistanceOuterClass.NavigationDistanceOrBuilder
+            public boolean hasMeters() {
+                return ((NavigationDistance) this.instance).hasMeters();
+            }
+
+            public Builder setDisplayUnits(DistanceUnits distanceUnits) {
+                copyOnWrite();
+                ((NavigationDistance) this.instance).setDisplayUnits(distanceUnits);
+                return this;
+            }
+
+            public Builder setDisplayValue(String str) {
+                copyOnWrite();
+                ((NavigationDistance) this.instance).setDisplayValue(str);
+                return this;
+            }
+
+            public Builder setDisplayValueBytes(h60 h60Var) {
+                copyOnWrite();
+                ((NavigationDistance) this.instance).setDisplayValueBytes(h60Var);
+                return this;
+            }
+
+            public Builder setMeters(int i) {
+                copyOnWrite();
+                ((NavigationDistance) this.instance).setMeters(i);
+                return this;
+            }
+
+            public /* synthetic */ Builder(int i) {
+                this();
+            }
+        }
+
+        public enum DistanceUnits implements oq1 {
+            UNKNOWN_DISTANCE_UNIT(0),
+            METERS(1),
+            KILOMETERS(2),
+            KILOMETERS_P1(3),
+            MILES(4),
+            MILES_P1(5),
+            FEET(6),
+            YARDS(7);
+
+            public static final int FEET_VALUE = 6;
+            public static final int KILOMETERS_P1_VALUE = 3;
+            public static final int KILOMETERS_VALUE = 2;
+            public static final int METERS_VALUE = 1;
+            public static final int MILES_P1_VALUE = 5;
+            public static final int MILES_VALUE = 4;
+            public static final int UNKNOWN_DISTANCE_UNIT_VALUE = 0;
+            public static final int YARDS_VALUE = 7;
+            private static final pq1 internalValueMap = new pq1() { // from class: aap_protobuf.service.navigationstatus.message.NavigationDistanceOuterClass.NavigationDistance.DistanceUnits.1
+                /* JADX INFO: renamed from: findValueByNumber, reason: merged with bridge method [inline-methods] */
+                public DistanceUnits m38findValueByNumber(int i) {
+                    return DistanceUnits.forNumber(i);
+                }
+            };
+            private final int value;
+
+            private static final class DistanceUnitsVerifier implements qq1 {
+                static final qq1 INSTANCE = new DistanceUnitsVerifier();
+
+                private DistanceUnitsVerifier() {
+                }
+
+                @Override // defpackage.qq1
+                public boolean isInRange(int i) {
+                    return DistanceUnits.forNumber(i) != null;
+                }
+            }
+
+            DistanceUnits(int i) {
+                this.value = i;
+            }
+
+            public static DistanceUnits forNumber(int i) {
+                switch (i) {
+                    case 0:
+                        return UNKNOWN_DISTANCE_UNIT;
+                    case 1:
+                        return METERS;
+                    case 2:
+                        return KILOMETERS;
+                    case 3:
+                        return KILOMETERS_P1;
+                    case 4:
+                        return MILES;
+                    case 5:
+                        return MILES_P1;
+                    case 6:
+                        return FEET;
+                    case 7:
+                        return YARDS;
+                    default:
+                        return null;
+                }
+            }
+
+            public static pq1 internalGetValueMap() {
+                return internalValueMap;
+            }
+
+            public static qq1 internalGetVerifier() {
+                return DistanceUnitsVerifier.INSTANCE;
+            }
+
+            public final int getNumber() {
+                return this.value;
+            }
+
+            @Deprecated
+            public static DistanceUnits valueOf(int i) {
+                return forNumber(i);
+            }
+        }
+
+        public static Builder newBuilder(NavigationDistance navigationDistance) {
+            return (Builder) DEFAULT_INSTANCE.createBuilder(navigationDistance);
+        }
+
+        public static NavigationDistance parseDelimitedFrom(InputStream inputStream, d61 d61Var) {
+            return (NavigationDistance) zf1.parseDelimitedFrom(DEFAULT_INSTANCE, inputStream, d61Var);
+        }
+
+        public static NavigationDistance parseFrom(ByteBuffer byteBuffer, d61 d61Var) {
+            return (NavigationDistance) zf1.parseFrom(DEFAULT_INSTANCE, byteBuffer, d61Var);
+        }
+
+        public static NavigationDistance parseFrom(h60 h60Var) {
+            return (NavigationDistance) zf1.parseFrom(DEFAULT_INSTANCE, h60Var);
+        }
+
+        public static NavigationDistance parseFrom(h60 h60Var, d61 d61Var) {
+            return (NavigationDistance) zf1.parseFrom(DEFAULT_INSTANCE, h60Var, d61Var);
+        }
+
+        public static NavigationDistance parseFrom(byte[] bArr) {
+            return (NavigationDistance) zf1.parseFrom(DEFAULT_INSTANCE, bArr);
+        }
+
+        public static NavigationDistance parseFrom(byte[] bArr, d61 d61Var) {
+            return (NavigationDistance) zf1.parseFrom(DEFAULT_INSTANCE, bArr, d61Var);
+        }
+
+        public static NavigationDistance parseFrom(InputStream inputStream) {
+            return (NavigationDistance) zf1.parseFrom(DEFAULT_INSTANCE, inputStream);
+        }
+
+        public static NavigationDistance parseFrom(InputStream inputStream, d61 d61Var) {
+            return (NavigationDistance) zf1.parseFrom(DEFAULT_INSTANCE, inputStream, d61Var);
+        }
+
+        public static NavigationDistance parseFrom(kh0 kh0Var) {
+            return (NavigationDistance) zf1.parseFrom(DEFAULT_INSTANCE, kh0Var);
+        }
+
+        public static NavigationDistance parseFrom(kh0 kh0Var, d61 d61Var) {
+            return (NavigationDistance) zf1.parseFrom(DEFAULT_INSTANCE, kh0Var, d61Var);
+        }
+    }
+}

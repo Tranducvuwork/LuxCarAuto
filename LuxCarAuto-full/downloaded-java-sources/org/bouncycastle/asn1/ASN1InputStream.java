@@ -1,0 +1,397 @@
+package org.bouncycastle.asn1;
+
+import aap_protobuf.service.media.sink.message.KeyCodeOuterClass;
+import defpackage.a30;
+import defpackage.b;
+import defpackage.xe2;
+import defpackage.z51;
+import defpackage.zv3;
+import java.io.ByteArrayInputStream;
+import java.io.EOFException;
+import java.io.FilterInputStream;
+import java.io.IOException;
+import java.io.InputStream;
+import org.bouncycastle.util.io.Streams;
+
+/* JADX INFO: loaded from: classes.dex */
+public class ASN1InputStream extends FilterInputStream implements BERTags {
+    private final boolean lazyEvaluate;
+    private final int limit;
+    private final byte[][] tmpBuffers;
+
+    private ASN1InputStream(InputStream inputStream, int i, boolean z, byte[][] bArr) {
+        super(inputStream);
+        this.limit = i;
+        this.lazyEvaluate = z;
+        this.tmpBuffers = bArr;
+    }
+
+    public static ASN1Primitive createPrimitiveDERObject(int i, DefiniteLengthInputStream definiteLengthInputStream, byte[][] bArr) throws IOException {
+        try {
+            switch (i) {
+                case 1:
+                    return ASN1Boolean.createPrimitive(getBuffer(definiteLengthInputStream, bArr));
+                case 2:
+                    return ASN1Integer.createPrimitive(definiteLengthInputStream.toByteArray());
+                case 3:
+                    return ASN1BitString.createPrimitive(definiteLengthInputStream.toByteArray());
+                case 4:
+                    return ASN1OctetString.createPrimitive(definiteLengthInputStream.toByteArray());
+                case 5:
+                    return ASN1Null.createPrimitive(definiteLengthInputStream.toByteArray());
+                case 6:
+                    ASN1ObjectIdentifier.checkContentsLength(definiteLengthInputStream.getRemaining());
+                    return ASN1ObjectIdentifier.createPrimitive(getBuffer(definiteLengthInputStream, bArr), true);
+                case 7:
+                    return ASN1ObjectDescriptor.createPrimitive(definiteLengthInputStream.toByteArray());
+                case 8:
+                case 9:
+                case 11:
+                case 15:
+                case 16:
+                case 17:
+                case 29:
+                default:
+                    throw new IOException("unknown tag " + i + " encountered");
+                case 10:
+                    return ASN1Enumerated.createPrimitive(getBuffer(definiteLengthInputStream, bArr), true);
+                case 12:
+                    return ASN1UTF8String.createPrimitive(definiteLengthInputStream.toByteArray());
+                case 13:
+                    ASN1RelativeOID.checkContentsLength(definiteLengthInputStream.getRemaining());
+                    return ASN1RelativeOID.createPrimitive(getBuffer(definiteLengthInputStream, bArr), true);
+                case 14:
+                case 31:
+                case 32:
+                case 33:
+                case 34:
+                case 35:
+                case 36:
+                    throw new IOException("unsupported tag " + i + " encountered");
+                case 18:
+                    return ASN1NumericString.createPrimitive(definiteLengthInputStream.toByteArray());
+                case 19:
+                    return ASN1PrintableString.createPrimitive(definiteLengthInputStream.toByteArray());
+                case 20:
+                    return ASN1T61String.createPrimitive(definiteLengthInputStream.toByteArray());
+                case 21:
+                    return ASN1VideotexString.createPrimitive(definiteLengthInputStream.toByteArray());
+                case 22:
+                    return ASN1IA5String.createPrimitive(definiteLengthInputStream.toByteArray());
+                case 23:
+                    return ASN1UTCTime.createPrimitive(definiteLengthInputStream.toByteArray());
+                case 24:
+                    return ASN1GeneralizedTime.createPrimitive(definiteLengthInputStream.toByteArray());
+                case 25:
+                    return ASN1GraphicString.createPrimitive(definiteLengthInputStream.toByteArray());
+                case 26:
+                    return ASN1VisibleString.createPrimitive(definiteLengthInputStream.toByteArray());
+                case 27:
+                    return ASN1GeneralString.createPrimitive(definiteLengthInputStream.toByteArray());
+                case 28:
+                    return ASN1UniversalString.createPrimitive(definiteLengthInputStream.toByteArray());
+                case 30:
+                    return ASN1BMPString.createPrimitive(getBMPCharBuffer(definiteLengthInputStream));
+            }
+        } catch (IllegalArgumentException e) {
+            throw new ASN1Exception(e.getMessage(), e);
+        } catch (IllegalStateException e2) {
+            throw new ASN1Exception(e2.getMessage(), e2);
+        }
+    }
+
+    private static char[] getBMPCharBuffer(DefiniteLengthInputStream definiteLengthInputStream) throws IOException {
+        int remaining = definiteLengthInputStream.getRemaining();
+        if ((remaining & 1) != 0) {
+            xe2.r("malformed BMPString encoding encountered");
+            return null;
+        }
+        int i = remaining / 2;
+        char[] cArr = new char[i];
+        byte[] bArr = new byte[8];
+        int i2 = 0;
+        int i3 = 0;
+        while (remaining >= 8) {
+            if (Streams.readFully(definiteLengthInputStream, bArr, 0, 8) != 8) {
+                throw new EOFException("EOF encountered in middle of BMPString");
+            }
+            cArr[i3] = (char) ((bArr[0] << 8) | (bArr[1] & 255));
+            cArr[i3 + 1] = (char) ((bArr[2] << 8) | (bArr[3] & 255));
+            cArr[i3 + 2] = (char) ((bArr[4] << 8) | (bArr[5] & 255));
+            cArr[i3 + 3] = (char) ((bArr[6] << 8) | (bArr[7] & 255));
+            i3 += 4;
+            remaining -= 8;
+        }
+        if (remaining > 0) {
+            if (Streams.readFully(definiteLengthInputStream, bArr, 0, remaining) != remaining) {
+                throw new EOFException("EOF encountered in middle of BMPString");
+            }
+            do {
+                int i4 = i2 + 1;
+                int i5 = bArr[i2] << 8;
+                i2 += 2;
+                cArr[i3] = (char) (i5 | (bArr[i4] & 255));
+                i3++;
+            } while (i2 < remaining);
+        }
+        if (definiteLengthInputStream.getRemaining() == 0 && i == i3) {
+            return cArr;
+        }
+        zv3.b();
+        return null;
+    }
+
+    private static byte[] getBuffer(DefiniteLengthInputStream definiteLengthInputStream, byte[][] bArr) {
+        int remaining = definiteLengthInputStream.getRemaining();
+        if (remaining >= bArr.length) {
+            return definiteLengthInputStream.toByteArray();
+        }
+        byte[] bArr2 = bArr[remaining];
+        if (bArr2 == null) {
+            bArr2 = new byte[remaining];
+            bArr[remaining] = bArr2;
+        }
+        definiteLengthInputStream.readAllIntoByteArray(bArr2);
+        return bArr2;
+    }
+
+    public static int readLength(InputStream inputStream, int i, boolean z) throws IOException {
+        String strD;
+        int i2 = inputStream.read();
+        if ((i2 >>> 7) == 0) {
+            return i2;
+        }
+        if (128 == i2) {
+            return -1;
+        }
+        if (i2 < 0) {
+            throw new EOFException("EOF found when length expected");
+        }
+        if (255 != i2) {
+            int i3 = i2 & KeyCodeOuterClass.KeyCode.KEYCODE_MEDIA_PAUSE_VALUE;
+            int i4 = 0;
+            int i5 = 0;
+            while (true) {
+                int i6 = inputStream.read();
+                if (i6 < 0) {
+                    throw new EOFException("EOF found reading length");
+                }
+                if ((i4 >>> 23) != 0) {
+                    strD = "long form definite-length more than 31 bits";
+                    break;
+                }
+                i4 = (i4 << 8) + i6;
+                i5++;
+                if (i5 >= i3) {
+                    if (i4 < i || z) {
+                        return i4;
+                    }
+                    strD = a30.d(i4, i, "corrupted stream - out of bounds length found: ", " >= ");
+                }
+            }
+        } else {
+            strD = "invalid long form definite-length 0xFF";
+        }
+        xe2.r(strD);
+        return 0;
+    }
+
+    public static int readTagNumber(InputStream inputStream, int i) throws IOException {
+        String str;
+        int i2 = i & 31;
+        if (i2 != 31) {
+            return i2;
+        }
+        int i3 = inputStream.read();
+        if (i3 >= 31) {
+            int i4 = i3 & KeyCodeOuterClass.KeyCode.KEYCODE_MEDIA_PAUSE_VALUE;
+            if (i4 != 0) {
+                while ((i3 & 128) != 0) {
+                    if ((i4 >>> 24) == 0) {
+                        int i5 = i4 << 7;
+                        i3 = inputStream.read();
+                        if (i3 < 0) {
+                            throw new EOFException("EOF found inside tag value.");
+                        }
+                        i4 = i5 | (i3 & KeyCodeOuterClass.KeyCode.KEYCODE_MEDIA_PAUSE_VALUE);
+                    } else {
+                        str = "Tag number more than 31 bits";
+                    }
+                }
+                return i4;
+            }
+            str = "corrupted stream - invalid high tag number found";
+        } else {
+            if (i3 < 0) {
+                throw new EOFException("EOF found inside tag value.");
+            }
+            str = "corrupted stream - high tag number < 31 found";
+        }
+        xe2.r(str);
+        return 0;
+    }
+
+    public ASN1BitString buildConstructedBitString(ASN1EncodableVector aSN1EncodableVector) throws ASN1Exception {
+        int size = aSN1EncodableVector.size();
+        ASN1BitString[] aSN1BitStringArr = new ASN1BitString[size];
+        for (int i = 0; i != size; i++) {
+            ASN1Encodable aSN1Encodable = aSN1EncodableVector.get(i);
+            if (!(aSN1Encodable instanceof ASN1BitString)) {
+                b.h(aSN1Encodable.getClass(), "unknown object encountered in constructed BIT STRING: ");
+                return null;
+            }
+            aSN1BitStringArr[i] = (ASN1BitString) aSN1Encodable;
+        }
+        return new BERBitString(aSN1BitStringArr);
+    }
+
+    public ASN1OctetString buildConstructedOctetString(ASN1EncodableVector aSN1EncodableVector) throws ASN1Exception {
+        int size = aSN1EncodableVector.size();
+        ASN1OctetString[] aSN1OctetStringArr = new ASN1OctetString[size];
+        for (int i = 0; i != size; i++) {
+            ASN1Encodable aSN1Encodable = aSN1EncodableVector.get(i);
+            if (!(aSN1Encodable instanceof ASN1OctetString)) {
+                b.h(aSN1Encodable.getClass(), "unknown object encountered in constructed OCTET STRING: ");
+                return null;
+            }
+            aSN1OctetStringArr[i] = (ASN1OctetString) aSN1Encodable;
+        }
+        return new BEROctetString(aSN1OctetStringArr);
+    }
+
+    public ASN1Primitive buildObject(int i, int i2, int i3) throws IOException {
+        DefiniteLengthInputStream definiteLengthInputStream = new DefiniteLengthInputStream(this, i3, this.limit);
+        if ((i & 224) == 0) {
+            return createPrimitiveDERObject(i2, definiteLengthInputStream, this.tmpBuffers);
+        }
+        int i4 = i & 192;
+        if (i4 != 0) {
+            return readTaggedObjectDL(i4, i2, (i & 32) != 0, definiteLengthInputStream);
+        }
+        if (i2 == 3) {
+            return buildConstructedBitString(readVector(definiteLengthInputStream));
+        }
+        if (i2 == 4) {
+            return buildConstructedOctetString(readVector(definiteLengthInputStream));
+        }
+        if (i2 == 8) {
+            return DLFactory.createSequence(readVector(definiteLengthInputStream)).toASN1External();
+        }
+        if (i2 == 16) {
+            return definiteLengthInputStream.getRemaining() < 1 ? DLFactory.EMPTY_SEQUENCE : this.lazyEvaluate ? new LazyEncodedSequence(definiteLengthInputStream.toByteArray()) : DLFactory.createSequence(readVector(definiteLengthInputStream));
+        }
+        if (i2 == 17) {
+            return DLFactory.createSet(readVector(definiteLengthInputStream));
+        }
+        xe2.r(z51.i("unknown tag ", i2, " encountered"));
+        return null;
+    }
+
+    public int getLimit() {
+        return this.limit;
+    }
+
+    public void readFully(byte[] bArr) throws EOFException {
+        if (Streams.readFully(this, bArr, 0, bArr.length) != bArr.length) {
+            throw new EOFException("EOF encountered in middle of object");
+        }
+    }
+
+    public ASN1Primitive readObject() {
+        String str;
+        int i = read();
+        if (i > 0) {
+            int tagNumber = readTagNumber(this, i);
+            int length = readLength();
+            if (length >= 0) {
+                try {
+                    return buildObject(i, tagNumber, length);
+                } catch (IllegalArgumentException e) {
+                    throw new ASN1Exception("corrupted stream detected", e);
+                }
+            }
+            if ((i & 32) != 0) {
+                ASN1StreamParser aSN1StreamParser = new ASN1StreamParser(new IndefiniteLengthInputStream(this, this.limit), this.limit, this.tmpBuffers);
+                int i2 = i & 192;
+                if (i2 != 0) {
+                    return aSN1StreamParser.loadTaggedIL(i2, tagNumber);
+                }
+                if (tagNumber == 3) {
+                    return BERBitStringParser.parse(aSN1StreamParser);
+                }
+                if (tagNumber == 4) {
+                    return BEROctetStringParser.parse(aSN1StreamParser);
+                }
+                if (tagNumber == 8) {
+                    return DERExternalParser.parse(aSN1StreamParser);
+                }
+                if (tagNumber == 16) {
+                    return BERSequenceParser.parse(aSN1StreamParser);
+                }
+                if (tagNumber == 17) {
+                    return BERSetParser.parse(aSN1StreamParser);
+                }
+                str = "unknown BER object encountered";
+            } else {
+                str = "indefinite-length primitive encoding encountered";
+            }
+        } else {
+            if (i != 0) {
+                return null;
+            }
+            str = "unexpected end-of-contents marker";
+        }
+        xe2.r(str);
+        return null;
+    }
+
+    public ASN1Primitive readTaggedObjectDL(int i, int i2, boolean z, DefiniteLengthInputStream definiteLengthInputStream) {
+        return !z ? ASN1TaggedObject.createPrimitive(i, i2, definiteLengthInputStream.toByteArray()) : ASN1TaggedObject.createConstructedDL(i, i2, readVector(definiteLengthInputStream));
+    }
+
+    public ASN1EncodableVector readVector() {
+        ASN1Primitive object = readObject();
+        if (object == null) {
+            return new ASN1EncodableVector(0);
+        }
+        ASN1EncodableVector aSN1EncodableVector = new ASN1EncodableVector();
+        do {
+            aSN1EncodableVector.add(object);
+            object = readObject();
+        } while (object != null);
+        return aSN1EncodableVector;
+    }
+
+    public ASN1InputStream(InputStream inputStream, int i) {
+        this(inputStream, i, false);
+    }
+
+    public ASN1InputStream(InputStream inputStream, int i, boolean z) {
+        this(inputStream, i, z, new byte[11][]);
+    }
+
+    public ASN1InputStream(InputStream inputStream) {
+        this(inputStream, StreamUtil.findLimit(inputStream));
+    }
+
+    public ASN1InputStream(InputStream inputStream, boolean z) {
+        this(inputStream, StreamUtil.findLimit(inputStream), z);
+    }
+
+    public ASN1InputStream(byte[] bArr) {
+        this(new ByteArrayInputStream(bArr), bArr.length);
+    }
+
+    public ASN1InputStream(byte[] bArr, boolean z) {
+        this(new ByteArrayInputStream(bArr), bArr.length, z);
+    }
+
+    public ASN1EncodableVector readVector(DefiniteLengthInputStream definiteLengthInputStream) {
+        int remaining = definiteLengthInputStream.getRemaining();
+        return remaining < 1 ? new ASN1EncodableVector(0) : new ASN1InputStream(definiteLengthInputStream, remaining, this.lazyEvaluate, this.tmpBuffers).readVector();
+    }
+
+    public int readLength() {
+        return readLength(this, this.limit, false);
+    }
+}

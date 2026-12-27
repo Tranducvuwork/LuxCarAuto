@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="acct_days">
+        <item quantity="other">%d ngày</item>
+    </plurals>
+    <plurals name="acct_minutes">
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Tua nhanh %d giây</item>
+        <item quantity="other">Tua nhanh %d giây</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Tua lại %d giây</item>
+        <item quantity="other">Tua lại %d giây</item>
+    </plurals>
+    <plurals name="setup_steps_left_short">
+        <item quantity="other">còn %1$d bước</item>
+    </plurals>
+</resources>

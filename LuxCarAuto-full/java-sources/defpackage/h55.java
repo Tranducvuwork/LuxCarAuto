@@ -1,0 +1,26 @@
+package defpackage;
+
+import java.io.IOException;
+import java.net.Proxy;
+import java.net.ProxySelector;
+import java.net.SocketAddress;
+import java.net.URI;
+import java.util.List;
+
+/* JADX INFO: loaded from: classes2.dex */
+public final class h55 extends ProxySelector {
+    public static final h55 a = new h55();
+
+    @Override // java.net.ProxySelector
+    public final void connectFailed(URI uri, SocketAddress socketAddress, IOException iOException) {
+    }
+
+    @Override // java.net.ProxySelector
+    public final List select(URI uri) {
+        if (uri != null) {
+            return qa1.l(Proxy.NO_PROXY);
+        }
+        lj0.k("uri must not be null");
+        return null;
+    }
+}

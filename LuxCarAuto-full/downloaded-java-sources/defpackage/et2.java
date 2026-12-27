@@ -1,0 +1,275 @@
+package defpackage;
+
+import com.carluxury.auto.R;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX INFO: loaded from: classes.dex */
+public final class et2 {
+    public static final /* synthetic */ et2[] B;
+    public static final /* synthetic */ b51 C;
+    public static final et2 e;
+    public static final et2 f;
+    public static final et2 g;
+    public static final et2 h;
+    public static final et2 j;
+    public static final et2 k;
+    public static final et2 l;
+    public static final et2 m;
+    public static final et2 n;
+    public static final et2 p;
+    public static final et2 q;
+    public static final et2 r;
+    public static final et2 s;
+    public static final et2 t;
+    public static final et2 v;
+    public static final et2 w;
+    public static final et2 x;
+    public static final et2 y;
+    public static final et2 z;
+    public final int a;
+    public final int b;
+    public final sm1 c;
+    public final long d;
+
+    static {
+        sm1 sm1VarB = ru2.P;
+        if (sm1VarB == null) {
+            rm1 rm1Var = new rm1("Rounded.AccountCircle", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+            int i = tb4.a;
+            zq3 zq3Var = new zq3(zh0.b);
+            iv2 iv2VarB = a30.b(12.0f, 2.0f);
+            iv2VarB.d(6.48f, 2.0f, 2.0f, 6.48f, 2.0f, 12.0f);
+            iv2VarB.m(4.48f, 10.0f, 10.0f, 10.0f);
+            iv2VarB.m(10.0f, -4.48f, 10.0f, -10.0f);
+            iv2VarB.l(17.52f, 2.0f, 12.0f, 2.0f);
+            iv2VarB.c();
+            iv2VarB.j(12.0f, 6.0f);
+            iv2VarB.e(1.93f, 0.0f, 3.5f, 1.57f, 3.5f, 3.5f);
+            iv2VarB.l(13.93f, 13.0f, 12.0f, 13.0f);
+            iv2VarB.m(-3.5f, -1.57f, -3.5f, -3.5f);
+            iv2VarB.l(10.07f, 6.0f, 12.0f, 6.0f);
+            iv2VarB.c();
+            iv2VarB.j(12.0f, 20.0f);
+            iv2VarB.e(-2.03f, 0.0f, -4.43f, -0.82f, -6.14f, -2.88f);
+            iv2VarB.d(7.55f, 15.8f, 9.68f, 15.0f, 12.0f, 15.0f);
+            iv2VarB.m(4.45f, 0.8f, 6.14f, 2.12f);
+            iv2VarB.d(16.43f, 19.18f, 14.03f, 20.0f, 12.0f, 20.0f);
+            iv2VarB.c();
+            rm1.a(rm1Var, iv2VarB.a, 0, zq3Var, 1.0f, null, 1.0f, 1.0f, 0, 2, 1.0f, 14336);
+            sm1VarB = rm1Var.b();
+            ru2.P = sm1VarB;
+        }
+        et2 et2Var = new et2("ACCOUNT", 0, R.string.account_page_title, R.string.account_page_subtitle, sm1VarB, k50.i(4282090230L));
+        e = et2Var;
+        et2 et2Var2 = new et2("CONNECT", 1, R.string.connect_page_title, R.string.connect_page_subtitle, vn0.M(), k50.i(4282090230L));
+        f = et2Var2;
+        et2 et2Var3 = new et2("CONNECTION", 2, R.string.setup_page_connection_title, R.string.setup_page_connection_subtitle, k50.G(), k50.i(4284704497L));
+        g = et2Var3;
+        et2 et2Var4 = new et2("VIDEO", 3, R.string.video_page_title, R.string.video_page_subtitle, ql0.t(), k50.i(4289222135L));
+        h = et2Var4;
+        et2 et2Var5 = new et2("CARS", 4, R.string.cars_page_title, R.string.cars_page_subtitle, dl0.x(), k50.i(4279150057L));
+        j = et2Var5;
+        et2 et2Var6 = new et2("PERMISSIONS", 5, R.string.permissions_page_title, R.string.permissions_page_subtitle, uh3.h(), k50.i(4279286145L));
+        k = et2Var6;
+        et2 et2Var7 = new et2("SUPPORT", 6, R.string.perm2_section_report, R.string.support_page_subtitle, yi3.h(), k50.i(4294538006L));
+        l = et2Var7;
+        et2 et2Var8 = new et2("ADVANCED", 7, R.string.setup_page_advanced_title, R.string.setup_page_advanced_subtitle, uh3.g(), k50.i(4284773515L));
+        m = et2Var8;
+        et2 et2Var9 = new et2("SPEED_ALERT", 8, R.string.speed_alert_page_title, R.string.speed_alert_page_subtitle, ei3.B(), k50.i(4294286859L));
+        n = et2Var9;
+        et2 et2Var10 = new et2("CAR_DATA", 9, R.string.nav_page_title, R.string.nav_page_subtitle, ge0.q(), k50.i(4281584895L));
+        p = et2Var10;
+        et2 et2Var11 = new et2("AUDIO", 10, R.string.audio_settings_title, R.string.audio_page_subtitle, ii3.o(), k50.i(4293675161L));
+        q = et2Var11;
+        et2 et2Var12 = new et2("ASSISTANT", 11, R.string.assistant_settings_title, R.string.assistant_page_subtitle, rl0.x(), k50.i(4278630100L));
+        r = et2Var12;
+        sm1 sm1VarB2 = dn0.c;
+        if (sm1VarB2 == null) {
+            rm1 rm1Var2 = new rm1("Rounded.Forum", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+            int i2 = tb4.a;
+            zq3 zq3Var2 = new zq3(zh0.b);
+            iv2 iv2Var = new iv2();
+            iv2Var.j(20.0f, 6.0f);
+            iv2Var.g(-1.0f);
+            iv2Var.o(8.0f);
+            iv2Var.e(0.0f, 0.55f, -0.45f, 1.0f, -1.0f, 1.0f);
+            iv2Var.h(6.0f, 15.0f);
+            iv2Var.o(1.0f);
+            iv2Var.e(0.0f, 1.1f, 0.9f, 2.0f, 2.0f, 2.0f);
+            iv2Var.g(10.0f);
+            iv2Var.i(4.0f, 4.0f);
+            iv2Var.h(22.0f, 8.0f);
+            iv2Var.e(0.0f, -1.1f, -0.9f, -2.0f, -2.0f, -2.0f);
+            s33.w(iv2Var, 17.0f, 11.0f, 17.0f, 4.0f);
+            iv2Var.e(0.0f, -1.1f, -0.9f, -2.0f, -2.0f, -2.0f);
+            iv2Var.h(4.0f, 2.0f);
+            iv2Var.e(-1.1f, 0.0f, -2.0f, 0.9f, -2.0f, 2.0f);
+            iv2Var.o(13.0f);
+            iv2Var.i(4.0f, -4.0f);
+            iv2Var.g(9.0f);
+            iv2Var.e(1.1f, 0.0f, 2.0f, -0.9f, 2.0f, -2.0f);
+            iv2Var.c();
+            rm1.a(rm1Var2, iv2Var.a, 0, zq3Var2, 1.0f, null, 1.0f, 1.0f, 0, 2, 1.0f, 14336);
+            sm1VarB2 = rm1Var2.b();
+            dn0.c = sm1VarB2;
+        }
+        et2 et2Var13 = new et2("MESSAGES", 12, R.string.msg_settings_title, R.string.msg_page_subtitle, sm1VarB2, k50.i(4280468830L));
+        s = et2Var13;
+        et2 et2Var14 = new et2("PERF_ALERT", 13, R.string.perf_alert_page_title, R.string.perf_alert_page_subtitle, xk0.y(), k50.i(4293870660L));
+        t = et2Var14;
+        et2 et2Var15 = new et2("PERFORMANCE", 14, R.string.performance_page_title, R.string.performance_page_subtitle, xk0.A(), k50.i(4286893078L));
+        v = et2Var15;
+        sm1 sm1VarB3 = ql0.a;
+        if (sm1VarB3 == null) {
+            rm1 rm1Var3 = new rm1("Rounded.DashboardCustomize", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, false, 96);
+            int i3 = tb4.a;
+            zq3 zq3Var3 = new zq3(zh0.b);
+            iv2 iv2Var2 = new iv2();
+            iv2Var2.j(4.0f, 3.0f);
+            iv2Var2.g(6.0f);
+            iv2Var2.e(0.55f, 0.0f, 1.0f, 0.45f, 1.0f, 1.0f);
+            iv2Var2.o(6.0f);
+            iv2Var2.e(0.0f, 0.55f, -0.45f, 1.0f, -1.0f, 1.0f);
+            iv2Var2.f(4.0f);
+            iv2Var2.e(-0.55f, 0.0f, -1.0f, -0.45f, -1.0f, -1.0f);
+            iv2Var2.n(4.0f);
+            iv2Var2.d(3.0f, 3.45f, 3.45f, 3.0f, 4.0f, 3.0f);
+            s33.v(iv2Var2, 14.0f, 3.0f, 6.0f);
+            iv2Var2.e(0.55f, 0.0f, 1.0f, 0.45f, 1.0f, 1.0f);
+            iv2Var2.o(6.0f);
+            iv2Var2.e(0.0f, 0.55f, -0.45f, 1.0f, -1.0f, 1.0f);
+            iv2Var2.g(-6.0f);
+            iv2Var2.e(-0.55f, 0.0f, -1.0f, -0.45f, -1.0f, -1.0f);
+            iv2Var2.n(4.0f);
+            iv2Var2.d(13.0f, 3.45f, 13.45f, 3.0f, 14.0f, 3.0f);
+            s33.v(iv2Var2, 4.0f, 13.0f, 6.0f);
+            iv2Var2.e(0.55f, 0.0f, 1.0f, 0.45f, 1.0f, 1.0f);
+            iv2Var2.o(6.0f);
+            iv2Var2.e(0.0f, 0.55f, -0.45f, 1.0f, -1.0f, 1.0f);
+            iv2Var2.f(4.0f);
+            iv2Var2.e(-0.55f, 0.0f, -1.0f, -0.45f, -1.0f, -1.0f);
+            iv2Var2.o(-6.0f);
+            iv2Var2.d(3.0f, 13.45f, 3.45f, 13.0f, 4.0f, 13.0f);
+            s33.w(iv2Var2, 17.0f, 13.0f, 17.0f, 13.0f);
+            iv2Var2.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+            iv2Var2.o(2.0f);
+            iv2Var2.g(-2.0f);
+            iv2Var2.e(-0.55f, 0.0f, -1.0f, 0.45f, -1.0f, 1.0f);
+            iv2Var2.o(0.0f);
+            iv2Var2.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+            iv2Var2.g(2.0f);
+            iv2Var2.o(2.0f);
+            iv2Var2.e(0.0f, 0.55f, 0.45f, 1.0f, 1.0f, 1.0f);
+            iv2Var2.g(0.0f);
+            iv2Var2.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+            iv2Var2.o(-2.0f);
+            iv2Var2.g(2.0f);
+            iv2Var2.e(0.55f, 0.0f, 1.0f, -0.45f, 1.0f, -1.0f);
+            iv2Var2.o(0.0f);
+            iv2Var2.e(0.0f, -0.55f, -0.45f, -1.0f, -1.0f, -1.0f);
+            iv2Var2.g(-2.0f);
+            iv2Var2.o(-2.0f);
+            iv2Var2.d(18.0f, 13.45f, 17.55f, 13.0f, 17.0f, 13.0f);
+            iv2Var2.c();
+            rm1.a(rm1Var3, iv2Var2.a, 0, zq3Var3, 1.0f, null, 1.0f, 1.0f, 0, 2, 1.0f, 14336);
+            sm1VarB3 = rm1Var3.b();
+            ql0.a = sm1VarB3;
+        }
+        et2 et2Var16 = new et2("SHORTCUTS", 15, R.string.shortcuts_page_title, R.string.shortcuts_page_subtitle, sm1VarB3, k50.i(4287323382L));
+        w = et2Var16;
+        et2 et2Var17 = new et2("UPDATE", 16, R.string.update_page_title, R.string.update_page_subtitle, ei3.D(), k50.i(4284704497L));
+        x = et2Var17;
+        sm1 sm1VarB4 = dl0.g;
+        if (sm1VarB4 == null) {
+            rm1 rm1Var4 = new rm1("AutoMirrored.Rounded.MenuBook", 24.0f, 24.0f, 24.0f, 24.0f, 0L, 0, true, 96);
+            int i4 = tb4.a;
+            long j2 = zh0.b;
+            zq3 zq3Var4 = new zq3(j2);
+            iv2 iv2VarB2 = a30.b(17.5f, 4.5f);
+            iv2VarB2.e(-1.95f, 0.0f, -4.05f, 0.4f, -5.5f, 1.5f);
+            iv2VarB2.e(-1.45f, -1.1f, -3.55f, -1.5f, -5.5f, -1.5f);
+            iv2VarB2.e(-1.45f, 0.0f, -2.99f, 0.22f, -4.28f, 0.79f);
+            iv2VarB2.d(1.49f, 5.62f, 1.0f, 6.33f, 1.0f, 7.14f);
+            iv2VarB2.i(0.0f, 11.28f);
+            iv2VarB2.e(0.0f, 1.3f, 1.22f, 2.26f, 2.48f, 1.94f);
+            iv2VarB2.d(4.46f, 20.11f, 5.5f, 20.0f, 6.5f, 20.0f);
+            iv2VarB2.e(1.56f, 0.0f, 3.22f, 0.26f, 4.56f, 0.92f);
+            iv2VarB2.e(0.6f, 0.3f, 1.28f, 0.3f, 1.87f, 0.0f);
+            iv2VarB2.e(1.34f, -0.67f, 3.0f, -0.92f, 4.56f, -0.92f);
+            iv2VarB2.e(1.0f, 0.0f, 2.04f, 0.11f, 3.02f, 0.36f);
+            iv2VarB2.e(1.26f, 0.33f, 2.48f, -0.63f, 2.48f, -1.94f);
+            iv2VarB2.i(0.0f, -11.28f);
+            iv2VarB2.e(0.0f, -0.81f, -0.49f, -1.52f, -1.22f, -1.85f);
+            iv2VarB2.d(20.49f, 4.72f, 18.95f, 4.5f, 17.5f, 4.5f);
+            iv2VarB2.c();
+            iv2VarB2.j(21.0f, 17.23f);
+            iv2VarB2.e(0.0f, 0.63f, -0.58f, 1.09f, -1.2f, 0.98f);
+            iv2VarB2.e(-0.75f, -0.14f, -1.53f, -0.2f, -2.3f, -0.2f);
+            iv2VarB2.e(-1.7f, 0.0f, -4.15f, 0.65f, -5.5f, 1.5f);
+            iv2VarB2.n(8.0f);
+            iv2VarB2.e(1.35f, -0.85f, 3.8f, -1.5f, 5.5f, -1.5f);
+            iv2VarB2.e(0.92f, 0.0f, 1.83f, 0.09f, 2.7f, 0.28f);
+            iv2VarB2.e(0.46f, 0.1f, 0.8f, 0.51f, 0.8f, 0.98f);
+            iv2VarB2.n(17.23f);
+            iv2VarB2.c();
+            rm1.a(rm1Var4, iv2VarB2.a, 0, zq3Var4, 1.0f, null, 1.0f, 1.0f, 0, 2, 1.0f, 14336);
+            zq3 zq3Var5 = new zq3(j2);
+            iv2 iv2VarB3 = a30.b(13.98f, 11.01f);
+            iv2VarB3.e(-0.32f, 0.0f, -0.61f, -0.2f, -0.71f, -0.52f);
+            iv2VarB3.e(-0.13f, -0.39f, 0.09f, -0.82f, 0.48f, -0.94f);
+            iv2VarB3.e(1.54f, -0.5f, 3.53f, -0.66f, 5.36f, -0.45f);
+            iv2VarB3.e(0.41f, 0.05f, 0.71f, 0.42f, 0.66f, 0.83f);
+            iv2VarB3.e(-0.05f, 0.41f, -0.42f, 0.71f, -0.83f, 0.66f);
+            iv2VarB3.e(-1.62f, -0.19f, -3.39f, -0.04f, -4.73f, 0.39f);
+            iv2VarB3.d(14.13f, 10.99f, 14.05f, 11.01f, 13.98f, 11.01f);
+            iv2VarB3.c();
+            rm1.a(rm1Var4, iv2VarB3.a, 0, zq3Var5, 1.0f, null, 1.0f, 1.0f, 0, 2, 1.0f, 14336);
+            zq3 zq3Var6 = new zq3(j2);
+            iv2 iv2VarB4 = a30.b(13.98f, 13.67f);
+            iv2VarB4.e(-0.32f, 0.0f, -0.61f, -0.2f, -0.71f, -0.52f);
+            iv2VarB4.e(-0.13f, -0.39f, 0.09f, -0.82f, 0.48f, -0.94f);
+            iv2VarB4.e(1.53f, -0.5f, 3.53f, -0.66f, 5.36f, -0.45f);
+            iv2VarB4.e(0.41f, 0.05f, 0.71f, 0.42f, 0.66f, 0.83f);
+            iv2VarB4.e(-0.05f, 0.41f, -0.42f, 0.71f, -0.83f, 0.66f);
+            iv2VarB4.e(-1.62f, -0.19f, -3.39f, -0.04f, -4.73f, 0.39f);
+            iv2VarB4.d(14.13f, 13.66f, 14.05f, 13.67f, 13.98f, 13.67f);
+            iv2VarB4.c();
+            rm1.a(rm1Var4, iv2VarB4.a, 0, zq3Var6, 1.0f, null, 1.0f, 1.0f, 0, 2, 1.0f, 14336);
+            zq3 zq3Var7 = new zq3(j2);
+            iv2 iv2VarB5 = a30.b(13.98f, 16.33f);
+            iv2VarB5.e(-0.32f, 0.0f, -0.61f, -0.2f, -0.71f, -0.52f);
+            iv2VarB5.e(-0.13f, -0.39f, 0.09f, -0.82f, 0.48f, -0.94f);
+            iv2VarB5.e(1.53f, -0.5f, 3.53f, -0.66f, 5.36f, -0.45f);
+            iv2VarB5.e(0.41f, 0.05f, 0.71f, 0.42f, 0.66f, 0.83f);
+            iv2VarB5.e(-0.05f, 0.41f, -0.42f, 0.7f, -0.83f, 0.66f);
+            iv2VarB5.e(-1.62f, -0.19f, -3.39f, -0.04f, -4.73f, 0.39f);
+            iv2VarB5.d(14.13f, 16.32f, 14.05f, 16.33f, 13.98f, 16.33f);
+            iv2VarB5.c();
+            rm1.a(rm1Var4, iv2VarB5.a, 0, zq3Var7, 1.0f, null, 1.0f, 1.0f, 0, 2, 1.0f, 14336);
+            sm1VarB4 = rm1Var4.b();
+            dl0.g = sm1VarB4;
+        }
+        et2 et2Var18 = new et2("GUIDE", 17, R.string.guide_page_title, R.string.guide_page_subtitle, sm1VarB4, k50.i(4293571336L));
+        y = et2Var18;
+        et2 et2Var19 = new et2("ABOUT", 18, R.string.setup_page_about_title, R.string.setup_page_about_subtitle, vn0.L(), k50.i(4284773515L));
+        z = et2Var19;
+        et2[] et2VarArr = {et2Var, et2Var2, et2Var3, et2Var4, et2Var5, et2Var6, et2Var7, et2Var8, et2Var9, et2Var10, et2Var11, et2Var12, et2Var13, et2Var14, et2Var15, et2Var16, et2Var17, et2Var18, et2Var19};
+        B = et2VarArr;
+        C = new b51(et2VarArr);
+    }
+
+    public et2(String str, int i, int i2, int i3, sm1 sm1Var, long j2) {
+        this.a = i2;
+        this.b = i3;
+        this.c = sm1Var;
+        this.d = j2;
+    }
+
+    public static et2 valueOf(String str) {
+        return (et2) Enum.valueOf(et2.class, str);
+    }
+
+    public static et2[] values() {
+        return (et2[]) B.clone();
+    }
+}

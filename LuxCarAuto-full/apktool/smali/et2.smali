@@ -1,0 +1,46 @@
+.class public final Let2;
+.super Lws2;
+.source "SourceFile"
+
+
+# instance fields
+.field public final d:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 3
+
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    invoke-static {p1}, Lbc9;->j(Ljava/lang/String;)Landroid/os/Bundle;
+
+    move-result-object v0
+
+    invoke-static {p1}, Lbc9;->j(Ljava/lang/String;)Landroid/os/Bundle;
+
+    move-result-object v1
+
+    sget-object v2, Li92;->a:Li92;
+
+    invoke-direct {p0, v0, v1, v2}, Lzm1;-><init>(Landroid/os/Bundle;Landroid/os/Bundle;Ljava/util/Set;)V
+
+    iput-object p1, p0, Let2;->d:Ljava/lang/String;
+
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
+    move-result p0
+
+    if-lez p0, :cond_0
+
+    return-void
+
+    :cond_0
+    const-string p0, "serverClientId should not be empty"
+
+    invoke-static {p0}, Llj0;->k(Ljava/lang/String;)V
+
+    const/4 p0, 0x0
+
+    throw p0
+.end method

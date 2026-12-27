@@ -1,0 +1,6 @@
+.class public interface abstract Lx41;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lvo4;

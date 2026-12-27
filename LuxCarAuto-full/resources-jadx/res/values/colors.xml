@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#f3f7f6</color>
+    <color name="call_notification_answer_color">#1d873b</color>
+    <color name="call_notification_decline_color">#d93025</color>
+    <color name="exo_black_opacity_60">#98000000</color>
+    <color name="exo_black_opacity_70">#b3000000</color>
+    <color name="exo_bottom_bar_background">#b0000000</color>
+    <color name="exo_edit_mode_background_color">#fff4f3f0</color>
+    <color name="exo_styled_error_message_background">#80808080</color>
+    <color name="exo_white">#ffffff</color>
+    <color name="exo_white_opacity_70">#b3ffffff</color>
+    <color name="ic_launcher_bg">#ffffff</color>
+    <color name="maplibre_blue">#1e8cab</color>
+    <color name="maplibre_gray">#7d7f80</color>
+    <color name="maplibre_gray_dark">#5f5f5f</color>
+    <color name="maplibre_location_layer_blue">#4a90e2</color>
+</resources>

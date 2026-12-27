@@ -1,0 +1,9 @@
+package defpackage;
+
+import java.util.Collection;
+import java.util.Set;
+
+/* JADX INFO: loaded from: classes.dex */
+public interface uk8 extends Collection {
+    Set zza();
+}

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="about_features">
+        <item>Split screen: open maps, music and apps side by side, each in its own pane.</item>
+        <item>LuxMap: maps and spoken navigation, address search, 3D car marker.</item>
+        <item>LuxTube: YouTube video and music, with voice search.</item>
+        <item>Web and TikTok: open websites and watch TikTok on the car screen.</item>
+        <item>Messages: read, hear aloud and answer by voice in Zalo, Messenger, Telegram, WhatsApp and Viber.</item>
+        <item>Voice assistant: open apps, navigate and play music with your hands on the wheel.</item>
+        <item>Driving tools: speed alerts, phone heat warnings, steering-wheel track and pause buttons.</item>
+        <item>Self-updating: the app tells you about new versions and installs them itself.</item>
+    </string-array>
+    <string-array name="exo_controls_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>Normal</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </string-array>
+    <string-array name="strain_levels">
+        <item>normal</item>
+        <item>warm</item>
+        <item>hot</item>
+        <item>very hot</item>
+        <item>critical</item>
+        <item>emergency</item>
+        <item>about to shut down</item>
+    </string-array>
+</resources>

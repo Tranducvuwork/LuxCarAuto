@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="strain_levels">
+        <item>bình thường</item>
+        <item>hơi ấm</item>
+        <item>nóng</item>
+        <item>rất nóng</item>
+        <item>nguy hiểm</item>
+        <item>khẩn cấp</item>
+        <item>sắp tắt máy</item>
+    </string-array>
+</resources>

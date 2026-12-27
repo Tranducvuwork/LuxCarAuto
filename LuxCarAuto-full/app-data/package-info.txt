@@ -1,0 +1,537 @@
+Activity Resolver Table:
+  Full MIME Types:
+      audio/*:
+        6d5d856 com.carluxury.auto/androidx.media3.session.BluetoothValidationActivity filter 97b80d7
+          Action: "android.intent.action.VIEW"
+          Scheme: "content"
+          Authority: "media": -1
+          Path: "PatternMatcher{PREFIX: /internal/audio/media/}"
+          StaticType: "audio"
+          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
+      text/plain:
+        988dffb com.carluxury.auto/com.carluxury.launcher.auto.ShareToCarActivity filter aa80818
+          Action: "android.intent.action.SEND"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/plain"
+
+  Base MIME Types:
+      text:
+        988dffb com.carluxury.auto/com.carluxury.launcher.auto.ShareToCarActivity filter aa80818
+          Action: "android.intent.action.SEND"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/plain"
+
+  Wild MIME Types:
+      audio:
+        6d5d856 com.carluxury.auto/androidx.media3.session.BluetoothValidationActivity filter 97b80d7
+          Action: "android.intent.action.VIEW"
+          Scheme: "content"
+          Authority: "media": -1
+          Path: "PatternMatcher{PREFIX: /internal/audio/media/}"
+          StaticType: "audio"
+          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
+
+  Schemes:
+      geo:
+        988dffb com.carluxury.auto/com.carluxury.launcher.auto.ShareToCarActivity filter 692f271
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Scheme: "geo"
+      content:
+        6d5d856 com.carluxury.auto/androidx.media3.session.BluetoothValidationActivity filter 97b80d7
+          Action: "android.intent.action.VIEW"
+          Scheme: "content"
+          Authority: "media": -1
+          Path: "PatternMatcher{PREFIX: /internal/audio/media/}"
+          StaticType: "audio"
+          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
+
+  Non-Data Actions:
+      android.intent.action.MAIN:
+        168d539 com.carluxury.auto/.ui.MainActivity filter db0577e
+          Action: "android.intent.action.MAIN"
+          Category: "android.intent.category.LAUNCHER"
+      android.intent.action.VOICE_COMMAND:
+        831d4df com.carluxury.auto/.ui.VoiceCommandActivity filter f8dc52c
+          Action: "android.intent.action.VOICE_COMMAND"
+          Category: "android.intent.category.DEFAULT"
+      android.hardware.usb.action.USB_ACCESSORY_ATTACHED:
+        d788bf5 com.carluxury.auto/.transport.UsbAccessoryActivity filter b766d8a
+          Action: "android.hardware.usb.action.USB_ACCESSORY_ATTACHED"
+
+  MIME Typed Actions:
+      android.intent.action.SEND:
+        988dffb com.carluxury.auto/com.carluxury.launcher.auto.ShareToCarActivity filter aa80818
+          Action: "android.intent.action.SEND"
+          Category: "android.intent.category.DEFAULT"
+          StaticType: "text/plain"
+      android.intent.action.VIEW:
+        6d5d856 com.carluxury.auto/androidx.media3.session.BluetoothValidationActivity filter 97b80d7
+          Action: "android.intent.action.VIEW"
+          Scheme: "content"
+          Authority: "media": -1
+          Path: "PatternMatcher{PREFIX: /internal/audio/media/}"
+          StaticType: "audio"
+          mPriority=0, mOrder=0, mHasStaticPartialTypes=true, mHasDynamicPartialTypes=false
+
+Receiver Resolver Table:
+  Non-Data Actions:
+      android.intent.action.QUICKBOOT_POWERON:
+        8bc230 com.carluxury.auto/com.carluxury.launcher.stage.BridgeBootReceiver filter 1cc7ea9
+          Action: "android.intent.action.QUICKBOOT_POWERON"
+          Action: "com.htc.intent.action.QUICKBOOT_POWERON"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.MY_PACKAGE_REPLACED"
+      com.htc.intent.action.QUICKBOOT_POWERON:
+        8bc230 com.carluxury.auto/com.carluxury.launcher.stage.BridgeBootReceiver filter 1cc7ea9
+          Action: "android.intent.action.QUICKBOOT_POWERON"
+          Action: "com.htc.intent.action.QUICKBOOT_POWERON"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.MY_PACKAGE_REPLACED"
+      androidx.profileinstaller.action.SAVE_PROFILE:
+        25f9c2e com.carluxury.auto/androidx.profileinstaller.ProfileInstallReceiver filter dc55c65
+          Action: "androidx.profileinstaller.action.SAVE_PROFILE"
+      android.bluetooth.device.action.UUID:
+        8218dc4 com.carluxury.auto/.service.WirelessReceiver filter 91344ad
+          Action: "android.bluetooth.device.action.UUID"
+          Action: "android.bluetooth.device.action.ACL_CONNECTED"
+          Action: "android.bluetooth.device.action.ACL_DISCONNECTED"
+      android.bluetooth.device.action.ACL_CONNECTED:
+        8218dc4 com.carluxury.auto/.service.WirelessReceiver filter 91344ad
+          Action: "android.bluetooth.device.action.UUID"
+          Action: "android.bluetooth.device.action.ACL_CONNECTED"
+          Action: "android.bluetooth.device.action.ACL_DISCONNECTED"
+      androidx.profileinstaller.action.INSTALL_PROFILE:
+        25f9c2e com.carluxury.auto/androidx.profileinstaller.ProfileInstallReceiver filter ddfb3cf
+          Action: "androidx.profileinstaller.action.INSTALL_PROFILE"
+      androidx.profileinstaller.action.SKIP_FILE:
+        25f9c2e com.carluxury.auto/androidx.profileinstaller.ProfileInstallReceiver filter 222d15c
+          Action: "androidx.profileinstaller.action.SKIP_FILE"
+      androidx.profileinstaller.action.BENCHMARK_OPERATION:
+        25f9c2e com.carluxury.auto/androidx.profileinstaller.ProfileInstallReceiver filter a4d4d3a
+          Action: "androidx.profileinstaller.action.BENCHMARK_OPERATION"
+      android.intent.action.BOOT_COMPLETED:
+        6ef23e2 com.carluxury.auto/.service.BootReceiver filter 38d5373
+          Action: "android.intent.action.BOOT_COMPLETED"
+        8bc230 com.carluxury.auto/com.carluxury.launcher.stage.BridgeBootReceiver filter 1cc7ea9
+          Action: "android.intent.action.QUICKBOOT_POWERON"
+          Action: "com.htc.intent.action.QUICKBOOT_POWERON"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.MY_PACKAGE_REPLACED"
+      android.intent.action.MY_PACKAGE_REPLACED:
+        8bc230 com.carluxury.auto/com.carluxury.launcher.stage.BridgeBootReceiver filter 1cc7ea9
+          Action: "android.intent.action.QUICKBOOT_POWERON"
+          Action: "com.htc.intent.action.QUICKBOOT_POWERON"
+          Action: "android.intent.action.BOOT_COMPLETED"
+          Action: "android.intent.action.MY_PACKAGE_REPLACED"
+      android.bluetooth.device.action.ACL_DISCONNECTED:
+        8218dc4 com.carluxury.auto/.service.WirelessReceiver filter 91344ad
+          Action: "android.bluetooth.device.action.UUID"
+          Action: "android.bluetooth.device.action.ACL_CONNECTED"
+          Action: "android.bluetooth.device.action.ACL_DISCONNECTED"
+
+Service Resolver Table:
+  Non-Data Actions:
+      androidx.media3.session.MediaSessionService:
+        eec1760 com.carluxury.auto/app.tubehaus.android.PlaybackService filter de56419
+          Action: "androidx.media3.session.MediaSessionService"
+      android.companion.CompanionDeviceService:
+        a330306 com.carluxury.auto/.service.CarCompanionService filter f484dc7 permission android.permission.BIND_COMPANION_DEVICE_SERVICE
+          Action: "android.companion.CompanionDeviceService"
+      android.service.notification.NotificationListenerService:
+        b9a748 com.carluxury.auto/.notify.CarNotificationListener filter 9b459e1 permission android.permission.BIND_NOTIFICATION_LISTENER_SERVICE
+          Action: "android.service.notification.NotificationListenerService"
+        865eff4 com.carluxury.auto/com.carluxury.launcher.media.MediaNotificationListener filter d3bb31d permission android.permission.BIND_NOTIFICATION_LISTENER_SERVICE
+          Action: "android.service.notification.NotificationListenerService"
+      android.accessibilityservice.AccessibilityService:
+        86c4992 com.carluxury.auto/com.carluxury.launcher.stage.DebugAssistService filter d71ff63 permission android.permission.BIND_ACCESSIBILITY_SERVICE
+          Action: "android.accessibilityservice.AccessibilityService"
+
+Domain verification status:
+
+Permissions:
+  Permission [com.carluxury.auto.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION] (4a31f):
+    sourcePackage=com.carluxury.auto
+    uid=11917 gids=[] type=0 prot=signature
+    perm=PermissionInfo{870d6c3 com.carluxury.auto.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION}
+    flags=0x0
+
+Registered ContentProviders:
+  com.carluxury.auto/rikka.shizuku.ShizukuProvider:
+    Provider{74d0b40 com.carluxury.auto/rikka.shizuku.ShizukuProvider}
+  com.carluxury.auto/androidx.startup.InitializationProvider:
+    Provider{8bb7a79 com.carluxury.auto/androidx.startup.InitializationProvider}
+  com.carluxury.auto/com.carluxury.launcher.stage.StageSurfaceProvider:
+    Provider{9ba33be com.carluxury.auto/com.carluxury.launcher.stage.StageSurfaceProvider}
+  com.carluxury.auto/app.tubehaus.android.ArtProvider:
+    Provider{3001c1f com.carluxury.auto/app.tubehaus.android.ArtProvider}
+  com.carluxury.auto/androidx.core.content.FileProvider:
+    Provider{e979b6c com.carluxury.auto/androidx.core.content.FileProvider}
+  com.carluxury.auto/com.google.mlkit.common.internal.MlKitInitProvider:
+    Provider{9704535 com.carluxury.auto/com.google.mlkit.common.internal.MlKitInitProvider}
+
+ContentProvider Authorities:
+  [com.carluxury.auto.stagesurface]:
+    Provider{9ba33be com.carluxury.auto/com.carluxury.launcher.stage.StageSurfaceProvider}
+      applicationInfo=ApplicationInfo{4a7166c com.carluxury.auto}
+  [com.carluxury.auto.androidx-startup]:
+    Provider{8bb7a79 com.carluxury.auto/androidx.startup.InitializationProvider}
+      applicationInfo=ApplicationInfo{781a435 com.carluxury.auto}
+  [com.carluxury.auto.shizuku]:
+    Provider{74d0b40 com.carluxury.auto/rikka.shizuku.ShizukuProvider}
+      applicationInfo=ApplicationInfo{83940ca com.carluxury.auto}
+  [com.carluxury.auto.mlkitinitprovider]:
+    Provider{9704535 com.carluxury.auto/com.google.mlkit.common.internal.MlKitInitProvider}
+      applicationInfo=ApplicationInfo{85a523b com.carluxury.auto}
+  [com.carluxury.auto.art]:
+    Provider{3001c1f com.carluxury.auto/app.tubehaus.android.ArtProvider}
+      applicationInfo=ApplicationInfo{8252d58 com.carluxury.auto}
+  [com.carluxury.auto.updates]:
+    Provider{e979b6c com.carluxury.auto/androidx.core.content.FileProvider}
+      applicationInfo=ApplicationInfo{5b54eb1 com.carluxury.auto}
+
+Key Set Manager:
+  [com.carluxury.auto]
+      Signing KeySets: 802
+
+Packages:
+  Package [com.carluxury.auto] (9bd2f07):
+    appId=11917
+    pkg=Package{2348383 com.carluxury.auto}
+    codePath=/data/app/~~02JAAZOHj2VF12uKCPkdTQ==/com.carluxury.auto-heQ85n-lSa3A52n9fuKd0Q==
+    resourcePath=/data/app/~~02JAAZOHj2VF12uKCPkdTQ==/com.carluxury.auto-heQ85n-lSa3A52n9fuKd0Q==
+    legacyNativeLibraryDir=/data/app/~~02JAAZOHj2VF12uKCPkdTQ==/com.carluxury.auto-heQ85n-lSa3A52n9fuKd0Q==/lib
+    extractNativeLibs=false
+    primaryCpuAbi=arm64-v8a
+    secondaryCpuAbi=null
+    cpuAbiOverride=null
+    versionCode=10351 minSdk=26 targetSdk=37
+    minExtensionVersions=[]
+    versionName=1.0.351
+    usesNonSdkApi=false
+    splits=[base]
+    apkSigningVersion=2
+    flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privateFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    forceQueryable=false
+    queriesPackages=[com.google.android.projection.gearhead, vn.vietmap.live, com.google.android.tts]
+    queriesIntents=[Intent { act=android.intent.action.TTS_SERVICE }, Intent { act=com.wazemod.api.action.BIND }, Intent { act=com.wazemod.api.action.REQUEST_ACCESS }]
+    dataDir=/data/user/0/com.carluxury.auto
+    supportsScreens=[small, medium, large, xlarge, resizeable, anyDensity]
+    usesOptionalLibraries:
+      androidx.window.extensions
+      androidx.window.sidecar
+    timeStamp=2026-12-26 17:39:02
+    lastUpdateTime=2026-12-26 17:39:15
+    installerPackageName=com.carluxury.auto
+    installerPackageUid=11917
+    initiatingPackageName=com.carluxury.auto
+    originatingPackageName=null
+    packageSource=0
+    appMetadataFilePath=null
+    signatures=PackageSignatures{f47ec04 version:2, signatures:[84777d61], past signatures:[]}
+    installPermissionsFixed=true
+    pkgFlags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ]
+    privatePkgFlags=[ PRIVATE_FLAG_ACTIVITIES_RESIZE_MODE_RESIZEABLE_VIA_SDK_VERSION ALLOW_AUDIO_PLAYBACK_CAPTURE PARTIALLY_DIRECT_BOOT_AWARE PRIVATE_FLAG_ALLOW_NATIVE_HEAP_POINTER_TAGGING ]
+    apexModuleName=null
+    declared permissions:
+      com.carluxury.auto.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: prot=signature
+    requested permissions:
+      android.permission.INTERNET
+      android.permission.SYSTEM_ALERT_WINDOW
+      android.permission.ACCESS_NETWORK_STATE
+      android.permission.ACCESS_WIFI_STATE
+      android.permission.CHANGE_WIFI_STATE
+      android.permission.CHANGE_NETWORK_STATE
+      android.permission.NEARBY_WIFI_DEVICES
+      android.permission.ACCESS_LOCAL_NETWORK
+      android.permission.BLUETOOTH_CONNECT
+      android.permission.BLUETOOTH_SCAN
+      android.permission.BLUETOOTH
+      android.permission.BLUETOOTH_ADMIN
+      android.permission.ACCESS_FINE_LOCATION
+      android.permission.ACCESS_COARSE_LOCATION
+      android.permission.ACCESS_MOCK_LOCATION
+      android.permission.RECORD_AUDIO
+      android.permission.FOREGROUND_SERVICE
+      android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE
+      android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION
+      android.permission.FOREGROUND_SERVICE_MICROPHONE
+      android.permission.FOREGROUND_SERVICE_LOCATION
+      android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+      android.permission.POST_NOTIFICATIONS
+      android.permission.ACCESS_NOTIFICATION_POLICY
+      android.permission.WAKE_LOCK
+      android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+      android.permission.RECEIVE_BOOT_COMPLETED
+      android.permission.REQUEST_OBSERVE_COMPANION_DEVICE_PRESENCE
+      android.permission.REQUEST_COMPANION_RUN_IN_BACKGROUND
+      android.permission.REQUEST_COMPANION_START_FOREGROUND_SERVICES_FROM_BACKGROUND
+      android.permission.READ_PHONE_STATE
+      android.permission.CALL_PHONE
+      android.permission.READ_CALL_LOG
+      android.permission.READ_CONTACTS
+      android.permission.ANSWER_PHONE_CALLS
+      android.permission.MODIFY_AUDIO_SETTINGS
+      android.permission.MODIFY_AUDIO_ROUTING
+      android.permission.CAPTURE_AUDIO_OUTPUT
+      android.permission.QUERY_ALL_PACKAGES
+      android.permission.WRITE_SECURE_SETTINGS
+      android.permission.WRITE_SETTINGS
+      android.permission.CHANGE_WIFI_MULTICAST_STATE
+      android.permission.REQUEST_INSTALL_PACKAGES
+      android.permission.REQUEST_DELETE_PACKAGES
+      android.permission.USE_BIOMETRIC
+      android.permission.USE_FINGERPRINT
+      com.carluxury.auto.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+      moe.shizuku.manager.permission.API_V23
+      android.permission.WRITE_EXTERNAL_STORAGE
+      android.permission.READ_EXTERNAL_STORAGE
+    install permissions:
+      android.permission.WRITE_SETTINGS: granted=false
+      android.permission.MODIFY_AUDIO_SETTINGS: granted=true
+      android.permission.ACCESS_NOTIFICATION_POLICY: granted=true
+      android.permission.MODIFY_AUDIO_ROUTING: granted=false
+      android.permission.ACCESS_MOCK_LOCATION: granted=false
+      android.permission.SYSTEM_ALERT_WINDOW: granted=false
+      android.permission.REQUEST_COMPANION_START_FOREGROUND_SERVICES_FROM_BACKGROUND: granted=true
+      android.permission.CHANGE_NETWORK_STATE: granted=true
+      android.permission.FOREGROUND_SERVICE: granted=true
+      android.permission.RECEIVE_BOOT_COMPLETED: granted=true
+      android.permission.FOREGROUND_SERVICE_LOCATION: granted=true
+      android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS: granted=true
+      android.permission.BLUETOOTH: granted=true
+      android.permission.CHANGE_WIFI_MULTICAST_STATE: granted=true
+      android.permission.INTERNET: granted=true
+      android.permission.REQUEST_OBSERVE_COMPANION_DEVICE_PRESENCE: granted=true
+      android.permission.REQUEST_COMPANION_RUN_IN_BACKGROUND: granted=true
+      android.permission.BLUETOOTH_ADMIN: granted=true
+      android.permission.WRITE_SECURE_SETTINGS: granted=false
+      android.permission.CAPTURE_AUDIO_OUTPUT: granted=false
+      android.permission.CHANGE_WIFI_STATE: granted=true
+      android.permission.ACCESS_NETWORK_STATE: granted=true
+      android.permission.USE_FINGERPRINT: granted=true
+      android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION: granted=true
+      android.permission.FOREGROUND_SERVICE_MICROPHONE: granted=true
+      android.permission.REQUEST_DELETE_PACKAGES: granted=true
+      android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK: granted=true
+      android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE: granted=true
+      android.permission.ACCESS_WIFI_STATE: granted=true
+      android.permission.USE_BIOMETRIC: granted=true
+      android.permission.REQUEST_INSTALL_PACKAGES: granted=false
+      android.permission.QUERY_ALL_PACKAGES: granted=true
+      com.carluxury.auto.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION: granted=true
+      android.permission.WAKE_LOCK: granted=true
+    User 0: ceDataInode=854569 installed=true hidden=false vHidden=1 suspended=false distractionFlags=0 stopped=false notLaunched=false enabled=0 instant=false virtual=false
+      installReason=0
+      firstInstallTime=2026-12-26 17:38:46
+      uninstallReason=0
+      overlay paths:
+        /data/resource-cache/com.android.systemui-neutral-lFPB.frro
+        /data/resource-cache/com.android.systemui-accent-VoSo.frro
+        /data/resource-cache/com.android.systemui-dynamic-co3R.frro
+      lastDisabledCaller: com.carluxury.auto
+      gids=[3002, 3003, 3001]
+      runtime permissions:
+        android.permission.POST_NOTIFICATIONS: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.READ_CALL_LOG: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+        android.permission.ACCESS_FINE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.ANSWER_PHONE_CALLS: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.NEARBY_WIFI_DEVICES: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.BLUETOOTH_CONNECT: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.READ_EXTERNAL_STORAGE: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+        android.permission.ACCESS_COARSE_LOCATION: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.READ_PHONE_STATE: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.CALL_PHONE: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED|RESTRICTION_INSTALLER_EXEMPT]
+        android.permission.RECORD_AUDIO: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.READ_CONTACTS: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+        android.permission.BLUETOOTH_SCAN: granted=false, flags=[ USER_SENSITIVE_WHEN_GRANTED|USER_SENSITIVE_WHEN_DENIED]
+      disabledComponents:
+        com.carluxury.launcher.stage.DebugAssistService
+    User 666: ceDataInode=0 installed=false hidden=false vHidden=1 suspended=false distractionFlags=0 stopped=true notLaunched=true enabled=0 instant=false virtual=false
+      installReason=0
+      firstInstallTime=2026-12-26 17:38:46
+      uninstallReason=0
+      gids=[3002, 3003, 3001]
+      runtime permissions:
+        android.permission.POST_NOTIFICATIONS: granted=false
+        android.permission.READ_CALL_LOG: granted=false, flags=[ APPLY_RESTRICTION]
+        android.permission.ACCESS_FINE_LOCATION: granted=false
+        android.permission.ANSWER_PHONE_CALLS: granted=false
+        android.permission.NEARBY_WIFI_DEVICES: granted=false
+        android.permission.BLUETOOTH_CONNECT: granted=false
+        android.permission.READ_EXTERNAL_STORAGE: granted=false, flags=[ APPLY_RESTRICTION]
+        android.permission.ACCESS_COARSE_LOCATION: granted=false
+        android.permission.READ_PHONE_STATE: granted=false
+        android.permission.CALL_PHONE: granted=false
+        android.permission.WRITE_EXTERNAL_STORAGE: granted=false, flags=[ APPLY_RESTRICTION]
+        android.permission.RECORD_AUDIO: granted=false
+        android.permission.READ_CONTACTS: granted=false
+        android.permission.BLUETOOTH_SCAN: granted=false
+
+Queries:
+  system apps queryable: false
+  queries via forceQueryable:
+  queries via package name:
+    com.carluxury.auto:
+      com.google.android.projection.gearhead
+  queries via component:
+    [com.bbk.facewake,com.android.providers.settings,com.vivo.hover,com.android.networkstack.tethering.inprocess,com.vivo.healthservice,com.vivo.basemanager,com.vivo.accessibilityenhance,com.iqoo.powersaving,com.android.settings,com.android.keychain,com.vivo.audiofx,com.android.dynsystem,com.vivo.assistant,com.android.inputdevices,com.wapi.wapicertmanage,com.vivo.appfilter,com.vivo.doubleinstance,com.vivo.ai.gptagent,com.vivo.vms,com.vivo.pem,com.android.location.fused,com.vivo.faceunlock,com.vivo.voicerecognition,com.vivo.fuelsummary,com.vos.as.vit,com.vivo.globalanimation,com.vivo.voicewakeup,com.vivo.dr,com.vivo.aiengine,com.android.bbklog,com.vivo.gamewatch,com.qti.diagservices,com.vivo.daemonService,com.vivo.smartmultiwindow,com.vivo.minscreen,com.vivo.vivokaraoke,com.vivo.floatingball,com.vivo.smartunlock,android,com.bbk.SuperPowerSave,com.vivo.upslide,com.vivo.vdfs,com.vivo.car.networking,com.vivo.networkstate,com.vivo.setupwizard,com.mobile.cos.iroaming,com.android.server.telecom,com.vivo.permissionmanager,com.vivo.gamecube,com.vivo.abe,com.vivo.pie,com.vivo.fuzzylocationmanager,com.vivo.smartshot,vendor.qti.qesdk.sysservice,com.vivo.fingerprintvit,com.vivo.faceui,com.vivo.vtouch,com.qualcomm.qti.xrvd.service,com.vivo.vibrator4d,com.vivo.epm,com.vivo.sps,com.android.wallpaperbackup,com.android.BBKCrontab,com.vivo.fingerprint,com.android.localtransport,com.vivo.fingerprintui,com.vivo.multinlp]:
+      com.carluxury.auto
+    com.sohu.inputmethod.sogou.vivo:
+      com.carluxury.auto
+    com.vivo.browser:
+      com.carluxury.auto
+    com.vivo.globaldragdrop:
+      com.carluxury.auto
+    com.vivo.hiboard:
+      com.carluxury.auto
+    com.vivo.hybrid:
+      com.carluxury.auto
+    com.vivo.upnpserver:
+      com.carluxury.auto
+    com.vivo.ai.copilot:
+      com.carluxury.auto
+    com.android.VideoPlayer:
+      com.carluxury.auto
+    com.kaixinkan.ugc.video:
+      com.carluxury.auto
+    com.chaozh.iReader:
+      com.carluxury.auto
+    com.google.android.youtube:
+      com.carluxury.auto
+    com.larksuite.suite:
+      com.carluxury.auto
+    com.ebay.mobile:
+      com.carluxury.auto
+    com.google.android.apps.maps:
+      com.carluxury.auto
+    com.phoenix.read:
+      com.carluxury.auto
+    com.ss.android.ugc.trill:
+      com.carluxury.auto
+    com.sunflowergp.vn:
+      com.carluxury.auto
+    com.popularapp.periodcalendar:
+      com.carluxury.auto
+    com.ss.android.ugc.aweme.lite:
+      com.carluxury.auto
+    com.google.android.videos:
+      com.carluxury.auto
+    com.facebook.lite:
+      com.carluxury.auto
+    com.tstudio.emojibatteryicon:
+      com.carluxury.auto
+    com.live.anime.pet.shimeji.onscreen:
+      com.carluxury.auto
+    com.aicleaner.clean.cleanstorage.ai:
+      com.carluxury.auto
+    com.enablestartup.spinwheel.random.wheel:
+      com.carluxury.auto
+    com.mvr.compass.digital:
+      com.carluxury.auto
+    com.funsmile.wallpaper:
+      com.carluxury.auto
+    com.pregnancy.duedate.calculator:
+      com.carluxury.auto
+    com.zapp.learn.piano:
+      com.carluxury.auto
+    com.bellyBloom.pregnancy.tracker:
+      com.carluxury.auto
+    com.livewallpaper.sillysmiles:
+      com.carluxury.auto
+    com.leds.lededgelighting:
+      com.carluxury.auto
+    led.bannerled.scroller.app.pro:
+      com.carluxury.auto
+    com.led.banner.funny:
+      com.carluxury.auto
+    com.dqh.period.tracking:
+      com.carluxury.auto
+    com.minvora.tcgscan.cardcheck:
+      com.carluxury.auto
+    com.livewallpaper4K.sillysmile.funky.parallax3d.funnysmile:
+      com.carluxury.auto
+    com.smile.wallpaper.funny:
+      com.carluxury.auto
+    com.lucas.spin.wheel:
+      com.carluxury.auto
+    controller.remote.game.emulator:
+      com.carluxury.auto
+    co.gameremote:
+      com.carluxury.auto
+    com.satoshi.gameps.remote.play:
+      com.carluxury.auto
+    com.psremoteplay.gameplaycontroller.ps:
+      com.carluxury.auto
+    com.mvr.car.sync:
+      com.carluxury.auto
+    com.origami.paper.folding.craft.guide.relax.learn.magic:
+      com.carluxury.auto
+    com.lucas.tv.castv:
+      com.carluxury.auto
+    com.ss.android.tt.creator:
+      com.carluxury.auto
+    com.skyit.palm.reader:
+      com.carluxury.auto
+    com.skyit.wallpaper.theme:
+      com.carluxury.auto
+    com.lammatech.keyboard.emoji:
+      com.carluxury.auto
+    com.expeditee.cardsport.checkvalue:
+      com.carluxury.auto
+    com.traveloka.android:
+      com.carluxury.auto
+    dto.ee.dmv.genius:
+      com.carluxury.auto
+    com.brainsoft.dmv.permit.driving.test:
+      com.carluxury.auto
+    com.waxmoon.ma.gp:
+      com.carluxury.auto
+    com.lammatech.translatealllanguage:
+      com.carluxury.auto
+    com.origami.learn.orgm:
+      com.carluxury.auto
+    com.origami.fold.paper.tutorial.fun:
+      com.carluxury.auto
+    com.oxstudio.origami.paper.folding.step.by.step.tutorial:
+      com.carluxury.auto
+    com.minvora.profit.scan:
+      com.carluxury.auto
+    com.npn.keyboard.theme:
+      com.carluxury.auto
+    com.banix.drawsound.catsound:
+      com.carluxury.auto
+    com.dqh.drawcatsound:
+      com.carluxury.auto
+    com.lmt.mydmv.android:
+      com.carluxury.auto
+    com.expeditee.tcg.cardscan:
+      com.carluxury.auto
+    com.origami.learn.paper:
+      com.carluxury.auto
+    com.carlink.app:
+      com.carluxury.auto
+  queryable via interaction:
+    User 0:
+      [com.bbk.facewake,com.android.providers.settings,com.vivo.hover,com.android.networkstack.tethering.inprocess,com.vivo.healthservice,com.vivo.basemanager,com.vivo.accessibilityenhance,com.iqoo.powersaving,com.android.settings,com.android.keychain,com.vivo.audiofx,com.android.dynsystem,com.vivo.assistant,com.android.inputdevices,com.wapi.wapicertmanage,com.vivo.appfilter,com.vivo.doubleinstance,com.vivo.ai.gptagent,com.vivo.vms,com.vivo.pem,com.android.location.fused,com.vivo.faceunlock,com.vivo.voicerecognition,com.vivo.fuelsummary,com.vos.as.vit,com.vivo.globalanimation,com.vivo.voicewakeup,com.vivo.dr,com.vivo.aiengine,com.android.bbklog,com.vivo.gamewatch,com.qti.diagservices,com.vivo.daemonService,com.vivo.smartmultiwindow,com.vivo.minscreen,com.vivo.vivokaraoke,com.vivo.floatingball,com.vivo.smartunlock,android,com.bbk.SuperPowerSave,com.vivo.upslide,com.vivo.vdfs,com.vivo.car.networking,com.vivo.networkstate,com.vivo.setupwizard,com.mobile.cos.iroaming,com.android.server.telecom,com.vivo.permissionmanager,com.vivo.gamecube,com.vivo.abe,com.vivo.pie,com.vivo.fuzzylocationmanager,com.vivo.smartshot,vendor.qti.qesdk.sysservice,com.vivo.fingerprintvit,com.vivo.faceui,com.vivo.vtouch,com.qualcomm.qti.xrvd.service,com.vivo.vibrator4d,com.vivo.epm,com.vivo.sps,com.android.wallpaperbackup,com.android.BBKCrontab,com.vivo.fingerprint,com.android.localtransport,com.vivo.fingerprintui,com.vivo.multinlp]:
+        com.carluxury.auto
+      com.sohu.inputmethod.sogou.vivo:
+        com.carluxury.auto
+      [com.google.android.gsf,com.google.android.gms]:
+        com.carluxury.auto
+      com.carluxury.auto:
+        com.android.shell
+    User 666:
+  queryable via uses-library:
+
+Dexopt state:
+  [com.carluxury.auto]
+    path: /data/app/~~02JAAZOHj2VF12uKCPkdTQ==/com.carluxury.auto-heQ85n-lSa3A52n9fuKd0Q==/base.apk
+      arm64: [status=verify] [reason=install] [primary-abi]
+        [location is /data/app/~~02JAAZOHj2VF12uKCPkdTQ==/com.carluxury.auto-heQ85n-lSa3A52n9fuKd0Q==/oat/arm64/base.odex]
+
+Compiler stats:
+  [com.carluxury.auto]
+    (No recorded stats)

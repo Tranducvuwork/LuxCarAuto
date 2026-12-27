@@ -1,0 +1,836 @@
+.class public Landroid/sun/security/pkcs/PKCS8Key;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/security/PrivateKey;
+
+
+# static fields
+.field private static final serialVersionUID:J = -0x353f5f37736abd94L
+
+.field public static final version:Ljava/math/BigInteger;
+
+
+# instance fields
+.field protected algid:Landroid/sun/security/x509/AlgorithmId;
+
+.field protected encodedKey:[B
+
+.field protected key:[B
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    sget-object v0, Ljava/math/BigInteger;->ZERO:Ljava/math/BigInteger;
+
+    sput-object v0, Landroid/sun/security/pkcs/PKCS8Key;->version:Ljava/math/BigInteger;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 11
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method private constructor <init>(Landroid/sun/security/x509/AlgorithmId;[B)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Landroid/sun/security/pkcs/PKCS8Key;->algid:Landroid/sun/security/x509/AlgorithmId;
+
+    iput-object p2, p0, Landroid/sun/security/pkcs/PKCS8Key;->key:[B
+
+    invoke-virtual {p0}, Landroid/sun/security/pkcs/PKCS8Key;->encode()[B
+
+    return-void
+.end method
+
+.method public static buildPKCS8Key(Landroid/sun/security/x509/AlgorithmId;[B)Ljava/security/PrivateKey;
+    .locals 5
+
+    const-string v0, "PrivateKey.PKCS#8."
+
+    new-instance v1, Landroid/sun/security/util/DerOutputStream;
+
+    invoke-direct {v1}, Landroid/sun/security/util/DerOutputStream;-><init>()V
+
+    invoke-static {v1, p0, p1}, Landroid/sun/security/pkcs/PKCS8Key;->encode(Landroid/sun/security/util/DerOutputStream;Landroid/sun/security/x509/AlgorithmId;[B)V
+
+    new-instance v2, Ljava/security/spec/PKCS8EncodedKeySpec;
+
+    invoke-virtual {v1}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
+
+    move-result-object v1
+
+    invoke-direct {v2, v1}, Ljava/security/spec/PKCS8EncodedKeySpec;-><init>([B)V
+
+    :try_start_0
+    invoke-virtual {p0}, Landroid/sun/security/x509/AlgorithmId;->getName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Ljava/security/KeyFactory;->getInstance(Ljava/lang/String;)Ljava/security/KeyFactory;
+
+    move-result-object v1
+
+    invoke-virtual {v1, v2}, Ljava/security/KeyFactory;->generatePrivate(Ljava/security/spec/KeySpec;)Ljava/security/PrivateKey;
+
+    move-result-object p0
+    :try_end_0
+    .catch Ljava/security/NoSuchAlgorithmException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/security/spec/InvalidKeySpecException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-object p0
+
+    :catch_0
+    const-string v1, ""
+
+    const/4 v2, 0x0
+
+    :try_start_1
+    const-string v3, "SUN"
+
+    invoke-static {v3}, Ljava/security/Security;->getProvider(Ljava/lang/String;)Ljava/security/Provider;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_3
+
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    invoke-direct {v4, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p0}, Landroid/sun/security/x509/AlgorithmId;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v4, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v3, v0}, Ljava/security/Provider;->getProperty(Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v1
+    :try_end_1
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_1 .. :try_end_1} :catch_3
+    .catch Ljava/lang/InstantiationException; {:try_start_1 .. :try_end_1} :catch_3
+    .catch Ljava/lang/IllegalAccessException; {:try_start_1 .. :try_end_1} :catch_2
+
+    if-eqz v1, :cond_2
+
+    :try_start_2
+    invoke-static {v1}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object v0
+    :try_end_2
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_2 .. :try_end_2} :catch_1
+    .catch Ljava/lang/InstantiationException; {:try_start_2 .. :try_end_2} :catch_3
+    .catch Ljava/lang/IllegalAccessException; {:try_start_2 .. :try_end_2} :catch_2
+
+    goto :goto_0
+
+    :catch_1
+    :try_start_3
+    invoke-static {}, Ljava/lang/ClassLoader;->getSystemClassLoader()Ljava/lang/ClassLoader;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, v1}, Ljava/lang/ClassLoader;->loadClass(Ljava/lang/String;)Ljava/lang/Class;
+
+    move-result-object v0
+
+    goto :goto_0
+
+    :cond_0
+    move-object v0, v2
+
+    :goto_0
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Ljava/lang/Class;->newInstance()Ljava/lang/Object;
+
+    move-result-object v0
+
+    goto :goto_1
+
+    :cond_1
+    move-object v0, v2
+
+    :goto_1
+    instance-of v3, v0, Landroid/sun/security/pkcs/PKCS8Key;
+
+    if-eqz v3, :cond_4
+
+    check-cast v0, Landroid/sun/security/pkcs/PKCS8Key;
+
+    iput-object p0, v0, Landroid/sun/security/pkcs/PKCS8Key;->algid:Landroid/sun/security/x509/AlgorithmId;
+
+    iput-object p1, v0, Landroid/sun/security/pkcs/PKCS8Key;->key:[B
+
+    invoke-virtual {v0}, Landroid/sun/security/pkcs/PKCS8Key;->parseKeyBits()V
+
+    return-object v0
+
+    :cond_2
+    new-instance v0, Ljava/lang/InstantiationException;
+
+    invoke-direct {v0}, Ljava/lang/InstantiationException;-><init>()V
+
+    throw v0
+
+    :cond_3
+    new-instance v0, Ljava/lang/InstantiationException;
+
+    invoke-direct {v0}, Ljava/lang/InstantiationException;-><init>()V
+
+    throw v0
+    :try_end_3
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_3 .. :try_end_3} :catch_3
+    .catch Ljava/lang/InstantiationException; {:try_start_3 .. :try_end_3} :catch_3
+    .catch Ljava/lang/IllegalAccessException; {:try_start_3 .. :try_end_3} :catch_2
+
+    :catch_2
+    const-string p0, " [internal error]"
+
+    invoke-static {v1, p0}, Lvc5;->k(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Luv2;->k(Ljava/lang/String;)V
+
+    return-object v2
+
+    :catch_3
+    :cond_4
+    new-instance v0, Landroid/sun/security/pkcs/PKCS8Key;
+
+    invoke-direct {v0}, Landroid/sun/security/pkcs/PKCS8Key;-><init>()V
+
+    iput-object p0, v0, Landroid/sun/security/pkcs/PKCS8Key;->algid:Landroid/sun/security/x509/AlgorithmId;
+
+    iput-object p1, v0, Landroid/sun/security/pkcs/PKCS8Key;->key:[B
+
+    return-object v0
+.end method
+
+.method public static encode(Landroid/sun/security/util/DerOutputStream;Landroid/sun/security/x509/AlgorithmId;[B)V
+    .locals 2
+
+    .line 45
+    new-instance v0, Landroid/sun/security/util/DerOutputStream;
+
+    invoke-direct {v0}, Landroid/sun/security/util/DerOutputStream;-><init>()V
+
+    .line 46
+    sget-object v1, Landroid/sun/security/pkcs/PKCS8Key;->version:Ljava/math/BigInteger;
+
+    invoke-virtual {v0, v1}, Landroid/sun/security/util/DerOutputStream;->putInteger(Ljava/math/BigInteger;)V
+
+    .line 47
+    invoke-virtual {p1, v0}, Landroid/sun/security/x509/AlgorithmId;->encode(Landroid/sun/security/util/DerOutputStream;)V
+
+    .line 48
+    invoke-virtual {v0, p2}, Landroid/sun/security/util/DerOutputStream;->putOctetString([B)V
+
+    const/16 p1, 0x30
+
+    .line 49
+    invoke-virtual {p0, p1, v0}, Landroid/sun/security/util/DerOutputStream;->write(BLandroid/sun/security/util/DerOutputStream;)V
+
+    return-void
+.end method
+
+.method public static parse(Landroid/sun/security/util/DerValue;)Landroid/sun/security/pkcs/PKCS8Key;
+    .locals 1
+
+    invoke-static {p0}, Landroid/sun/security/pkcs/PKCS8Key;->parseKey(Landroid/sun/security/util/DerValue;)Ljava/security/PrivateKey;
+
+    move-result-object p0
+
+    instance-of v0, p0, Landroid/sun/security/pkcs/PKCS8Key;
+
+    if-eqz v0, :cond_0
+
+    check-cast p0, Landroid/sun/security/pkcs/PKCS8Key;
+
+    return-object p0
+
+    :cond_0
+    const-string p0, "Provider did not return PKCS8Key"
+
+    invoke-static {p0}, Luv2;->k(Ljava/lang/String;)V
+
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public static parseKey(Landroid/sun/security/util/DerValue;)Ljava/security/PrivateKey;
+    .locals 5
+
+    iget-byte v0, p0, Landroid/sun/security/util/DerValue;->tag:B
+
+    const/16 v1, 0x30
+
+    const/4 v2, 0x0
+
+    const-string v3, "corrupt private key"
+
+    if-ne v0, v1, :cond_2
+
+    iget-object v0, p0, Landroid/sun/security/util/DerValue;->data:Landroid/sun/security/util/DerInputStream;
+
+    invoke-virtual {v0}, Landroid/sun/security/util/DerInputStream;->getBigInteger()Ljava/math/BigInteger;
+
+    move-result-object v0
+
+    sget-object v1, Landroid/sun/security/pkcs/PKCS8Key;->version:Ljava/math/BigInteger;
+
+    invoke-virtual {v1, v0}, Ljava/math/BigInteger;->equals(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    iget-object v0, p0, Landroid/sun/security/util/DerValue;->data:Landroid/sun/security/util/DerInputStream;
+
+    invoke-virtual {v0}, Landroid/sun/security/util/DerInputStream;->getDerValue()Landroid/sun/security/util/DerValue;
+
+    move-result-object v0
+
+    invoke-static {v0}, Landroid/sun/security/x509/AlgorithmId;->parse(Landroid/sun/security/util/DerValue;)Landroid/sun/security/x509/AlgorithmId;
+
+    move-result-object v0
+
+    :try_start_0
+    iget-object v1, p0, Landroid/sun/security/util/DerValue;->data:Landroid/sun/security/util/DerInputStream;
+
+    invoke-virtual {v1}, Landroid/sun/security/util/DerInputStream;->getOctetString()[B
+
+    move-result-object v1
+
+    invoke-static {v0, v1}, Landroid/sun/security/pkcs/PKCS8Key;->buildPKCS8Key(Landroid/sun/security/x509/AlgorithmId;[B)Ljava/security/PrivateKey;
+
+    move-result-object v0
+    :try_end_0
+    .catch Ljava/security/InvalidKeyException; {:try_start_0 .. :try_end_0} :catch_0
+
+    iget-object p0, p0, Landroid/sun/security/util/DerValue;->data:Landroid/sun/security/util/DerInputStream;
+
+    invoke-virtual {p0}, Landroid/sun/security/util/DerInputStream;->available()I
+
+    move-result p0
+
+    if-nez p0, :cond_0
+
+    return-object v0
+
+    :cond_0
+    const-string p0, "excess private key"
+
+    invoke-static {p0}, Luv2;->k(Ljava/lang/String;)V
+
+    return-object v2
+
+    :catch_0
+    invoke-static {v3}, Luv2;->k(Ljava/lang/String;)V
+
+    return-object v2
+
+    :cond_1
+    invoke-static {v1}, Landroid/sun/security/util/Debug;->toHexString(Ljava/math/BigInteger;)Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string v1, ", parsed: "
+
+    invoke-static {v0}, Landroid/sun/security/util/Debug;->toHexString(Ljava/math/BigInteger;)Ljava/lang/String;
+
+    move-result-object v0
+
+    const-string v3, "version mismatch: (supported: "
+
+    invoke-static {v3, p0, v1, v0}, Lid6;->m(Ljava/lang/String;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+
+    return-object v2
+
+    :cond_2
+    invoke-static {v3}, Luv2;->k(Ljava/lang/String;)V
+
+    return-object v2
+.end method
+
+.method private readObject(Ljava/io/ObjectInputStream;)V
+    .locals 0
+
+    :try_start_0
+    invoke-virtual {p0, p1}, Landroid/sun/security/pkcs/PKCS8Key;->decode(Ljava/io/InputStream;)V
+    :try_end_0
+    .catch Ljava/security/InvalidKeyException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-void
+
+    :catch_0
+    move-exception p0
+
+    invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
+
+    const-string p1, "deserialized key is invalid: "
+
+    invoke-virtual {p0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0, p1}, Lid6;->t(Ljava/lang/Object;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public decode(Ljava/io/InputStream;)V
+    .locals 4
+
+    const-string v0, "version mismatch: (supported: "
+
+    :try_start_0
+    new-instance v1, Landroid/sun/security/util/DerValue;
+
+    invoke-direct {v1, p1}, Landroid/sun/security/util/DerValue;-><init>(Ljava/io/InputStream;)V
+
+    iget-byte p1, v1, Landroid/sun/security/util/DerValue;->tag:B
+
+    const/16 v2, 0x30
+
+    if-ne p1, v2, :cond_1
+
+    iget-object p1, v1, Landroid/sun/security/util/DerValue;->data:Landroid/sun/security/util/DerInputStream;
+
+    invoke-virtual {p1}, Landroid/sun/security/util/DerInputStream;->getBigInteger()Ljava/math/BigInteger;
+
+    move-result-object p1
+
+    sget-object v2, Landroid/sun/security/pkcs/PKCS8Key;->version:Ljava/math/BigInteger;
+
+    invoke-virtual {p1, v2}, Ljava/math/BigInteger;->equals(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_0
+
+    iget-object p1, v1, Landroid/sun/security/util/DerValue;->data:Landroid/sun/security/util/DerInputStream;
+
+    invoke-virtual {p1}, Landroid/sun/security/util/DerInputStream;->getDerValue()Landroid/sun/security/util/DerValue;
+
+    move-result-object p1
+
+    invoke-static {p1}, Landroid/sun/security/x509/AlgorithmId;->parse(Landroid/sun/security/util/DerValue;)Landroid/sun/security/x509/AlgorithmId;
+
+    move-result-object p1
+
+    iput-object p1, p0, Landroid/sun/security/pkcs/PKCS8Key;->algid:Landroid/sun/security/x509/AlgorithmId;
+
+    iget-object p1, v1, Landroid/sun/security/util/DerValue;->data:Landroid/sun/security/util/DerInputStream;
+
+    invoke-virtual {p1}, Landroid/sun/security/util/DerInputStream;->getOctetString()[B
+
+    move-result-object p1
+
+    iput-object p1, p0, Landroid/sun/security/pkcs/PKCS8Key;->key:[B
+
+    invoke-virtual {p0}, Landroid/sun/security/pkcs/PKCS8Key;->parseKeyBits()V
+
+    iget-object p0, v1, Landroid/sun/security/util/DerValue;->data:Landroid/sun/security/util/DerInputStream;
+
+    invoke-virtual {p0}, Landroid/sun/security/util/DerInputStream;->available()I
+
+    return-void
+
+    :cond_0
+    new-instance p0, Ljava/io/IOException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {v2}, Landroid/sun/security/util/Debug;->toHexString(Ljava/math/BigInteger;)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v0, ", parsed: "
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-static {p1}, Landroid/sun/security/util/Debug;->toHexString(Ljava/math/BigInteger;)Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-direct {p0, p1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+
+    :cond_1
+    new-instance p0, Ljava/security/InvalidKeyException;
+
+    const-string p1, "invalid key format"
+
+    invoke-direct {p0, p1}, Ljava/security/InvalidKeyException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+
+    :catch_0
+    move-exception p0
+
+    new-instance p1, Ljava/security/InvalidKeyException;
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "IOException : "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {p0, v0}, Lvc5;->h(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {p1, p0}, Ljava/security/InvalidKeyException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+.method public decode([B)V
+    .locals 1
+
+    .line 116
+    new-instance v0, Ljava/io/ByteArrayInputStream;
+
+    invoke-direct {v0, p1}, Ljava/io/ByteArrayInputStream;-><init>([B)V
+
+    invoke-virtual {p0, v0}, Landroid/sun/security/pkcs/PKCS8Key;->decode(Ljava/io/InputStream;)V
+
+    return-void
+.end method
+
+.method public final encode(Landroid/sun/security/util/DerOutputStream;)V
+    .locals 1
+
+    .line 44
+    iget-object v0, p0, Landroid/sun/security/pkcs/PKCS8Key;->algid:Landroid/sun/security/x509/AlgorithmId;
+
+    iget-object p0, p0, Landroid/sun/security/pkcs/PKCS8Key;->key:[B
+
+    invoke-static {p1, v0, p0}, Landroid/sun/security/pkcs/PKCS8Key;->encode(Landroid/sun/security/util/DerOutputStream;Landroid/sun/security/x509/AlgorithmId;[B)V
+
+    return-void
+.end method
+
+.method public encode()[B
+    .locals 3
+
+    iget-object v0, p0, Landroid/sun/security/pkcs/PKCS8Key;->encodedKey:[B
+
+    if-nez v0, :cond_0
+
+    :try_start_0
+    new-instance v0, Landroid/sun/security/util/DerOutputStream;
+
+    invoke-direct {v0}, Landroid/sun/security/util/DerOutputStream;-><init>()V
+
+    invoke-virtual {p0, v0}, Landroid/sun/security/pkcs/PKCS8Key;->encode(Landroid/sun/security/util/DerOutputStream;)V
+
+    invoke-virtual {v0}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
+
+    move-result-object v0
+
+    iput-object v0, p0, Landroid/sun/security/pkcs/PKCS8Key;->encodedKey:[B
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    :catch_0
+    move-exception p0
+
+    new-instance v0, Ljava/security/InvalidKeyException;
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "IOException : "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-static {p0, v1}, Lvc5;->h(Ljava/io/IOException;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-direct {v0, p0}, Ljava/security/InvalidKeyException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+
+    :cond_0
+    :goto_0
+    invoke-virtual {v0}, [B->clone()Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, [B
+
+    return-object p0
+.end method
+
+.method public equals(Ljava/lang/Object;)Z
+    .locals 5
+
+    const/4 v0, 0x1
+
+    if-ne p0, p1, :cond_0
+
+    return v0
+
+    :cond_0
+    instance-of v1, p1, Ljava/security/Key;
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_5
+
+    iget-object v1, p0, Landroid/sun/security/pkcs/PKCS8Key;->encodedKey:[B
+
+    if-nez v1, :cond_1
+
+    invoke-virtual {p0}, Landroid/sun/security/pkcs/PKCS8Key;->getEncoded()[B
+
+    move-result-object v1
+
+    :cond_1
+    check-cast p1, Ljava/security/Key;
+
+    invoke-interface {p1}, Ljava/security/Key;->getEncoded()[B
+
+    move-result-object p0
+
+    array-length p1, v1
+
+    array-length v3, p0
+
+    if-eq p1, v3, :cond_2
+
+    return v2
+
+    :cond_2
+    move p1, v2
+
+    :goto_0
+    array-length v3, v1
+
+    if-ge p1, v3, :cond_4
+
+    aget-byte v3, v1, p1
+
+    aget-byte v4, p0, p1
+
+    if-eq v3, v4, :cond_3
+
+    return v2
+
+    :cond_3
+    add-int/lit8 p1, p1, 0x1
+
+    goto :goto_0
+
+    :cond_4
+    return v0
+
+    :cond_5
+    return v2
+.end method
+
+.method public getAlgorithm()Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Landroid/sun/security/pkcs/PKCS8Key;->algid:Landroid/sun/security/x509/AlgorithmId;
+
+    invoke-virtual {p0}, Landroid/sun/security/x509/AlgorithmId;->getName()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public getAlgorithmId()Landroid/sun/security/x509/AlgorithmId;
+    .locals 0
+
+    iget-object p0, p0, Landroid/sun/security/pkcs/PKCS8Key;->algid:Landroid/sun/security/x509/AlgorithmId;
+
+    return-object p0
+.end method
+
+.method public declared-synchronized getEncoded()[B
+    .locals 1
+
+    monitor-enter p0
+
+    :try_start_0
+    invoke-virtual {p0}, Landroid/sun/security/pkcs/PKCS8Key;->encode()[B
+
+    move-result-object v0
+    :try_end_0
+    .catch Ljava/security/InvalidKeyException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_1
+
+    :goto_0
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    throw v0
+
+    :catchall_0
+    move-exception v0
+
+    goto :goto_0
+
+    :catch_0
+    const/4 v0, 0x0
+
+    :goto_1
+    monitor-exit p0
+
+    return-object v0
+.end method
+
+.method public getFormat()Ljava/lang/String;
+    .locals 0
+
+    const-string p0, "PKCS#8"
+
+    return-object p0
+.end method
+
+.method public hashCode()I
+    .locals 3
+
+    invoke-virtual {p0}, Landroid/sun/security/pkcs/PKCS8Key;->getEncoded()[B
+
+    move-result-object p0
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x1
+
+    :goto_0
+    array-length v2, p0
+
+    if-ge v1, v2, :cond_0
+
+    aget-byte v2, p0, v1
+
+    mul-int/2addr v2, v1
+
+    add-int/2addr v0, v2
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    return v0
+.end method
+
+.method public parseKeyBits()V
+    .locals 0
+
+    invoke-virtual {p0}, Landroid/sun/security/pkcs/PKCS8Key;->encode()[B
+
+    return-void
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 3
+
+    new-instance v0, Lnx2;
+
+    invoke-direct {v0}, Lnx2;-><init>()V
+
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "algorithm = "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v2, p0, Landroid/sun/security/pkcs/PKCS8Key;->algid:Landroid/sun/security/x509/AlgorithmId;
+
+    invoke-virtual {v2}, Landroid/sun/security/x509/AlgorithmId;->toString()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, ", unparsed keybits = \n"
+
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object p0, p0, Landroid/sun/security/pkcs/PKCS8Key;->key:[B
+
+    invoke-virtual {v0, p0}, Liw1;->j([B)Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public writeReplace()Ljava/lang/Object;
+    .locals 4
+
+    new-instance v0, Ljava/security/KeyRep;
+
+    sget-object v1, Ljava/security/KeyRep$Type;->PRIVATE:Ljava/security/KeyRep$Type;
+
+    invoke-virtual {p0}, Landroid/sun/security/pkcs/PKCS8Key;->getAlgorithm()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {p0}, Landroid/sun/security/pkcs/PKCS8Key;->getFormat()Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {p0}, Landroid/sun/security/pkcs/PKCS8Key;->getEncoded()[B
+
+    move-result-object p0
+
+    invoke-direct {v0, v1, v2, v3, p0}, Ljava/security/KeyRep;-><init>(Ljava/security/KeyRep$Type;Ljava/lang/String;Ljava/lang/String;[B)V
+
+    return-object v0
+.end method

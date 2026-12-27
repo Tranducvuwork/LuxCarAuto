@@ -1,0 +1,73 @@
+package org.bouncycastle.crypto.macs;
+
+import defpackage.b;
+import defpackage.kv0;
+import org.bouncycastle.crypto.CipherParameters;
+import org.bouncycastle.crypto.InvalidCipherTextException;
+import org.bouncycastle.crypto.Mac;
+import org.bouncycastle.crypto.modes.GCMModeCipher;
+import org.bouncycastle.crypto.params.AEADParameters;
+import org.bouncycastle.crypto.params.KeyParameter;
+import org.bouncycastle.crypto.params.ParametersWithIV;
+
+/* JADX INFO: loaded from: classes2.dex */
+public class GMac implements Mac {
+    private final GCMModeCipher cipher;
+    private final int macSizeBits;
+
+    public GMac(GCMModeCipher gCMModeCipher) {
+        this.cipher = gCMModeCipher;
+        this.macSizeBits = 128;
+    }
+
+    @Override // org.bouncycastle.crypto.Mac
+    public int doFinal(byte[] bArr, int i) {
+        try {
+            return this.cipher.doFinal(bArr, i);
+        } catch (InvalidCipherTextException e) {
+            kv0.j(e);
+            return 0;
+        }
+    }
+
+    @Override // org.bouncycastle.crypto.Mac
+    public String getAlgorithmName() {
+        return this.cipher.getUnderlyingCipher().getAlgorithmName() + "-GMAC";
+    }
+
+    @Override // org.bouncycastle.crypto.Mac
+    public int getMacSize() {
+        return this.macSizeBits / 8;
+    }
+
+    @Override // org.bouncycastle.crypto.Mac
+    public void init(CipherParameters cipherParameters) {
+        if (!(cipherParameters instanceof ParametersWithIV)) {
+            b.i("GMAC requires ParametersWithIV");
+            return;
+        }
+        ParametersWithIV parametersWithIV = (ParametersWithIV) cipherParameters;
+        byte[] iv = parametersWithIV.getIV();
+        this.cipher.init(true, new AEADParameters((KeyParameter) parametersWithIV.getParameters(), this.macSizeBits, iv));
+    }
+
+    @Override // org.bouncycastle.crypto.Mac
+    public void reset() {
+        this.cipher.reset();
+    }
+
+    @Override // org.bouncycastle.crypto.Mac
+    public void update(byte b) {
+        this.cipher.processAADByte(b);
+    }
+
+    @Override // org.bouncycastle.crypto.Mac
+    public void update(byte[] bArr, int i, int i2) {
+        this.cipher.processAADBytes(bArr, i, i2);
+    }
+
+    public GMac(GCMModeCipher gCMModeCipher, int i) {
+        this.cipher = gCMModeCipher;
+        this.macSizeBits = i;
+    }
+}

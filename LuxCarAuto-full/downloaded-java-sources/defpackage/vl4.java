@@ -1,0 +1,32 @@
+package defpackage;
+
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: loaded from: classes.dex */
+public final class vl4 {
+    public static final vl4 a;
+    public static final vl4 b;
+    public static final vl4 c;
+    public static final vl4 d;
+    public static final /* synthetic */ vl4[] e;
+
+    static {
+        vl4 vl4Var = new vl4("UNKNOWN", 0);
+        a = vl4Var;
+        vl4 vl4Var2 = new vl4("SAME_BSSID", 1);
+        b = vl4Var2;
+        vl4 vl4Var3 = new vl4("OTHER_BSSID", 2);
+        c = vl4Var3;
+        vl4 vl4Var4 = new vl4("NOT_SEEN", 3);
+        d = vl4Var4;
+        e = new vl4[]{vl4Var, vl4Var2, vl4Var3, vl4Var4};
+    }
+
+    public static vl4 valueOf(String str) {
+        return (vl4) Enum.valueOf(vl4.class, str);
+    }
+
+    public static vl4[] values() {
+        return (vl4[]) e.clone();
+    }
+}

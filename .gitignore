@@ -1,0 +1,22 @@
+# Signed/unsigned binaries
+*.apk
+*.aab
+*.idsig
+*.dex
+
+# Keystores & signing secrets
+*.jks
+*.keystore
+*.pem
+*.p12
+*.pepk
+*-keystore.properties
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml
+.vscode/

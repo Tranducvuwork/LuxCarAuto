@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="DialogWindowTheme" parent="">
+        <item name="android:windowClipToOutline">false</item>
+    </style>
+    <style name="EdgeToEdgeFloatingDialogTheme" parent="@android:style/Theme.DeviceDefault.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowElevation">0dp</item>
+        <item name="android:windowClipToOutline">false</item>
+    </style>
+    <style name="EdgeToEdgeFloatingDialogWindowTheme" parent="">
+        <item name="android:dialogTheme">@style/EdgeToEdgeFloatingDialogTheme</item>
+    </style>
+    <style name="ExoStyledControls" parent="">
+    </style>
+    <style name="ExoStyledControls.Button" parent="@style/ExoStyledControls">
+        <item name="android:background">?android:attr/selectableItemBackground</item>
+        <item name="android:layout_marginLeft">@dimen/exo_icon_horizontal_margin</item>
+        <item name="android:layout_marginRight">@dimen/exo_icon_horizontal_margin</item>
+        <item name="android:scaleType">1</item>
+    </style>
+    <style name="ExoStyledControls.Button.Bottom" parent="@style/ExoStyledControls.Button">
+        <item name="android:gravity">0x1</item>
+        <item name="android:paddingLeft">@dimen/exo_small_icon_padding_horizontal</item>
+        <item name="android:paddingTop">@dimen/exo_small_icon_padding_vertical</item>
+        <item name="android:paddingRight">@dimen/exo_small_icon_padding_horizontal</item>
+        <item name="android:paddingBottom">@dimen/exo_small_icon_padding_vertical</item>
+        <item name="android:layout_width">@dimen/exo_small_icon_width</item>
+        <item name="android:layout_height">@dimen/exo_small_icon_height</item>
+        <item name="android:layout_marginLeft">@dimen/exo_small_icon_horizontal_margin</item>
+        <item name="android:layout_marginRight">@dimen/exo_small_icon_horizontal_margin</item>
+    </style>
+    <style name="ExoStyledControls.Button.Bottom.CC" parent="@style/ExoStyledControls.Button.Bottom">
+        <item name="android:src">@drawable/exo_styled_controls_subtitle_off</item>
+        <item name="android:contentDescription">@string/exo_controls_cc_disabled_description</item>
+    </style>
+    <style name="ExoStyledControls.Button.Bottom.FullScreen" parent="@style/ExoStyledControls.Button.Bottom">
+        <item name="android:src">@drawable/exo_styled_controls_fullscreen_enter</item>
+        <item name="android:contentDescription">@string/exo_controls_fullscreen_enter_description</item>
+    </style>
+    <style name="ExoStyledControls.Button.Bottom.OverflowHide" parent="@style/ExoStyledControls.Button.Bottom">
+        <item name="android:src">@drawable/exo_styled_controls_overflow_hide</item>
+        <item name="android:contentDescription">@string/exo_controls_overflow_hide_description</item>
+    </style>
+    <style name="ExoStyledControls.Button.Bottom.OverflowShow" parent="@style/ExoStyledControls.Button.Bottom">
+        <item name="android:src">@drawable/exo_styled_controls_overflow_show</item>
+        <item name="android:contentDescription">@string/exo_controls_overflow_show_description</item>
+    </style>
+    <style name="ExoStyledControls.Button.Bottom.RepeatToggle" parent="@style/ExoStyledControls.Button.Bottom">
+        <item name="android:src">@drawable/exo_styled_controls_repeat_off</item>
+        <item name="android:contentDescription">@string/exo_controls_repeat_off_description</item>
+    </style>
+    <style name="ExoStyledControls.Button.Bottom.Settings" parent="@style/ExoStyledControls.Button.Bottom">
+        <item name="android:src">@drawable/exo_styled_controls_settings</item>
+        <item name="android:contentDescription">@string/exo_controls_settings_description</item>
+    </style>
+    <style name="ExoStyledControls.Button.Bottom.Shuffle" parent="@style/ExoStyledControls.Button.Bottom">
+        <item name="android:src">@drawable/exo_styled_controls_shuffle_off</item>
+        <item name="android:contentDescription">@string/exo_controls_shuffle_off_description</item>
+    </style>
+    <style name="ExoStyledControls.Button.Bottom.VR" parent="@style/ExoStyledControls.Button.Bottom">
+        <item name="android:src">@drawable/exo_styled_controls_vr</item>
+        <item name="android:contentDescription">@string/exo_controls_vr_description</item>
+    </style>
+    <style name="ExoStyledControls.Button.Center" parent="@style/ExoStyledControls.Button">
+        <item name="android:background">?android:attr/selectableItemBackgroundBorderless</item>
+        <item name="android:layout_width">@dimen/exo_icon_size</item>
+        <item name="android:layout_height">@dimen/exo_icon_size</item>
+    </style>
+    <style name="ExoStyledControls.Button.Center.FfwdWithAmount" parent="@style/ExoStyledControls.Button.Center">
+        <item name="android:textSize">@dimen/exo_icon_text_size</item>
+        <item name="android:textStyle">0x1</item>
+        <item name="android:textColor">@color/exo_white</item>
+        <item name="android:gravity">0x51</item>
+        <item name="android:background">@drawable/exo_styled_controls_fastforward</item>
+        <item name="android:paddingLeft">0dp</item>
+        <item name="android:paddingRight">0dp</item>
+        <item name="android:paddingBottom">@dimen/exo_icon_padding_bottom</item>
+        <item name="android:foreground">?android:attr/selectableItemBackgroundBorderless</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="backgroundTint">@color/exo_white</item>
+    </style>
+    <style name="ExoStyledControls.Button.Center.Next" parent="@style/ExoStyledControls.Button.Center">
+        <item name="android:padding">@dimen/exo_icon_padding</item>
+        <item name="android:src">@drawable/exo_styled_controls_next</item>
+        <item name="android:contentDescription">@string/exo_controls_next_description</item>
+    </style>
+    <style name="ExoStyledControls.Button.Center.PlayPause" parent="@style/ExoStyledControls.Button.Center">
+        <item name="android:padding">@dimen/exo_icon_padding</item>
+        <item name="android:src">@drawable/exo_styled_controls_play</item>
+        <item name="android:contentDescription">@string/exo_controls_play_description</item>
+    </style>
+    <style name="ExoStyledControls.Button.Center.Previous" parent="@style/ExoStyledControls.Button.Center">
+        <item name="android:padding">@dimen/exo_icon_padding</item>
+        <item name="android:src">@drawable/exo_styled_controls_previous</item>
+        <item name="android:contentDescription">@string/exo_controls_previous_description</item>
+    </style>
+    <style name="ExoStyledControls.Button.Center.RewWithAmount" parent="@style/ExoStyledControls.Button.Center">
+        <item name="android:textSize">@dimen/exo_icon_text_size</item>
+        <item name="android:textStyle">0x1</item>
+        <item name="android:textColor">@color/exo_white</item>
+        <item name="android:gravity">0x51</item>
+        <item name="android:background">@drawable/exo_styled_controls_rewind</item>
+        <item name="android:paddingLeft">0dp</item>
+        <item name="android:paddingRight">0dp</item>
+        <item name="android:paddingBottom">@dimen/exo_icon_padding_bottom</item>
+        <item name="android:foreground">?android:attr/selectableItemBackgroundBorderless</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="backgroundTint">@color/exo_white</item>
+    </style>
+    <style name="ExoStyledControls.TimeBar" parent="@style/ExoStyledControls">
+        <item name="android:layout_height">@dimen/exo_styled_progress_layout_height</item>
+        <item name="bar_gravity">bottom</item>
+        <item name="bar_height">@dimen/exo_styled_progress_bar_height</item>
+        <item name="scrubber_dragged_size">@dimen/exo_styled_progress_dragged_thumb_size</item>
+        <item name="scrubber_enabled_size">@dimen/exo_styled_progress_enabled_thumb_size</item>
+        <item name="touch_target_height">@dimen/exo_styled_progress_touch_target_height</item>
+    </style>
+    <style name="ExoStyledControls.TimeText" parent="@style/ExoStyledControls">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textStyle">0x1</item>
+        <item name="android:gravity">0x11</item>
+        <item name="android:layout_gravity">0x10</item>
+        <item name="android:paddingLeft">4dp</item>
+        <item name="android:paddingRight">4dp</item>
+        <item name="android:layout_width">-2</item>
+        <item name="android:layout_height">-2</item>
+    </style>
+    <style name="ExoStyledControls.TimeText.Duration" parent="@style/ExoStyledControls.TimeText">
+        <item name="android:textColor">@color/exo_white_opacity_70</item>
+        <item name="android:text">@string/exo_controls_time_placeholder</item>
+    </style>
+    <style name="ExoStyledControls.TimeText.Position" parent="@style/ExoStyledControls.TimeText">
+        <item name="android:textColor">@color/exo_white</item>
+        <item name="android:text">@string/exo_controls_time_placeholder</item>
+    </style>
+    <style name="ExoStyledControls.TimeText.Separator" parent="@style/ExoStyledControls.TimeText">
+        <item name="android:textColor">@color/exo_white_opacity_70</item>
+        <item name="android:text">·</item>
+    </style>
+    <style name="Theme.Hidden" parent="@android:style/Theme.DeviceDefault">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+    <style name="Theme.LuxCar" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <style name="Theme.TubeHaus" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+    <style name="maplibre_LocationComponent" parent="">
+        <item name="maplibre_accuracyAlpha">0.15</item>
+        <item name="maplibre_accuracyColor">@color/maplibre_location_layer_blue</item>
+        <item name="maplibre_backgroundDrawable">@drawable/maplibre_user_stroke_icon</item>
+        <item name="maplibre_backgroundDrawableStale">@drawable/maplibre_user_stroke_icon</item>
+        <item name="maplibre_bearingDrawable">@drawable/maplibre_user_bearing_icon</item>
+        <item name="maplibre_elevation">12dp</item>
+        <item name="maplibre_enableStaleState">true</item>
+        <item name="maplibre_foregroundDrawable">@drawable/maplibre_user_icon</item>
+        <item name="maplibre_foregroundDrawableStale">@drawable/maplibre_user_icon_stale</item>
+        <item name="maplibre_gpsDrawable">@drawable/maplibre_user_puck_icon</item>
+        <item name="maplibre_iconPaddingBottom">0</item>
+        <item name="maplibre_iconPaddingLeft">0</item>
+        <item name="maplibre_iconPaddingRight">0</item>
+        <item name="maplibre_iconPaddingTop">0</item>
+        <item name="maplibre_maxZoomIconScale">1</item>
+        <item name="maplibre_minZoomIconScale">0.6</item>
+        <item name="maplibre_pulsingLocationCircleAlpha">0.4</item>
+        <item name="maplibre_pulsingLocationCircleColor">@color/maplibre_location_layer_blue</item>
+        <item name="maplibre_pulsingLocationCircleDuration">2300</item>
+        <item name="maplibre_pulsingLocationCircleEnabled">false</item>
+        <item name="maplibre_pulsingLocationCircleFadeEnabled">true</item>
+        <item name="maplibre_pulsingLocationCircleInterpolator">decelerate</item>
+        <item name="maplibre_pulsingLocationCircleRadius">35</item>
+        <item name="maplibre_staleStateTimeout">30000</item>
+        <item name="maplibre_trackingGesturesManagement">false</item>
+        <item name="maplibre_trackingInitialMoveThreshold">@dimen/maplibre_locationComponentTrackingInitialMoveThreshold</item>
+        <item name="maplibre_trackingMultiFingerMoveThreshold">@dimen/maplibre_locationComponentTrackingMultiFingerMoveThreshold</item>
+    </style>
+</resources>

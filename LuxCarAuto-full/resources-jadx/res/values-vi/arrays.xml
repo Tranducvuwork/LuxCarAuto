@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="about_features">
+        <item>Chia màn hình nhiều ô: mở bản đồ, nhạc và app cạnh nhau, mỗi ô dùng riêng.</item>
+        <item>LuxMap: bản đồ và dẫn đường có giọng đọc, tìm địa chỉ, xe hiện dạng 3D.</item>
+        <item>LuxTube: xem video, nghe nhạc YouTube, tìm bài bằng giọng nói.</item>
+        <item>Web và TikTok: mở trang web, xem TikTok ngay trên màn hình xe.</item>
+        <item>Tin nhắn: xem, nghe đọc to và trả lời bằng giọng nói với Zalo, Messenger, Telegram, WhatsApp, Viber.</item>
+        <item>Trợ lý giọng nói: mở app, chỉ đường, phát nhạc mà không cần rời tay lái.</item>
+        <item>Tiện ích lái xe: cảnh báo tốc độ, báo điện thoại nóng, nút vô lăng chuyển bài và dừng phát.</item>
+        <item>Tự cập nhật: app báo khi có bản mới và cài ngay trong app.</item>
+    </array>
+    <array name="exo_controls_playback_speeds">
+        <item>0,25x</item>
+        <item>0,5x</item>
+        <item>0,75x</item>
+        <item>Bình thường</item>
+        <item>1,25x</item>
+        <item>1,5x</item>
+        <item>2x</item>
+    </array>
+    <array name="strain_levels">
+        <item>bình thường</item>
+        <item>hơi ấm</item>
+        <item>nóng</item>
+        <item>rất nóng</item>
+        <item>nguy hiểm</item>
+        <item>khẩn cấp</item>
+        <item>sắp tắt máy</item>
+    </array>
+</resources>

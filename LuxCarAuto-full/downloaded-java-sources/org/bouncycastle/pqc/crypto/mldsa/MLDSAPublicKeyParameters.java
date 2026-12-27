@@ -1,0 +1,53 @@
+package org.bouncycastle.pqc.crypto.mldsa;
+
+import defpackage.b;
+import defpackage.xe2;
+import org.bouncycastle.util.Arrays;
+
+/* JADX INFO: loaded from: classes2.dex */
+public class MLDSAPublicKeyParameters extends MLDSAKeyParameters {
+    final byte[] rho;
+    final byte[] t1;
+
+    public MLDSAPublicKeyParameters(MLDSAParameters mLDSAParameters, byte[] bArr, byte[] bArr2) {
+        super(false, mLDSAParameters);
+        if (bArr == null) {
+            xe2.m("rho cannot be null");
+            throw null;
+        }
+        if (bArr2 == null) {
+            xe2.m("t1 cannot be null");
+            throw null;
+        }
+        this.rho = Arrays.clone(bArr);
+        this.t1 = Arrays.clone(bArr2);
+    }
+
+    public byte[] getEncoded() {
+        return getEncoded(this.rho, this.t1);
+    }
+
+    public byte[] getRho() {
+        return Arrays.clone(this.rho);
+    }
+
+    public byte[] getT1() {
+        return Arrays.clone(this.t1);
+    }
+
+    public static byte[] getEncoded(byte[] bArr, byte[] bArr2) {
+        return Arrays.concatenate(bArr, bArr2);
+    }
+
+    public MLDSAPublicKeyParameters(MLDSAParameters mLDSAParameters, byte[] bArr) {
+        super(false, mLDSAParameters);
+        this.rho = Arrays.copyOfRange(bArr, 0, 32);
+        byte[] bArrCopyOfRange = Arrays.copyOfRange(bArr, 32, bArr.length);
+        this.t1 = bArrCopyOfRange;
+        if (bArrCopyOfRange.length != 0) {
+            return;
+        }
+        b.i("encoding too short");
+        throw null;
+    }
+}

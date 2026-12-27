@@ -1,0 +1,85 @@
+package org.bouncycastle.jcajce.provider.asymmetric.elgamal;
+
+import defpackage.gs1;
+import defpackage.p05;
+import defpackage.uv2;
+import java.io.IOException;
+import java.security.spec.AlgorithmParameterSpec;
+import java.security.spec.InvalidParameterSpecException;
+import javax.crypto.spec.DHParameterSpec;
+import org.bouncycastle.asn1.ASN1Encoding;
+import org.bouncycastle.asn1.ASN1Primitive;
+import org.bouncycastle.internal.asn1.oiw.ElGamalParameter;
+import org.bouncycastle.jcajce.provider.symmetric.util.BaseAlgorithmParameters;
+import org.bouncycastle.jce.spec.ElGamalParameterSpec;
+
+/* JADX INFO: loaded from: classes2.dex */
+public class AlgorithmParametersSpi extends BaseAlgorithmParameters {
+    ElGamalParameterSpec currentSpec;
+
+    @Override // java.security.AlgorithmParametersSpi
+    public byte[] engineGetEncoded() {
+        try {
+            return new ElGamalParameter(this.currentSpec.getP(), this.currentSpec.getG()).getEncoded(ASN1Encoding.DER);
+        } catch (IOException unused) {
+            p05.t("Error encoding ElGamalParameters");
+            return null;
+        }
+    }
+
+    @Override // java.security.AlgorithmParametersSpi
+    public void engineInit(AlgorithmParameterSpec algorithmParameterSpec) throws InvalidParameterSpecException {
+        if (algorithmParameterSpec instanceof ElGamalParameterSpec) {
+            this.currentSpec = (ElGamalParameterSpec) algorithmParameterSpec;
+        } else if (!(algorithmParameterSpec instanceof DHParameterSpec)) {
+            gs1.i("DHParameterSpec required to initialise a ElGamal algorithm parameters object");
+        } else {
+            DHParameterSpec dHParameterSpec = (DHParameterSpec) algorithmParameterSpec;
+            this.currentSpec = new ElGamalParameterSpec(dHParameterSpec.getP(), dHParameterSpec.getG());
+        }
+    }
+
+    @Override // java.security.AlgorithmParametersSpi
+    public String engineToString() {
+        return "ElGamal Parameters";
+    }
+
+    @Override // org.bouncycastle.jcajce.provider.symmetric.util.BaseAlgorithmParameters
+    public AlgorithmParameterSpec localEngineGetParameterSpec(Class cls) throws InvalidParameterSpecException {
+        if (cls == ElGamalParameterSpec.class || cls == AlgorithmParameterSpec.class) {
+            return this.currentSpec;
+        }
+        if (cls == DHParameterSpec.class) {
+            return new DHParameterSpec(this.currentSpec.getP(), this.currentSpec.getG());
+        }
+        gs1.i("unknown parameter spec passed to ElGamal parameters object.");
+        return null;
+    }
+
+    @Override // java.security.AlgorithmParametersSpi
+    public byte[] engineGetEncoded(String str) {
+        if (isASN1FormatString(str) || str.equalsIgnoreCase("X.509")) {
+            return engineGetEncoded();
+        }
+        return null;
+    }
+
+    @Override // java.security.AlgorithmParametersSpi
+    public void engineInit(byte[] bArr) throws IOException {
+        try {
+            ElGamalParameter elGamalParameter = ElGamalParameter.getInstance(ASN1Primitive.fromByteArray(bArr));
+            this.currentSpec = new ElGamalParameterSpec(elGamalParameter.getP(), elGamalParameter.getG());
+        } catch (ArrayIndexOutOfBoundsException | ClassCastException unused) {
+            uv2.k("Not a valid ElGamal Parameter encoding.");
+        }
+    }
+
+    @Override // java.security.AlgorithmParametersSpi
+    public void engineInit(byte[] bArr, String str) throws IOException {
+        if (isASN1FormatString(str) || str.equalsIgnoreCase("X.509")) {
+            engineInit(bArr);
+        } else {
+            uv2.k("Unknown parameter format ".concat(str));
+        }
+    }
+}

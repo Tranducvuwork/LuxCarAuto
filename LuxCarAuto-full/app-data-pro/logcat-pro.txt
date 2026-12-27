@@ -1,0 +1,73 @@
+--------- beginning of main
+12-26 19:05:39.643  8882  8882 I zygote  : usapPoolSocket.accept() end:null,getFileDescriptor():java.io.FileDescriptor@b668300,fd:23
+12-26 19:05:39.657  8882  8882 I .carluxury.auto: Using CollectorTypeCC GC.
+12-26 19:05:39.664  8882  8882 E .carluxury.auto: Not starting debugger since process cannot load the jdwp agent.
+12-26 19:05:39.800  8882  8882 W OpenGLRenderer: Unknown dataspace 0
+12-26 19:05:39.980  8882  8882 W libc    : Access denied finding property "vendor.display.enable_optimal_refresh_rate"
+12-26 19:05:39.982  8882 11340 I AdrenoGLES-0: QUALCOMM build                   : fc9849b050, Ibccd5936db
+12-26 19:05:39.982  8882 11340 I AdrenoGLES-0: Build Date                       : 11/20/23
+12-26 19:05:39.982  8882 11340 I AdrenoGLES-0: OpenGL ES Shader Compiler Version: EV031.36.08.26
+12-26 19:05:39.982  8882 11340 I AdrenoGLES-0: Local Branch                     : 
+12-26 19:05:39.982  8882 11340 I AdrenoGLES-0: Remote Branch                    : refs/tags/AU_LINUX_ANDROID_LA.VENDOR.1.0.11.00.00.766.892
+12-26 19:05:39.982  8882 11340 I AdrenoGLES-0: Remote Branch                    : NONE
+12-26 19:05:39.982  8882 11340 I AdrenoGLES-0: Reconstruct Branch               : NOTHING
+12-26 19:05:39.982  8882 11340 I AdrenoGLES-0: Build Config                     : S P 12.1.1 AArch64
+12-26 19:05:39.982  8882 11340 I AdrenoGLES-0: Driver Path                      : /vendor/lib64/egl/libGLESv2_adreno.so
+12-26 19:05:39.982  8882 11340 I AdrenoGLES-0: Driver Version                   : 0615.76
+12-26 19:05:39.988  8882 11340 I AdrenoGLES-0: PFP: 0x01710158, ME: 0x00000000
+12-26 19:05:40.006  8882 11340 E OpenGLRenderer: Unable to match the desired swap behavior.
+12-26 19:05:40.116  8882 11328 I DpmTcmClient: RegisterTcmMonitor from: $Proxy2
+12-26 19:05:40.143  8882 11380 I BridgeWifi: job 41001: cầu nối mở
+12-26 19:05:42.746  8882 11310 W LuxCarExit: lần trước app dừng lúc 26/12 19:05:39: bị giết (tín hiệu), tiến trình com.carluxury.auto, đang mở trên màn hình, RAM 161 MB
+12-26 19:05:49.766  8882 11282 W .carluxury.auto: Cleared Reference was only reachable from finalizer (only reported once)
+12-26 19:05:49.776  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~siVfyGFX7rMVlJo5yyLJcQ==/com.android.bbkmusic-kBnK1aGzaeJ2A6sLRZEk9A==/base.apk' with 1 weak references
+12-26 19:05:49.776  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /system/custom/priv-app/AiAgent/AiAgent.apk' with 1 weak references
+12-26 19:05:49.776  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~217OEyBceXL_JrP7Fb3BZw==/com.vivo.carlauncher-Ap03VILeQDe7u-W76i2MSw==/base.apk' with 1 weak references
+12-26 19:05:49.776  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~vO0zxQzCguX-uhE0BDSL7Q==/com.carstream.tech-sWHLa_FmxhK-SyiJCEZBZg==/base.apk' with 1 weak references
+12-26 19:05:49.777  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~ZYAMpFSAMruExXJb0cAXoA==/com.google.android.youtube-2zZoNLgepXjnBK3NXygk3w==/base.apk' with 1 weak references
+12-26 19:05:49.777  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~ZYAMpFSAMruExXJb0cAXoA==/com.google.android.youtube-2zZoNLgepXjnBK3NXygk3w==/split_config.arm64_v8a.apk' with 1 weak references
+12-26 19:05:49.777  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~ZYAMpFSAMruExXJb0cAXoA==/com.google.android.youtube-2zZoNLgepXjnBK3NXygk3w==/split_config.xhdpi.apk' with 1 weak references
+12-26 19:05:49.777  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~ZYAMpFSAMruExXJb0cAXoA==/com.google.android.youtube-2zZoNLgepXjnBK3NXygk3w==/split_config.zh.apk' with 1 weak references
+12-26 19:05:49.777  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/base.apk' with 1 weak references
+12-26 19:05:49.777  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_config.arm64_v8a.apk' with 1 weak references
+12-26 19:05:49.777  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_config.vi.apk' with 1 weak references
+12-26 19:05:49.777  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_config.xxhdpi.apk' with 1 weak references
+12-26 19:05:49.777  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_kakao.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_kakao.config.arm64_v8a.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_line.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_line.config.arm64_v8a.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_line_nonus.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_location.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_location.config.arm64_v8a.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_music_dsp.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_music_dsp.config.arm64_v8a.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_music_dsp.config.vi.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_music_dsp.config.xxhdpi.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_oppo_push.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_pipo_bnpl.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_pipo_bnpl.config.arm64_v8a.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_pipo_bnpl.config.xxhdpi.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_ship.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_ship.config.arm64_v8a.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_ship.config.vi.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_tiktok_font.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_vmsdk.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GZqSyVYl--XTkgdL4V0gZw==/com.ss.android.tt.creator-xWXiVQuNp1jHL_zU-T5tkA==/split_df_vmsdk.config.arm64_v8a.apk' with 1 weak references
+12-26 19:05:49.778  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~IlC11QNu_JE0lnSEw8FPvg==/com.ss.android.ugc.trill-iOIaLevQksFCnYOiHmPuBA==/base.apk' with 1 weak references
+12-26 19:05:49.779  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~IlC11QNu_JE0lnSEw8FPvg==/com.ss.android.ugc.trill-iOIaLevQksFCnYOiHmPuBA==/split_config.arm64_v8a.apk' with 1 weak references
+12-26 19:05:49.779  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~IlC11QNu_JE0lnSEw8FPvg==/com.ss.android.ugc.trill-iOIaLevQksFCnYOiHmPuBA==/split_config.xhdpi.apk' with 1 weak references
+12-26 19:05:49.779  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~IlC11QNu_JE0lnSEw8FPvg==/com.ss.android.ugc.trill-iOIaLevQksFCnYOiHmPuBA==/split_config.zh.apk' with 1 weak references
+12-26 19:05:49.779  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~IlC11QNu_JE0lnSEw8FPvg==/com.ss.android.ugc.trill-iOIaLevQksFCnYOiHmPuBA==/split_df_a_dex.apk' with 1 weak references
+12-26 19:05:49.779  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~IlC11QNu_JE0lnSEw8FPvg==/com.ss.android.ugc.trill-iOIaLevQksFCnYOiHmPuBA==/split_df_kakao.apk' with 1 weak references
+12-26 19:05:49.779  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~IlC11QNu_JE0lnSEw8FPvg==/com.ss.android.ugc.trill-iOIaLevQksFCnYOiHmPuBA==/split_df_kakao.config.arm64_v8a.apk' with 1 weak references
+12-26 19:05:49.779  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~IlC11QNu_JE0lnSEw8FPvg==/com.ss.android.ugc.trill-iOIaLevQksFCnYOiHmPuBA==/split_df_line.apk' with 1 weak references
+12-26 19:05:49.779  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~IlC11QNu_JE0lnSEw8FPvg==/com.ss.android.ugc.trill-iOIaLevQksFCnYOiHmPuBA==/split_df_line.config.arm64_v8a.apk' with 1 weak references
+12-26 19:05:49.779  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~IlC11QNu_JE0lnSEw8FPvg==/com.ss.android.ugc.trill-iOIaLevQksFCnYOiHmPuBA==/split_df_location.apk' with 1 weak references
+12-26 19:05:49.779  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~IlC11QNu_JE0lnSEw8FPvg==/com.ss.android.ugc.trill-iOIaLevQksFCnYOiHmPuBA==/split_df_location.config.arm64_v8a.apk' with 1 weak references
+12-26 19:05:49.779  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~IlC11QNu_JE0lnSEw8FPvg==/com.ss.android.ugc.trill-iOIaLevQksFCnYOiHmPuBA==/split_df_pns_biz.apk' with 1 weak references
+12-26 19:05:49.779  8882 11284 W .carluxury.auto: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~IlC11QNu_JE0lnSEw8FPvg==/com.ss.android.ugc.trill-iOIaLevQksFCnYOiHmPuBA==/split_df_pns_biz.config.arm64_v8a.apk' with 1 weak references
+12-26 19:18:52.038  8882  8882 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-26 19:18:52.038  8882  8882 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-26 19:18:55.354  8882  8882 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-26 19:18:55.354  8882  8882 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-26 19:19:20.761  8882 11282 I .carluxury.auto: Background concurrent copying GC freed 187955(5947KB) AllocSpace objects, 1(24KB) LOS objects, 50% free, 6131KB(RS:3903KB + LOS:2228KB)/11MB, paused 98us,131us total 101.595ms

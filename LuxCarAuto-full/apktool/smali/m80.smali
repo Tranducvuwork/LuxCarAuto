@@ -1,0 +1,67 @@
+.class public final Lm80;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Landroidx/compose/ui/input/pointer/PointerInputEventHandler;
+
+
+# instance fields
+.field public final synthetic a:J
+
+.field public final synthetic b:Lex4;
+
+
+# direct methods
+.method public constructor <init>(JLex4;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-wide p1, p0, Lm80;->a:J
+
+    iput-object p3, p0, Lm80;->b:Lex4;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljs5;Lnk1;)Ljava/lang/Object;
+    .locals 7
+
+    new-instance v4, Ll80;
+
+    iget-wide v0, p0, Lm80;->a:J
+
+    iget-object p0, p0, Lm80;->b:Lex4;
+
+    invoke-direct {v4, v0, v1, p1, p0}, Ll80;-><init>(JLjs5;Lex4;)V
+
+    const/4 v6, 0x7
+
+    const/4 v1, 0x0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    move-object v0, p1
+
+    move-object v5, p2
+
+    invoke-static/range {v0 .. v6}, Lab7;->e(Ljs5;Lxb;Lf80;Loq2;Lyp2;Lnk1;I)Ljava/lang/Object;
+
+    move-result-object p0
+
+    sget-object p1, Lbm1;->a:Lbm1;
+
+    if-ne p0, p1, :cond_0
+
+    return-object p0
+
+    :cond_0
+    sget-object p0, Lvq7;->a:Lvq7;
+
+    return-object p0
+.end method

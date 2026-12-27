@@ -1,0 +1,536 @@
+.class public final Lub;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lm70;
+
+
+# instance fields
+.field public a:Landroid/graphics/Canvas;
+
+.field public b:Landroid/graphics/Rect;
+
+.field public c:Landroid/graphics/Rect;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    sget-object v0, Lvb;->a:Landroid/graphics/Canvas;
+
+    iput-object v0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lje;Lwe;)V
+    .locals 2
+
+    iget-object p0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    invoke-static {p1}, Lba2;->k(Lje;)Landroid/graphics/Bitmap;
+
+    move-result-object p1
+
+    const/4 v0, 0x0
+
+    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result v1
+
+    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result v0
+
+    iget-object p2, p2, Lwe;->a:Landroid/graphics/Paint;
+
+    invoke-virtual {p0, p1, v1, v0, p2}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
+
+    return-void
+.end method
+
+.method public final b(FF)V
+    .locals 0
+
+    iget-object p0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    invoke-virtual {p0, p1, p2}, Landroid/graphics/Canvas;->scale(FF)V
+
+    return-void
+.end method
+
+.method public final c(F)V
+    .locals 0
+
+    iget-object p0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    invoke-virtual {p0, p1}, Landroid/graphics/Canvas;->rotate(F)V
+
+    return-void
+.end method
+
+.method public final d(FJLwe;)V
+    .locals 3
+
+    iget-object p0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    const/16 v0, 0x20
+
+    shr-long v0, p2, v0
+
+    long-to-int v0, v0
+
+    invoke-static {v0}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result v0
+
+    const-wide v1, 0xffffffffL
+
+    and-long/2addr p2, v1
+
+    long-to-int p2, p2
+
+    invoke-static {p2}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result p2
+
+    iget-object p3, p4, Lwe;->a:Landroid/graphics/Paint;
+
+    invoke-virtual {p0, v0, p2, p1, p3}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    return-void
+.end method
+
+.method public final e(Lq22;Lwe;)V
+    .locals 8
+
+    invoke-virtual {p1}, Lq22;->d()I
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    :goto_0
+    if-ge v1, v0, :cond_0
+
+    invoke-virtual {p1, v1}, Lq22;->get(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lso2;
+
+    iget-wide v2, v2, Lso2;->a:J
+
+    iget-object v4, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    const/16 v5, 0x20
+
+    shr-long v5, v2, v5
+
+    long-to-int v5, v5
+
+    invoke-static {v5}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result v5
+
+    const-wide v6, 0xffffffffL
+
+    and-long/2addr v2, v6
+
+    long-to-int v2, v2
+
+    invoke-static {v2}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result v2
+
+    iget-object v3, p2, Lwe;->a:Landroid/graphics/Paint;
+
+    invoke-virtual {v4, v5, v2, v3}, Landroid/graphics/Canvas;->drawPoint(FFLandroid/graphics/Paint;)V
+
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    return-void
+.end method
+
+.method public final f(FFFFFFZLwe;)V
+    .locals 0
+
+    iget-object p0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    iget-object p8, p8, Lwe;->a:Landroid/graphics/Paint;
+
+    invoke-virtual/range {p0 .. p8}, Landroid/graphics/Canvas;->drawArc(FFFFFFZLandroid/graphics/Paint;)V
+
+    return-void
+.end method
+
+.method public final g(Ldf;Lwe;)V
+    .locals 1
+
+    iget-object p0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    instance-of v0, p1, Ldf;
+
+    if-eqz v0, :cond_0
+
+    iget-object p1, p1, Ldf;->a:Landroid/graphics/Path;
+
+    invoke-static {p2}, Lru2;->u(Lwe;)Landroid/graphics/Paint;
+
+    move-result-object p2
+
+    invoke-virtual {p0, p1, p2}, Landroid/graphics/Canvas;->drawPath(Landroid/graphics/Path;Landroid/graphics/Paint;)V
+
+    return-void
+
+    :cond_0
+    const-string p0, "Unable to obtain android.graphics.Path"
+
+    invoke-static {p0}, Lxe2;->t(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final h(Lje;JJJJLwe;)V
+    .locals 8
+
+    iget-object v0, p0, Lub;->b:Landroid/graphics/Rect;
+
+    if-nez v0, :cond_0
+
+    new-instance v0, Landroid/graphics/Rect;
+
+    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+
+    iput-object v0, p0, Lub;->b:Landroid/graphics/Rect;
+
+    new-instance v0, Landroid/graphics/Rect;
+
+    invoke-direct {v0}, Landroid/graphics/Rect;-><init>()V
+
+    iput-object v0, p0, Lub;->c:Landroid/graphics/Rect;
+
+    :cond_0
+    iget-object v0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    invoke-static {p1}, Lba2;->k(Lje;)Landroid/graphics/Bitmap;
+
+    move-result-object p1
+
+    iget-object v1, p0, Lub;->b:Landroid/graphics/Rect;
+
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    const/16 v2, 0x20
+
+    shr-long v3, p2, v2
+
+    long-to-int v3, v3
+
+    iput v3, v1, Landroid/graphics/Rect;->left:I
+
+    const-wide v4, 0xffffffffL
+
+    and-long/2addr p2, v4
+
+    long-to-int p2, p2
+
+    iput p2, v1, Landroid/graphics/Rect;->top:I
+
+    shr-long v6, p4, v2
+
+    long-to-int p3, v6
+
+    add-int/2addr v3, p3
+
+    iput v3, v1, Landroid/graphics/Rect;->right:I
+
+    and-long v6, p4, v4
+
+    long-to-int p3, v6
+
+    add-int/2addr p2, p3
+
+    iput p2, v1, Landroid/graphics/Rect;->bottom:I
+
+    iget-object p0, p0, Lub;->c:Landroid/graphics/Rect;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    shr-long p2, p6, v2
+
+    long-to-int p2, p2
+
+    iput p2, p0, Landroid/graphics/Rect;->left:I
+
+    and-long v6, p6, v4
+
+    long-to-int p3, v6
+
+    iput p3, p0, Landroid/graphics/Rect;->top:I
+
+    shr-long v2, p8, v2
+
+    long-to-int v2, v2
+
+    add-int/2addr p2, v2
+
+    iput p2, p0, Landroid/graphics/Rect;->right:I
+
+    and-long v2, p8, v4
+
+    long-to-int p2, v2
+
+    add-int/2addr p3, p2
+
+    iput p3, p0, Landroid/graphics/Rect;->bottom:I
+
+    move-object/from16 p2, p10
+
+    iget-object p2, p2, Lwe;->a:Landroid/graphics/Paint;
+
+    invoke-virtual {v0, p1, v1, p0, p2}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Rect;Landroid/graphics/Rect;Landroid/graphics/Paint;)V
+
+    return-void
+.end method
+
+.method public final i(FFFFLwe;)V
+    .locals 0
+
+    iget-object p0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    iget-object p5, p5, Lwe;->a:Landroid/graphics/Paint;
+
+    invoke-virtual/range {p0 .. p5}, Landroid/graphics/Canvas;->drawOval(FFFFLandroid/graphics/Paint;)V
+
+    return-void
+.end method
+
+.method public final j(FFFFFFLwe;)V
+    .locals 0
+
+    iget-object p0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    iget-object p7, p7, Lwe;->a:Landroid/graphics/Paint;
+
+    invoke-virtual/range {p0 .. p7}, Landroid/graphics/Canvas;->drawRoundRect(FFFFFFLandroid/graphics/Paint;)V
+
+    return-void
+.end method
+
+.method public final k()V
+    .locals 0
+
+    iget-object p0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    invoke-virtual {p0}, Landroid/graphics/Canvas;->save()I
+
+    return-void
+.end method
+
+.method public final l(JJLwe;)V
+    .locals 6
+
+    iget-object p0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    const/16 v0, 0x20
+
+    shr-long v1, p1, v0
+
+    long-to-int v1, v1
+
+    invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result v1
+
+    const-wide v2, 0xffffffffL
+
+    and-long/2addr p1, v2
+
+    long-to-int p1, p1
+
+    invoke-static {p1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result p2
+
+    shr-long v4, p3, v0
+
+    long-to-int p1, v4
+
+    invoke-static {p1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result p1
+
+    and-long/2addr p3, v2
+
+    long-to-int p3, p3
+
+    invoke-static {p3}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    move-result p4
+
+    iget-object p5, p5, Lwe;->a:Landroid/graphics/Paint;
+
+    move p3, p1
+
+    move p1, v1
+
+    invoke-virtual/range {p0 .. p5}, Landroid/graphics/Canvas;->drawLine(FFFFLandroid/graphics/Paint;)V
+
+    return-void
+.end method
+
+.method public final m()V
+    .locals 1
+
+    iget-object p0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    const/4 v0, 0x0
+
+    invoke-static {p0, v0}, Lk50;->C(Landroid/graphics/Canvas;Z)V
+
+    return-void
+.end method
+
+.method public final n(FFFFLwe;)V
+    .locals 0
+
+    iget-object p0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    invoke-static {p5}, Lru2;->u(Lwe;)Landroid/graphics/Paint;
+
+    move-result-object p5
+
+    invoke-virtual/range {p0 .. p5}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    return-void
+.end method
+
+.method public final o([F)V
+    .locals 1
+
+    invoke-static {p1}, Ldn0;->F([F)Z
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    new-instance v0, Landroid/graphics/Matrix;
+
+    invoke-direct {v0}, Landroid/graphics/Matrix;-><init>()V
+
+    invoke-static {v0, p1}, Lbr1;->K(Landroid/graphics/Matrix;[F)V
+
+    iget-object p0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    invoke-virtual {p0, v0}, Landroid/graphics/Canvas;->concat(Landroid/graphics/Matrix;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public final p(Ldf;)V
+    .locals 1
+
+    iget-object p0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    if-eqz p1, :cond_0
+
+    iget-object p1, p1, Ldf;->a:Landroid/graphics/Path;
+
+    sget-object v0, Landroid/graphics/Region$Op;->INTERSECT:Landroid/graphics/Region$Op;
+
+    invoke-virtual {p0, p1, v0}, Landroid/graphics/Canvas;->clipPath(Landroid/graphics/Path;Landroid/graphics/Region$Op;)Z
+
+    return-void
+
+    :cond_0
+    const-string p0, "Unable to obtain android.graphics.Path"
+
+    invoke-static {p0}, Lxe2;->t(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public final q(FFFFI)V
+    .locals 0
+
+    iget-object p0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    if-nez p5, :cond_0
+
+    sget-object p5, Landroid/graphics/Region$Op;->DIFFERENCE:Landroid/graphics/Region$Op;
+
+    goto :goto_0
+
+    :cond_0
+    sget-object p5, Landroid/graphics/Region$Op;->INTERSECT:Landroid/graphics/Region$Op;
+
+    :goto_0
+    invoke-virtual/range {p0 .. p5}, Landroid/graphics/Canvas;->clipRect(FFFFLandroid/graphics/Region$Op;)Z
+
+    return-void
+.end method
+
+.method public final r(FF)V
+    .locals 0
+
+    iget-object p0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    invoke-virtual {p0, p1, p2}, Landroid/graphics/Canvas;->translate(FF)V
+
+    return-void
+.end method
+
+.method public final s()V
+    .locals 0
+
+    iget-object p0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    invoke-virtual {p0}, Landroid/graphics/Canvas;->restore()V
+
+    return-void
+.end method
+
+.method public final u(Lh83;Lwe;)V
+    .locals 7
+
+    iget-object v0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    iget v1, p1, Lh83;->a:F
+
+    iget v2, p1, Lh83;->b:F
+
+    iget v3, p1, Lh83;->c:F
+
+    iget v4, p1, Lh83;->d:F
+
+    iget-object v5, p2, Lwe;->a:Landroid/graphics/Paint;
+
+    const/16 v6, 0x1f
+
+    invoke-virtual/range {v0 .. v6}, Landroid/graphics/Canvas;->saveLayer(FFFFLandroid/graphics/Paint;I)I
+
+    return-void
+.end method
+
+.method public final v()V
+    .locals 1
+
+    iget-object p0, p0, Lub;->a:Landroid/graphics/Canvas;
+
+    const/4 v0, 0x1
+
+    invoke-static {p0, v0}, Lk50;->C(Landroid/graphics/Canvas;Z)V
+
+    return-void
+.end method

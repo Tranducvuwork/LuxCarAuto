@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="strain_levels">
+        <item>normal</item>
+        <item>warm</item>
+        <item>hot</item>
+        <item>very hot</item>
+        <item>critical</item>
+        <item>emergency</item>
+        <item>about to shut down</item>
+    </string-array>
+</resources>

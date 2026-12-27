@@ -1,0 +1,88 @@
+{
+ "id": "aurora",
+ "version": 1,
+ "order": 20,
+ "name": {
+  "vi": "Cực quang",
+  "en": "Aurora"
+ },
+ "tagline": {
+  "vi": "Ô bo tròn lớn, icon tròn, cực quang trôi chậm",
+  "en": "Big soft rounded panes, round icons, drifting aurora"
+ },
+ "dark": {
+  "accent": "#38E1C6",
+  "bg": [
+   "#030714",
+   "#0A1630"
+  ],
+  "panel": "#CC0B1424",
+  "panelHigh": "#E6142036",
+  "text": "#F2F4F8",
+  "textDim": "#A3ACBB",
+  "dock": "#E6060B16",
+  "cell": "#14FFFFFF",
+  "gridGlass": "#24FFFFFF",
+  "gridRim": "#1FFFFFFF",
+  "overlay": "#E6000000",
+  "menu": "#E6142036",
+  "hairline": "#26FFFFFF",
+  "key": "#1FFFFFFF",
+  "ghost": "#33FFFFFF",
+  "scene": {
+   "kind": "aurora",
+   "colors": [
+    "#22D3EE",
+    "#34D399",
+    "#A855F7"
+   ],
+   "speed": 1,
+   "density": 1
+  },
+  "rim": "#3338E1C6",
+  "style": {
+   "radius": 32,
+   "corners": "round",
+   "font": "sans",
+   "icons": "circle",
+   "rimWidth": 1
+  }
+ },
+ "light": {
+  "accent": "#0E9F8A",
+  "bg": [
+   "#DDEBF5",
+   "#F4F1FA"
+  ],
+  "panel": "#D9FFFFFF",
+  "panelHigh": "#F2FFFFFF",
+  "text": "#14171C",
+  "textDim": "#5B6472",
+  "dock": "#E6EEF4F8",
+  "cell": "#0F000000",
+  "gridGlass": "#14000000",
+  "gridRim": "#1F000000",
+  "overlay": "#E6FFFFFF",
+  "menu": "#F2FFFFFF",
+  "hairline": "#1F000000",
+  "key": "#14000000",
+  "ghost": "#29000000",
+  "scene": {
+   "kind": "aurora",
+   "colors": [
+    "#7DD3FC",
+    "#6EE7B7",
+    "#C4B5FD"
+   ],
+   "speed": 0.8,
+   "density": 0.8
+  },
+  "style": {
+   "radius": 32,
+   "corners": "round",
+   "font": "sans",
+   "icons": "circle",
+   "rimWidth": 1
+  }
+ }
+}
