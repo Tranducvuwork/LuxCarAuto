@@ -458,7 +458,7 @@
     const-string v0, "SHA256withRSA"
 
     :goto_5
-    const-string v1, "LUXCAR"
+    const-string v1, "CARTUBE"
 
     sget-object v2, Lq51;->a:Ljava/nio/charset/Charset;
 
@@ -690,7 +690,7 @@
 
     const-string p0, "User-Agent"
 
-    const-string v0, "LUXCAR"
+    const-string v0, "CARTUBE"
 
     invoke-virtual {p1, p0, v0}, Ljava/net/URLConnection;->setRequestProperty(Ljava/lang/String;Ljava/lang/String;)V
 

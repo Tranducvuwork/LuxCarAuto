@@ -1796,7 +1796,7 @@
 
     const-string v7, "prefix"
 
-    const-string v8, "LUXCAR"
+    const-string v8, "CARTUBE"
 
     invoke-virtual {v0, v7, v8}, Lorg/json/JSONObject;->optString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 

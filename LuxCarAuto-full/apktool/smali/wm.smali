@@ -553,7 +553,7 @@
     return-object v0
 
     :pswitch_5
-    const-string v5, "LuxMap"
+    const-string v5, "CarMap"
 
     invoke-static/range {p1 .. p1}, Lbc9;->i(Ljava/lang/Object;)V
 

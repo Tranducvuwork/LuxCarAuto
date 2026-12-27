@@ -3088,7 +3088,7 @@
 
     const-string v3, "root"
 
-    const-string v4, "LuxTube"
+    const-string v4, "CarTube"
 
     const/4 v5, 0x0
 

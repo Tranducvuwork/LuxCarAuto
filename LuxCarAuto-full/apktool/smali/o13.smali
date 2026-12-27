@@ -276,7 +276,7 @@
     goto :goto_5
 
     :cond_6
-    const-string v6, "LUXCAR"
+    const-string v6, "CARTUBE"
 
     goto :goto_4
 

@@ -2002,7 +2002,7 @@
 
     if-eqz v2, :cond_30
 
-    const-string v3, "LuxCarAutoPro"
+    const-string v3, "CarTube"
 
     invoke-static {v3, v1}, Landroid/content/ClipData;->newPlainText(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Landroid/content/ClipData;
 

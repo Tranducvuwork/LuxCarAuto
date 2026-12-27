@@ -1,0 +1,13 @@
+.class public final La45;
+.super Lx45;
+.source "SourceFile"
+
+
+# virtual methods
+.method public final d()Ljava/lang/String;
+    .locals 0
+
+    const-string p0, "androidx.core.app.NotificationCompat$DecoratedCustomViewStyle"
+
+    return-object p0
+.end method

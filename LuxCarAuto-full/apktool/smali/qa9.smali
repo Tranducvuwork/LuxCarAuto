@@ -575,7 +575,7 @@
 
     move-wide v6, v1
 
-    const-string v1, "LuxMap"
+    const-string v1, "CarMap"
 
     const/4 v2, 0x0
 

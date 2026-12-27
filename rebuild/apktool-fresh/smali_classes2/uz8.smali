@@ -1,0 +1,50 @@
+.class public final Luz8;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lx65;
+
+
+# static fields
+.field public static final a:Luz8;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Luz8;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Luz8;->a:Luz8;
+
+    new-instance v0, Lhm8;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Lhm8;-><init>(I)V
+
+    const-class v1, Lom8;
+
+    invoke-static {v1, v0}, Lz28;->e(Ljava/lang/Class;Lhm8;)Ljava/util/HashMap;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lz28;->m(Ljava/util/HashMap;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
+
+    invoke-static {p1}, Lde5;->k(Ljava/lang/Object;)Ljava/lang/ClassCastException;
+
+    move-result-object p0
+
+    throw p0
+.end method

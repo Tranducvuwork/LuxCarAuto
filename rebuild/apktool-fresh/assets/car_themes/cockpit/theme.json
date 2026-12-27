@@ -1,0 +1,50 @@
+{
+ "id": "cockpit",
+ "version": 1,
+ "order": 40,
+ "name": {
+  "vi": "Buồng lái",
+  "en": "Cockpit"
+ },
+ "tagline": {
+  "vi": "Như xe thể thao",
+  "en": "Like a sports car"
+ },
+ "dark": {
+  "accent": "#06B6D4",
+  "bg": [
+   "#010A10",
+   "#04161F"
+  ],
+  "panel": "#CC03121A",
+  "panelHigh": "#E6071E28",
+  "text": "#E6FCFF",
+  "textDim": "#8CB8C2",
+  "dock": "#E6020A10",
+  "cell": "#14FFFFFF",
+  "gridGlass": "#24FFFFFF",
+  "gridRim": "#1FFFFFFF",
+  "overlay": "#E6000000",
+  "menu": "#E6071E28",
+  "hairline": "#26FFFFFF",
+  "key": "#1FFFFFFF",
+  "ghost": "#33FFFFFF",
+  "scene": {
+   "kind": "radar",
+   "colors": [
+    "#0E7490",
+    "#67E8F9"
+   ],
+   "speed": 1,
+   "density": 1
+  },
+  "rim": "#4006B6D4",
+  "style": {
+   "radius": 18,
+   "corners": "cut",
+   "font": "mono",
+   "icons": "cut",
+   "rimWidth": 1.5
+  }
+ }
+}

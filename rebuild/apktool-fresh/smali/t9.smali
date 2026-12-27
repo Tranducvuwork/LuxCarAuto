@@ -1,0 +1,23 @@
+.class public final Lt9;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Lf9;
+
+.field public final b:Lh9;
+
+
+# direct methods
+.method public constructor <init>(Lh9;Lf9;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p2, p0, Lt9;->a:Lf9;
+
+    iput-object p1, p0, Lt9;->b:Lh9;
+
+    return-void
+.end method

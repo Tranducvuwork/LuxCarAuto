@@ -1,0 +1,124 @@
+.class final Landroidx/credentials/playservices/CredentialProviderPlayServicesImpl$onClearCredential$3$1;
+.super Lbl3;
+.source "SourceFile"
+
+# interfaces
+.implements Lmp2;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Landroidx/credentials/playservices/CredentialProviderPlayServicesImpl;->onClearCredential(Lm71;Landroid/os/CancellationSignal;Ljava/util/concurrent/Executor;Lhl1;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lbl3;",
+        "Lmp2;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic $callback:Lhl1;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lhl1;"
+        }
+    .end annotation
+.end field
+
+.field final synthetic $clearException:Lh76;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lh76;"
+        }
+    .end annotation
+.end field
+
+.field final synthetic $executor:Ljava/util/concurrent/Executor;
+
+
+# direct methods
+.method public static synthetic $r8$lambda$T2CNREWclnozpdsmbRQwPRefiOQ(Lhl1;Lh76;)V
+    .locals 0
+
+    invoke-static {p0, p1}, Landroidx/credentials/playservices/CredentialProviderPlayServicesImpl$onClearCredential$3$1;->invoke$lambda$0(Lhl1;Lh76;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Ljava/util/concurrent/Executor;Lhl1;Lh76;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/concurrent/Executor;",
+            "Lhl1;",
+            "Lh76;",
+            ")V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Landroidx/credentials/playservices/CredentialProviderPlayServicesImpl$onClearCredential$3$1;->$executor:Ljava/util/concurrent/Executor;
+
+    iput-object p2, p0, Landroidx/credentials/playservices/CredentialProviderPlayServicesImpl$onClearCredential$3$1;->$callback:Lhl1;
+
+    iput-object p3, p0, Landroidx/credentials/playservices/CredentialProviderPlayServicesImpl$onClearCredential$3$1;->$clearException:Lh76;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Lbl3;-><init>(I)V
+
+    return-void
+.end method
+
+.method private static final invoke$lambda$0(Lhl1;Lh76;)V
+    .locals 0
+
+    iget-object p1, p1, Lh76;->a:Ljava/lang/Object;
+
+    check-cast p0, Lfn2;
+
+    invoke-virtual {p0, p1}, Lfn2;->F(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public bridge synthetic invoke()Ljava/lang/Object;
+    .locals 0
+
+    .line 16
+    invoke-virtual {p0}, Landroidx/credentials/playservices/CredentialProviderPlayServicesImpl$onClearCredential$3$1;->invoke()V
+
+    sget-object p0, Lmu7;->a:Lmu7;
+
+    return-object p0
+.end method
+
+.method public final invoke()V
+    .locals 4
+
+    iget-object v0, p0, Landroidx/credentials/playservices/CredentialProviderPlayServicesImpl$onClearCredential$3$1;->$executor:Ljava/util/concurrent/Executor;
+
+    iget-object v1, p0, Landroidx/credentials/playservices/CredentialProviderPlayServicesImpl$onClearCredential$3$1;->$callback:Lhl1;
+
+    iget-object p0, p0, Landroidx/credentials/playservices/CredentialProviderPlayServicesImpl$onClearCredential$3$1;->$clearException:Lh76;
+
+    new-instance v2, Landroidx/credentials/playservices/b;
+
+    const/4 v3, 0x0
+
+    invoke-direct {v2, v1, p0, v3}, Landroidx/credentials/playservices/b;-><init>(Lhl1;Ljava/io/Serializable;B)V
+
+    invoke-interface {v0, v2}, Ljava/util/concurrent/Executor;->execute(Ljava/lang/Runnable;)V
+
+    return-void
+.end method

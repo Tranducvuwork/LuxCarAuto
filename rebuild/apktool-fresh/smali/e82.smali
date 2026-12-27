@@ -1,0 +1,43 @@
+.class public final Le82;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final a:Lfn2;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Lfn2;
+
+    const/16 v1, 0xc
+
+    const/4 v2, 0x0
+
+    invoke-direct {v0, v1, v2}, Lfn2;-><init>(BZ)V
+
+    invoke-static {}, Lb82;->d()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v0}, Lfn2;->B()Lo77;
+
+    move-result-object v1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, 0x0
+
+    :goto_0
+    iput-object v1, v0, Lfn2;->b:Ljava/lang/Object;
+
+    sput-object v0, Le82;->a:Lfn2;
+
+    return-void
+.end method

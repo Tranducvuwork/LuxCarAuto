@@ -1,0 +1,202 @@
+.class public abstract Lhp5;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final a:Ly62;
+
+.field public static final b:Lp81;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Lsi5;
+
+    const/16 v1, 0x13
+
+    invoke-direct {v0, v1}, Lsi5;-><init>(B)V
+
+    new-instance v1, Ly62;
+
+    const/4 v2, 0x1
+
+    invoke-direct {v1, v0, v2}, Ly62;-><init>(Lmp2;B)V
+
+    sput-object v1, Lhp5;->a:Ly62;
+
+    new-instance v0, Lp81;
+
+    const/16 v1, 0x9
+
+    invoke-direct {v0, v1}, Lp81;-><init>(B)V
+
+    sput-object v0, Lhp5;->b:Lp81;
+
+    return-void
+.end method
+
+.method public static final a(Lfg7;Landroid/content/Context;ZLjava/lang/CharSequence;Lck7;Lcp5;Lop2;)V
+    .locals 7
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x1c
+
+    if-lt v0, v1, :cond_0
+
+    if-eqz p3, :cond_0
+
+    if-eqz p4, :cond_0
+
+    if-eqz p5, :cond_0
+
+    instance-of v0, p5, Lgp5;
+
+    if-eqz v0, :cond_0
+
+    move-object v1, p5
+
+    check-cast v1, Lgp5;
+
+    iget-wide v4, p4, Lck7;->a:J
+
+    move-object v2, p0
+
+    move-object v3, p3
+
+    move-object v6, p6
+
+    invoke-virtual/range {v1 .. v6}, Lgp5;->a(Lfg7;Ljava/lang/CharSequence;JLop2;)V
+
+    iget-wide p4, p4, Lck7;->a:J
+
+    invoke-static/range {p0 .. p5}, Lyb9;->a(Lfg7;Landroid/content/Context;ZLjava/lang/CharSequence;J)V
+
+    return-void
+
+    :cond_0
+    move-object v6, p6
+
+    invoke-interface {v6, p0}, Lop2;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    if-eqz p3, :cond_1
+
+    if-eqz p4, :cond_1
+
+    iget-wide p4, p4, Lck7;->a:J
+
+    invoke-static/range {p0 .. p5}, Lyb9;->a(Lfg7;Landroid/content/Context;ZLjava/lang/CharSequence;J)V
+
+    :cond_1
+    return-void
+.end method
+
+.method public static final b(Lgm6;Lq04;Lzq2;I)Lcp5;
+    .locals 6
+
+    const v0, 0x19a9604b
+
+    invoke-virtual {p2, v0}, Lzq2;->d0(I)V
+
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x1c
+
+    const/4 v2, 0x0
+
+    if-ge v0, v1, :cond_0
+
+    invoke-virtual {p2, v2}, Lzq2;->s(Z)V
+
+    const/4 p0, 0x0
+
+    return-object p0
+
+    :cond_0
+    sget-object v0, Landroidx/compose/ui/platform/AndroidCompositionLocals_androidKt;->b:Ly62;
+
+    invoke-virtual {p2, v0}, Lzq2;->m(Lk16;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Landroid/content/Context;
+
+    sget-object v1, Lhp5;->a:Ly62;
+
+    invoke-virtual {p2, v1}, Lzq2;->m(Lk16;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lak1;
+
+    invoke-virtual {p2, v1}, Lzq2;->i(Ljava/lang/Object;)Z
+
+    move-result v3
+
+    invoke-virtual {p2, v0}, Lzq2;->i(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    or-int/2addr v3, v4
+
+    and-int/lit8 v4, p3, 0x70
+
+    xor-int/lit8 v4, v4, 0x30
+
+    const/16 v5, 0x20
+
+    if-le v4, v5, :cond_1
+
+    invoke-virtual {p2, p1}, Lzq2;->i(Ljava/lang/Object;)Z
+
+    move-result v4
+
+    if-nez v4, :cond_2
+
+    :cond_1
+    and-int/lit8 p3, p3, 0x30
+
+    if-ne p3, v5, :cond_3
+
+    :cond_2
+    const/4 p3, 0x1
+
+    goto :goto_0
+
+    :cond_3
+    move p3, v2
+
+    :goto_0
+    or-int/2addr v3, p3
+
+    invoke-virtual {p2}, Lzq2;->R()Ljava/lang/Object;
+
+    move-result-object p3
+
+    if-nez v3, :cond_4
+
+    sget-object v3, Lle1;->a:Lyy8;
+
+    if-ne p3, v3, :cond_5
+
+    :cond_4
+    sget-object p3, Lhp5;->b:Lp81;
+
+    invoke-virtual {p3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    new-instance p3, Lgp5;
+
+    invoke-direct {p3, v1, v0, p0, p1}, Lgp5;-><init>(Lak1;Landroid/content/Context;Lgm6;Lq04;)V
+
+    invoke-virtual {p2, p3}, Lzq2;->n0(Ljava/lang/Object;)V
+
+    :cond_5
+    check-cast p3, Lcp5;
+
+    invoke-virtual {p2, v2}, Lzq2;->s(Z)V
+
+    return-object p3
+.end method

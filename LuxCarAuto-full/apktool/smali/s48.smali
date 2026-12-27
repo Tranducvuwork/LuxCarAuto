@@ -53,7 +53,7 @@
 
     const-string v3, "web:tube"
 
-    const-string v4, "LuxTube"
+    const-string v4, "CarTube"
 
     const-string v5, "about:blank"
 
@@ -69,7 +69,7 @@
 
     const-string v4, "web:map"
 
-    const-string v5, "LuxMap"
+    const-string v5, "CarMap"
 
     const-string v6, "about:blank"
 

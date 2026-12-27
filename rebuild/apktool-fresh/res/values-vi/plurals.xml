@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="acct_days">
+        <item quantity="other">%d ngày</item>
+    </plurals>
+    <plurals name="acct_minutes">
+        <item quantity="other">%d phút</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="one">Tua nhanh %d giây</item>
+        <item quantity="other">Tua nhanh %d giây</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="one">Tua lại %d giây</item>
+        <item quantity="other">Tua lại %d giây</item>
+    </plurals>
+    <plurals name="home_perm_title">
+        <item quantity="other">Còn %1$d việc cần làm</item>
+    </plurals>
+    <plurals name="license_strip_days">
+        <item quantity="other">App còn hạn %d ngày</item>
+    </plurals>
+    <plurals name="trial_strip_days">
+        <item quantity="other">Đang dùng thử, còn %d ngày</item>
+    </plurals>
+</resources>

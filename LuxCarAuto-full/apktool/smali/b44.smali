@@ -37,7 +37,7 @@
 
     const-string v0, "User-Agent"
 
-    const-string v1, "LuxTube"
+    const-string v1, "CarTube"
 
     invoke-static {v0, v1}, Ljava/util/Collections;->singletonMap(Ljava/lang/Object;Ljava/lang/Object;)Ljava/util/Map;
 

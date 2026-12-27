@@ -911,19 +911,7 @@
 
     move-result-object p1
 
-    invoke-virtual {p1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    const-string p1, ".DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-
-    invoke-virtual {p0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p0
+    const-string p0, "com.carluxury.auto.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
 
     invoke-static {v3, p0}, Ld89;->b(Landroid/content/Context;Ljava/lang/String;)I
 

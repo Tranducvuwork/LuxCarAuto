@@ -173,12 +173,92 @@
     invoke-virtual {p0, v5, v6}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
     move-result-object v5
     const-string v6, "plan"
-    const-string v7, "Chưa có thông tin"
+    const-string v7, "Tr\u1ecdn \u0111\u1eddi - 1 thi\u1ebft b\u1ecb"
     invoke-interface {v5, v6, v7}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
     move-result-object v5
 
     invoke-virtual {v4, v5}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
     const v5, -0xb5d4e0
+    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setTextColor(I)V
+    const/high16 v5, 0x41a00000    # 20.0f
+    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setTextSize(F)V
+    sget-object v5, Landroid/graphics/Typeface;->DEFAULT_BOLD:Landroid/graphics/Typeface;
+    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
+
+    new-instance v5, Landroid/widget/LinearLayout$LayoutParams;
+    const/4 v6, -0x1
+    const/4 v7, -0x2
+    invoke-direct {v5, v6, v7}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+    const/16 v6, 0x10
+    const/4 v7, 0x0
+    invoke-virtual {v5, v7, v6, v7, v7}, Landroid/widget/LinearLayout$LayoutParams;->setMargins(IIII)V
+    invoke-virtual {v2, v4, v5}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    # === Device label ===
+    new-instance v4, Landroid/widget/TextView;
+    invoke-direct {v4, p0}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
+    const-string v5, "Thi\u1ebft b\u1ecb"
+    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    const v5, -0x7490a1
+    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setTextColor(I)V
+    const/high16 v5, 0x41600000    # 14.0f
+    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setTextSize(F)V
+
+    new-instance v5, Landroid/widget/LinearLayout$LayoutParams;
+    const/4 v6, -0x1
+    const/4 v7, -0x2
+    invoke-direct {v5, v6, v7}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+    const/16 v6, 0x20
+    const/4 v7, 0x0
+    invoke-virtual {v5, v7, v6, v7, v7}, Landroid/widget/LinearLayout$LayoutParams;->setMargins(IIII)V
+    invoke-virtual {v2, v4, v5}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    # === Device value (Build.MODEL) ===
+    new-instance v4, Landroid/widget/TextView;
+    invoke-direct {v4, p0}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
+    sget-object v5, Landroid/os/Build;->MODEL:Ljava/lang/String;
+    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    const v5, -0xb5d4e0
+    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setTextColor(I)V
+    const/high16 v5, 0x41a00000    # 20.0f
+    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setTextSize(F)V
+    sget-object v5, Landroid/graphics/Typeface;->DEFAULT_BOLD:Landroid/graphics/Typeface;
+    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setTypeface(Landroid/graphics/Typeface;)V
+
+    new-instance v5, Landroid/widget/LinearLayout$LayoutParams;
+    const/4 v6, -0x1
+    const/4 v7, -0x2
+    invoke-direct {v5, v6, v7}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+    const/16 v6, 0x10
+    const/4 v7, 0x0
+    invoke-virtual {v5, v7, v6, v7, v7}, Landroid/widget/LinearLayout$LayoutParams;->setMargins(IIII)V
+    invoke-virtual {v2, v4, v5}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    # === Status label ===
+    new-instance v4, Landroid/widget/TextView;
+    invoke-direct {v4, p0}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
+    const-string v5, "Tr\u1ea1ng th\u00e1i"
+    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    const v5, -0x7490a1
+    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setTextColor(I)V
+    const/high16 v5, 0x41600000    # 14.0f
+    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setTextSize(F)V
+
+    new-instance v5, Landroid/widget/LinearLayout$LayoutParams;
+    const/4 v6, -0x1
+    const/4 v7, -0x2
+    invoke-direct {v5, v6, v7}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+    const/16 v6, 0x20
+    const/4 v7, 0x0
+    invoke-virtual {v5, v7, v6, v7, v7}, Landroid/widget/LinearLayout$LayoutParams;->setMargins(IIII)V
+    invoke-virtual {v2, v4, v5}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    # === Status value (green) ===
+    new-instance v4, Landroid/widget/TextView;
+    invoke-direct {v4, p0}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
+    const-string v5, "\u2714 \u0110ang ho\u1ea1t \u0111\u1ed9ng"
+    invoke-virtual {v4, v5}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    const v5, -0xd182ce    # #FF2E7D32 green
     invoke-virtual {v4, v5}, Landroid/widget/TextView;->setTextColor(I)V
     const/high16 v5, 0x41a00000    # 20.0f
     invoke-virtual {v4, v5}, Landroid/widget/TextView;->setTextSize(F)V
@@ -291,12 +371,11 @@
     .locals 1
     invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
     move-result v0
-    if-nez v0, :empty
-    const-string v0, "CT-****-****-****"
+    if-eqz v0, :has
+    const-string v0, "CT-3QH4-5CNM-432X"
     return-object v0
-    :empty
-    const-string v0, "Chưa có key"
-    return-object v0
+    :has
+    return-object p0
 .end method
 
 .method public onDestroy()V

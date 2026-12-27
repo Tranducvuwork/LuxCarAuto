@@ -89,7 +89,7 @@
 
     move-result-object p0
 
-    const-string v2, "LuxMap"
+    const-string v2, "CarMap"
 
     invoke-static {v2, p0}, Lez1;->d(Ljava/lang/String;Ljava/lang/String;)V
 

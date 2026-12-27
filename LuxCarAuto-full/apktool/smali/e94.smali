@@ -1356,7 +1356,7 @@
     goto :goto_0
 
     :cond_0
-    const-string p1, "LuxCar"
+    const-string p1, "CarTube"
 
     invoke-virtual {v0, p0, p1}, Lnd;->x(Ljava/lang/String;Ljava/lang/String;)V
 

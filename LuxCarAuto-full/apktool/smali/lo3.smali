@@ -1385,7 +1385,11 @@
 
     invoke-direct/range {v24 .. v31}, Lri7;-><init>(Lj63;JLjava/lang/String;Ljava/lang/String;Ljava/util/List;Lwp2;)V
 
-    filled-new-array/range {v10 .. v17}, [Lri7;
+    # Skip UPDATE(v12), ABOUT(v15), BACKUP(v16): shift down
+    move-object/16 v12, v13
+    move-object/16 v13, v14
+    move-object/16 v14, v17
+    filled-new-array/range {v10 .. v14}, [Lri7;
 
     move-result-object v0
 
@@ -5455,7 +5459,7 @@
 
     move v0, v9
 
-    const-string v9, "LUXCAR"
+    const-string v9, "CARTUBE"
 
     move v2, v11
 

@@ -6669,7 +6669,7 @@
 
     const-string v28, "luxmap"
 
-    const-string v30, "LuxMap"
+    const-string v30, "CarMap"
 
     move-object/from16 v36, v32
 

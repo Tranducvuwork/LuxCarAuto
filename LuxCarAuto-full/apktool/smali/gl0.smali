@@ -2393,7 +2393,7 @@
 
     move-object/from16 v19, v0
 
-    const-string v0, "LuxTube"
+    const-string v0, "CarTube"
 
     move-object/from16 v20, v2
 

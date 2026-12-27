@@ -983,7 +983,7 @@
 
     sget-object v4, Lez1;->a:Ljava/io/File;
 
-    const-string v4, "LuxMap"
+    const-string v4, "CarMap"
 
     const-string v5, "car3d draw: "
 

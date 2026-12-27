@@ -209,6 +209,11 @@
 
     iput-object v1, p0, Lcom/carluxury/auto/ui/KeyEntryActivity;->editKey:Landroid/widget/EditText;
 
+    # === Auto-format watcher: insert dashes CT-XXXX-XXXX-XXXX ===
+    new-instance v2, Lcom/carluxury/auto/ui/KeyEntryActivity$KeyFormatWatcher;
+    invoke-direct {v2, v1}, Lcom/carluxury/auto/ui/KeyEntryActivity$KeyFormatWatcher;-><init>(Landroid/widget/EditText;)V
+    invoke-virtual {v1, v2}, Landroid/widget/EditText;->addTextChangedListener(Landroid/text/TextWatcher;)V
+
     new-instance v2, Landroid/widget/LinearLayout$LayoutParams;
     const/4 v3, -0x1
     const/4 v4, -0x2
@@ -399,22 +404,7 @@
     move-result-object v0
     invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
 
-    # Set luxcar_app_mode/choice = FULL to skip mode picker
-    const-string v0, "luxcar_app_mode"
-    const/4 v1, 0x0
-    invoke-virtual {p0, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
-    move-result-object v0
-    invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-    move-result-object v0
-    const-string v1, "choice"
-    const-string v2, "FULL"
-    invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-    move-result-object v0
-    invoke-interface {v0}, Landroid/content/SharedPreferences$Editor;->apply()V
-
-    # Set vt.b = true to skip mode init
-    const/4 v0, 0x1
-    sput-boolean v0, Lvt;->b:Z
+    # Let the mode picker appear so user chooses Pro or Lite
 
     new-instance v0, Landroid/content/Intent;
     const-class v1, Lcom/carluxury/auto/ui/MainActivity;

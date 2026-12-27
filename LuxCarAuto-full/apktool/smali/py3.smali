@@ -327,7 +327,7 @@
 .method public final getDeviceName()Ljava/lang/String;
     .locals 0
 
-    const-string p0, "LUXCAR"
+    const-string p0, "CARTUBE"
 
     return-object p0
 .end method

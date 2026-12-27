@@ -1,0 +1,428 @@
+.class public final Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+.super Lur2;
+.source "SourceFile"
+
+# interfaces
+.implements Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotificationOrBuilder;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "ChannelCloseNotification"
+.end annotation
+
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification$Builder;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lur2;",
+        "Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotificationOrBuilder;"
+    }
+.end annotation
+
+
+# static fields
+.field private static final DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+.field private static volatile PARSER:Lxg5;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lxg5;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    new-instance v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-direct {v0}, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;-><init>()V
+
+    sput-object v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    const-class v1, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-static {v1, v0}, Lur2;->registerDefaultInstance(Ljava/lang/Class;Lur2;)V
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lur2;-><init>()V
+
+    return-void
+.end method
+
+.method public static bridge synthetic f()Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+    .locals 1
+
+    sget-object v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    return-object v0
+.end method
+
+.method public static getDefaultInstance()Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+    .locals 1
+
+    sget-object v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    return-object v0
+.end method
+
+.method public static newBuilder()Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification$Builder;
+    .locals 1
+
+    sget-object v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-virtual {v0}, Lur2;->createBuilder()Lnr2;
+
+    move-result-object v0
+
+    check-cast v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification$Builder;
+
+    return-object v0
+.end method
+
+.method public static newBuilder(Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;)Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification$Builder;
+    .locals 1
+
+    .line 9
+    sget-object v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-virtual {v0, p0}, Lur2;->createBuilder(Lur2;)Lnr2;
+
+    move-result-object p0
+
+    check-cast p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification$Builder;
+
+    return-object p0
+.end method
+
+.method public static parseDelimitedFrom(Ljava/io/InputStream;)Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+    .locals 1
+
+    sget-object v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-static {v0, p0}, Lur2;->parseDelimitedFrom(Lur2;Ljava/io/InputStream;)Lur2;
+
+    move-result-object p0
+
+    check-cast p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    return-object p0
+.end method
+
+.method public static parseDelimitedFrom(Ljava/io/InputStream;Lpd2;)Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+    .locals 1
+
+    .line 9
+    sget-object v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-static {v0, p0, p1}, Lur2;->parseDelimitedFrom(Lur2;Ljava/io/InputStream;Lpd2;)Lur2;
+
+    move-result-object p0
+
+    check-cast p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    return-object p0
+.end method
+
+.method public static parseFrom(La91;)Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+    .locals 1
+
+    .line 16
+    sget-object v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-static {v0, p0}, Lur2;->parseFrom(Lur2;La91;)Lur2;
+
+    move-result-object p0
+
+    check-cast p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    return-object p0
+.end method
+
+.method public static parseFrom(La91;Lpd2;)Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+    .locals 1
+
+    .line 17
+    sget-object v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-static {v0, p0, p1}, Lur2;->parseFrom(Lur2;La91;Lpd2;)Lur2;
+
+    move-result-object p0
+
+    check-cast p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    return-object p0
+.end method
+
+.method public static parseFrom(Ljava/io/InputStream;)Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+    .locals 1
+
+    .line 14
+    sget-object v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-static {v0, p0}, Lur2;->parseFrom(Lur2;Ljava/io/InputStream;)Lur2;
+
+    move-result-object p0
+
+    check-cast p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    return-object p0
+.end method
+
+.method public static parseFrom(Ljava/io/InputStream;Lpd2;)Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+    .locals 1
+
+    .line 15
+    sget-object v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-static {v0, p0, p1}, Lur2;->parseFrom(Lur2;Ljava/io/InputStream;Lpd2;)Lur2;
+
+    move-result-object p0
+
+    check-cast p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    return-object p0
+.end method
+
+.method public static parseFrom(Ljava/nio/ByteBuffer;)Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+    .locals 1
+
+    sget-object v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-static {v0, p0}, Lur2;->parseFrom(Lur2;Ljava/nio/ByteBuffer;)Lur2;
+
+    move-result-object p0
+
+    check-cast p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    return-object p0
+.end method
+
+.method public static parseFrom(Ljava/nio/ByteBuffer;Lpd2;)Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+    .locals 1
+
+    .line 9
+    sget-object v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-static {v0, p0, p1}, Lur2;->parseFrom(Lur2;Ljava/nio/ByteBuffer;Lpd2;)Lur2;
+
+    move-result-object p0
+
+    check-cast p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    return-object p0
+.end method
+
+.method public static parseFrom(Lzn0;)Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+    .locals 1
+
+    .line 10
+    sget-object v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-static {v0, p0}, Lur2;->parseFrom(Lur2;Lzn0;)Lur2;
+
+    move-result-object p0
+
+    check-cast p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    return-object p0
+.end method
+
+.method public static parseFrom(Lzn0;Lpd2;)Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+    .locals 1
+
+    .line 11
+    sget-object v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-static {v0, p0, p1}, Lur2;->parseFrom(Lur2;Lzn0;Lpd2;)Lur2;
+
+    move-result-object p0
+
+    check-cast p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    return-object p0
+.end method
+
+.method public static parseFrom([B)Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+    .locals 1
+
+    .line 12
+    sget-object v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-static {v0, p0}, Lur2;->parseFrom(Lur2;[B)Lur2;
+
+    move-result-object p0
+
+    check-cast p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    return-object p0
+.end method
+
+.method public static parseFrom([BLpd2;)Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+    .locals 1
+
+    .line 13
+    sget-object v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-static {v0, p0, p1}, Lur2;->parseFrom(Lur2;[BLpd2;)Lur2;
+
+    move-result-object p0
+
+    check-cast p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    return-object p0
+.end method
+
+.method public static parser()Lxg5;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lxg5;"
+        }
+    .end annotation
+
+    sget-object v0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-virtual {v0}, Lur2;->getParserForType()Lxg5;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public final dynamicMethod(Ltr2;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
+
+    move-result p0
+
+    if-eqz p0, :cond_7
+
+    const/4 p1, 0x2
+
+    const/4 p2, 0x0
+
+    if-eq p0, p1, :cond_6
+
+    const/4 p1, 0x3
+
+    if-eq p0, p1, :cond_5
+
+    const/4 p1, 0x4
+
+    if-eq p0, p1, :cond_4
+
+    const/4 p1, 0x5
+
+    if-eq p0, p1, :cond_3
+
+    const/4 p1, 0x6
+
+    if-ne p0, p1, :cond_2
+
+    sget-object p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->PARSER:Lxg5;
+
+    if-nez p0, :cond_1
+
+    const-class p1, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    monitor-enter p1
+
+    :try_start_0
+    sget-object p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->PARSER:Lxg5;
+
+    if-nez p0, :cond_0
+
+    new-instance p0, Lpr2;
+
+    sget-object p2, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-direct {p0, p2}, Lpr2;-><init>(Lur2;)V
+
+    sput-object p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->PARSER:Lxg5;
+
+    :cond_0
+    monitor-exit p1
+
+    return-object p0
+
+    :goto_0
+    monitor-exit p1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    throw p0
+
+    :catchall_0
+    move-exception p0
+
+    goto :goto_0
+
+    :cond_1
+    return-object p0
+
+    :cond_2
+    throw p2
+
+    :cond_3
+    sget-object p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    return-object p0
+
+    :cond_4
+    new-instance p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification$Builder;
+
+    const/4 p1, 0x0
+
+    invoke-direct {p0, p1}, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification$Builder;-><init>(I)V
+
+    return-object p0
+
+    :cond_5
+    new-instance p0, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-direct {p0}, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;-><init>()V
+
+    return-object p0
+
+    :cond_6
+    const-string p0, "\u0001\u0000"
+
+    sget-object p1, Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;->DEFAULT_INSTANCE:Laap_protobuf/service/control/message/ChannelCloseNotificationOuterClass$ChannelCloseNotification;
+
+    invoke-static {p1, p0, p2}, Lur2;->newMessageInfo(Lnp4;Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+
+    :cond_7
+    const/4 p0, 0x1
+
+    invoke-static {p0}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
+
+    move-result-object p0
+
+    return-object p0
+.end method

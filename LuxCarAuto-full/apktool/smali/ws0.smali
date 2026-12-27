@@ -7069,7 +7069,7 @@
 
     const/16 v40, 0x78
 
-    const-string v32, "LUXCAR"
+    const-string v32, "CARTUBE"
 
     const/16 v34, 0x0
 

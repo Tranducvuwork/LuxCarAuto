@@ -59,17 +59,7 @@
 
     sget v4, Lcom/carluxury/launcher/stage/StageSurfaceProvider;->a:I
 
-    invoke-virtual {p1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
-
-    move-result-object v4
-
-    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    const-string v6, ".stagesurface"
-
-    invoke-virtual {v4, v6}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    move-result-object v4
+    const-string v4, "com.carluxury.auto.stagesurface"
 
     const-string v6, "trap \'\' HUP PIPE; for f in /acct/cgroup.procs /dev/cg2_bpf/cgroup.procs /sys/fs/cgroup/cgroup.procs; do (echo $$ > $f) 2>/dev/null && break; done; CLASSPATH=\'"
 

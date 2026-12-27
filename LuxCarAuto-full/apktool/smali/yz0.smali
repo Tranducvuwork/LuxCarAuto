@@ -9269,7 +9269,7 @@
 
     if-eqz v0, :cond_8
 
-    const-string v0, "LuxTube"
+    const-string v0, "CarTube"
 
     goto :goto_5
 

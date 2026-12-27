@@ -1,0 +1,172 @@
+.class public final Lux3;
+.super Lwx3;
+.source "SourceFile"
+
+
+# static fields
+.field public static final c:Ljava/lang/Class;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    sget-object v0, Ljava/util/Collections;->EMPTY_LIST:Ljava/util/List;
+
+    invoke-static {v0}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v0
+
+    sput-object v0, Lux3;->c:Ljava/lang/Class;
+
+    return-void
+.end method
+
+.method public static d(IJLjava/lang/Object;)Ljava/util/List;
+    .locals 3
+
+    invoke-static {p1, p2, p3}, Lmv7;->j(JLjava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Ljava/util/List;
+
+    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    instance-of v1, v0, Lnr3;
+
+    if-eqz v1, :cond_0
+
+    new-instance v0, Llr3;
+
+    invoke-direct {v0, p0}, Llr3;-><init>(I)V
+
+    goto :goto_0
+
+    :cond_0
+    instance-of v1, v0, Lmy5;
+
+    if-eqz v1, :cond_1
+
+    instance-of v1, v0, Lpd3;
+
+    if-eqz v1, :cond_1
+
+    check-cast v0, Lpd3;
+
+    invoke-interface {v0, p0}, Lpd3;->a(I)Lpd3;
+
+    move-result-object v0
+
+    goto :goto_0
+
+    :cond_1
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0, p0}, Ljava/util/ArrayList;-><init>(I)V
+
+    :goto_0
+    invoke-static {p3, v0, p1, p2}, Lmv7;->q(Ljava/lang/Object;Ljava/lang/Object;J)V
+
+    return-object v0
+
+    :cond_2
+    sget-object v1, Lux3;->c:Ljava/lang/Class;
+
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_3
+
+    new-instance v1, Ljava/util/ArrayList;
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v2
+
+    add-int/2addr v2, p0
+
+    invoke-direct {v1, v2}, Ljava/util/ArrayList;-><init>(I)V
+
+    invoke-virtual {v1, v0}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    invoke-static {p3, v1, p1, p2}, Lmv7;->q(Ljava/lang/Object;Ljava/lang/Object;J)V
+
+    return-object v1
+
+    :cond_3
+    instance-of v1, v0, Lvu7;
+
+    if-eqz v1, :cond_4
+
+    new-instance v1, Llr3;
+
+    check-cast v0, Lvu7;
+
+    iget-object v2, v0, Lvu7;->a:Llr3;
+
+    invoke-virtual {v2}, Llr3;->size()I
+
+    move-result v2
+
+    add-int/2addr v2, p0
+
+    invoke-direct {v1, v2}, Llr3;-><init>(I)V
+
+    invoke-virtual {v1, v0}, Llr3;->addAll(Ljava/util/Collection;)Z
+
+    invoke-static {p3, v1, p1, p2}, Lmv7;->q(Ljava/lang/Object;Ljava/lang/Object;J)V
+
+    return-object v1
+
+    :cond_4
+    instance-of v1, v0, Lmy5;
+
+    if-eqz v1, :cond_5
+
+    instance-of v1, v0, Lpd3;
+
+    if-eqz v1, :cond_5
+
+    move-object v1, v0
+
+    check-cast v1, Lpd3;
+
+    move-object v2, v1
+
+    check-cast v2, Lf3;
+
+    iget-boolean v2, v2, Lf3;->a:Z
+
+    if-nez v2, :cond_5
+
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v0
+
+    add-int/2addr v0, p0
+
+    invoke-interface {v1, v0}, Lpd3;->a(I)Lpd3;
+
+    move-result-object p0
+
+    invoke-static {p3, p0, p1, p2}, Lmv7;->q(Ljava/lang/Object;Ljava/lang/Object;J)V
+
+    return-object p0
+
+    :cond_5
+    return-object v0
+.end method

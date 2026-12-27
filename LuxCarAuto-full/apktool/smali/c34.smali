@@ -585,7 +585,7 @@
 
     const/16 v7, 0x57
 
-    const-string v8, "LuxMap"
+    const-string v8, "CarMap"
 
     invoke-static {v6, v0, v7, v8}, Lvc5;->A(Ljava/lang/String;Ljava/lang/Throwable;CLjava/lang/String;)V
 

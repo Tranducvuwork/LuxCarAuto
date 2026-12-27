@@ -1,0 +1,90 @@
+{
+ "id": "tet",
+ "version": 1,
+ "order": 70,
+ "name": {
+  "vi": "Xuân Tết",
+  "en": "Lunar Spring"
+ },
+ "tagline": {
+  "vi": "Đỏ thắm, hoa mai",
+  "en": "Red and blossoms"
+ },
+ "dark": {
+  "accent": "#FACC15",
+  "bg": [
+   "#2A0505",
+   "#4A0E0E"
+  ],
+  "panel": "#CC1A0606",
+  "panelHigh": "#E62A0C0C",
+  "text": "#FFF7E0",
+  "textDim": "#D6B9A0",
+  "dock": "#E6100404",
+  "cell": "#14FFFFFF",
+  "gridGlass": "#24FFFFFF",
+  "gridRim": "#1FFFFFFF",
+  "overlay": "#E6000000",
+  "menu": "#E62A0C0C",
+  "hairline": "#26FFFFFF",
+  "key": "#1FFFFFFF",
+  "ghost": "#33FFFFFF",
+  "scene": {
+   "kind": "blossom",
+   "colors": [
+    "#FACC15",
+    "#FFF3B0",
+    "#3B1F12",
+    "#B45309"
+   ],
+   "speed": 1,
+   "density": 1
+  },
+  "rim": "#4DFACC15",
+  "style": {
+   "radius": 10,
+   "corners": "round",
+   "font": "serif",
+   "icons": "circle",
+   "rimWidth": 1.5
+  }
+ },
+ "light": {
+  "accent": "#DB2777",
+  "bg": [
+   "#FFF1F2",
+   "#FDE6EE"
+  ],
+  "panel": "#D9FFFFFF",
+  "panelHigh": "#F2FFFFFF",
+  "text": "#14171C",
+  "textDim": "#5B6472",
+  "dock": "#E6FFF4F7",
+  "cell": "#0F000000",
+  "gridGlass": "#14000000",
+  "gridRim": "#1F000000",
+  "overlay": "#E6FFFFFF",
+  "menu": "#F2FFFFFF",
+  "hairline": "#1F000000",
+  "key": "#14000000",
+  "ghost": "#29000000",
+  "scene": {
+   "kind": "blossom",
+   "colors": [
+    "#F9A8D4",
+    "#FFFFFF",
+    "#5B3A29",
+    "#BE185D"
+   ],
+   "speed": 1,
+   "density": 1
+  },
+  "style": {
+   "radius": 10,
+   "corners": "round",
+   "font": "serif",
+   "icons": "circle",
+   "rimWidth": 1.5
+  }
+ }
+}

@@ -618,7 +618,7 @@
 
     const/16 v1, 0x57
 
-    const-string v2, "LuxMap"
+    const-string v2, "CarMap"
 
     invoke-static {v0, p0, v1, v2}, Lvc5;->A(Ljava/lang/String;Ljava/lang/Throwable;CLjava/lang/String;)V
 
@@ -683,7 +683,7 @@
 
     const/16 v1, 0x57
 
-    const-string v2, "LuxMap"
+    const-string v2, "CarMap"
 
     invoke-static {v0, p0, v1, v2}, Lvc5;->A(Ljava/lang/String;Ljava/lang/Throwable;CLjava/lang/String;)V
 
@@ -1003,7 +1003,7 @@
 
     const/16 v1, 0x57
 
-    const-string v2, "LuxMap"
+    const-string v2, "CarMap"
 
     invoke-static {v0, p0, v1, v2}, Lvc5;->A(Ljava/lang/String;Ljava/lang/Throwable;CLjava/lang/String;)V
 
@@ -2001,7 +2001,7 @@
 
     const/16 v1, 0x57
 
-    const-string v2, "LuxMap"
+    const-string v2, "CarMap"
 
     invoke-static {v0, p0, v1, v2}, Lvc5;->A(Ljava/lang/String;Ljava/lang/Throwable;CLjava/lang/String;)V
 
@@ -3281,7 +3281,7 @@
 
     const/16 v3, 0x57
 
-    const-string v5, "LuxMap"
+    const-string v5, "CarMap"
 
     if-eqz v2, :cond_1a
 
@@ -4760,7 +4760,7 @@
 
     move-result-object p0
 
-    const-string p1, "LuxMap"
+    const-string p1, "CarMap"
 
     invoke-static {p1, p0}, Lez1;->d(Ljava/lang/String;Ljava/lang/String;)V
 

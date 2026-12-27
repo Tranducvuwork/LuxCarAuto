@@ -19,7 +19,7 @@
 
     const/16 v1, 0x28
 
-    const-string v2, "LuxTube"
+    const-string v2, "CarTube"
 
     const-string v3, "AGPL-3.0"
 

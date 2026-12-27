@@ -134,7 +134,15 @@
 .method public static b()Z
     .locals 2
 
-    # FORCED: always return false (FULL mode, never LITE)
+    sget-object v0, Lvt;->g:Lgf5;
+    invoke-virtual {v0}, Lgf5;->getValue()Ljava/lang/Object;
+    move-result-object v0
+    check-cast v0, Ltt;
+    sget-object v1, Ltt;->a:Ltt;
+    if-ne v0, v1, :cond_notlite
+    const/4 v0, 0x1
+    return v0
+    :cond_notlite
     const/4 v0, 0x0
     return v0
 .end method
@@ -210,22 +218,7 @@
 
     move-result-object p1
 
-    # Auto-write choice=FULL to skip mode picker
-    const-string v0, "luxcar_app_mode"
-    const/4 v1, 0x0
-    invoke-virtual {p1, v0, v1}, Landroid/content/Context;->getSharedPreferences(Ljava/lang/String;I)Landroid/content/SharedPreferences;
-    move-result-object v0
-    const-string v2, "choice"
-    invoke-interface {v0, v2}, Landroid/content/SharedPreferences;->contains(Ljava/lang/String;)Z
-    move-result v2
-    if-nez v2, :cond_skip_write
-    invoke-interface {v0}, Landroid/content/SharedPreferences;->edit()Landroid/content/SharedPreferences$Editor;
-    move-result-object v2
-    const-string v3, "choice"
-    const-string v4, "FULL"
-    invoke-interface {v2, v3, v4}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
-    invoke-interface {v2}, Landroid/content/SharedPreferences$Editor;->commit()Z
-    :cond_skip_write
+    # Mode picker will ask user — don't force choice here
 
     const-string v0, "luxcar_app_mode"
 
@@ -445,7 +438,7 @@
 
     const-string v6, "choice"
 
-    const-string v7, "FULL"
+    const-string v7, "LITE"
 
     invoke-interface {v5, v6, v7}, Landroid/content/SharedPreferences$Editor;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
 

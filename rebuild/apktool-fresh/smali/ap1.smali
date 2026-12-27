@@ -1,0 +1,234 @@
+.class public final Lap1;
+.super Lpc7;
+.source "SourceFile"
+
+# interfaces
+.implements Lcq2;
+
+
+# instance fields
+.field public a:Lf76;
+
+.field public b:B
+
+.field public synthetic c:Ljava/lang/Object;
+
+.field public final synthetic d:Lf76;
+
+.field public final synthetic e:Lbp1;
+
+.field public final synthetic f:Ljava/lang/Object;
+
+.field public final synthetic g:Z
+
+
+# direct methods
+.method public constructor <init>(Lf76;Lbp1;Ljava/lang/Object;ZLyi1;)V
+    .locals 0
+
+    iput-object p1, p0, Lap1;->d:Lf76;
+
+    iput-object p2, p0, Lap1;->e:Lbp1;
+
+    iput-object p3, p0, Lap1;->f:Ljava/lang/Object;
+
+    iput-boolean p4, p0, Lap1;->g:Z
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p5}, Lpc7;-><init>(ILyi1;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;Lyi1;)Lyi1;
+    .locals 6
+
+    new-instance v0, Lap1;
+
+    iget-object v3, p0, Lap1;->f:Ljava/lang/Object;
+
+    iget-boolean v4, p0, Lap1;->g:Z
+
+    iget-object v1, p0, Lap1;->d:Lf76;
+
+    iget-object v2, p0, Lap1;->e:Lbp1;
+
+    move-object v5, p2
+
+    invoke-direct/range {v0 .. v5}, Lap1;-><init>(Lf76;Lbp1;Ljava/lang/Object;ZLyi1;)V
+
+    iput-object p1, v0, Lap1;->c:Ljava/lang/Object;
+
+    return-object v0
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lv95;
+
+    check-cast p2, Lyi1;
+
+    invoke-virtual {p0, p1, p2}, Lap1;->create(Ljava/lang/Object;Lyi1;)Lyi1;
+
+    move-result-object p0
+
+    check-cast p0, Lap1;
+
+    sget-object p1, Lmu7;->a:Lmu7;
+
+    invoke-virtual {p0, p1}, Lap1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 8
+
+    iget-byte v0, p0, Lap1;->b:B
+
+    const/4 v1, 0x0
+
+    iget-object v2, p0, Lap1;->f:Ljava/lang/Object;
+
+    iget-object v3, p0, Lap1;->e:Lbp1;
+
+    iget-object v4, p0, Lap1;->d:Lf76;
+
+    const/4 v5, 0x2
+
+    const/4 v6, 0x1
+
+    sget-object v7, Lmk1;->a:Lmk1;
+
+    if-eqz v0, :cond_2
+
+    if-eq v0, v6, :cond_1
+
+    if-ne v0, v5, :cond_0
+
+    invoke-static {p1}, Lud9;->d(Ljava/lang/Object;)V
+
+    goto :goto_1
+
+    :cond_0
+    const-string p0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-static {p0}, Lzf0;->q(Ljava/lang/String;)V
+
+    return-object v1
+
+    :cond_1
+    iget-object v0, p0, Lap1;->a:Lf76;
+
+    iget-object v6, p0, Lap1;->c:Ljava/lang/Object;
+
+    check-cast v6, Lv95;
+
+    invoke-static {p1}, Lud9;->d(Ljava/lang/Object;)V
+
+    goto :goto_0
+
+    :cond_2
+    invoke-static {p1}, Lud9;->d(Ljava/lang/Object;)V
+
+    iget-object p1, p0, Lap1;->c:Ljava/lang/Object;
+
+    check-cast p1, Lv95;
+
+    invoke-virtual {v3}, Lbp1;->a()Lyw6;
+
+    move-result-object v0
+
+    iput-object p1, p0, Lap1;->c:Ljava/lang/Object;
+
+    iput-object v4, p0, Lap1;->a:Lf76;
+
+    iput-byte v6, p0, Lap1;->b:B
+
+    iget-object v0, v0, Lyw6;->b:Lfn2;
+
+    iget-object v0, v0, Lfn2;->b:Ljava/lang/Object;
+
+    check-cast v0, Ljava/util/concurrent/atomic/AtomicInteger;
+
+    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicInteger;->incrementAndGet()I
+
+    move-result v0
+
+    new-instance v6, Ljava/lang/Integer;
+
+    invoke-direct {v6, v0}, Ljava/lang/Integer;-><init>(I)V
+
+    if-eq v6, v7, :cond_3
+
+    move-object v0, v6
+
+    move-object v6, p1
+
+    move-object p1, v0
+
+    move-object v0, v4
+
+    :goto_0
+    check-cast p1, Ljava/lang/Number;
+
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    move-result p1
+
+    iput p1, v0, Lf76;->a:I
+
+    iput-object v1, p0, Lap1;->c:Ljava/lang/Object;
+
+    iput-object v1, p0, Lap1;->a:Lf76;
+
+    iput-byte v5, p0, Lap1;->b:B
+
+    invoke-virtual {v6, v2, p0}, Lv95;->b(Ljava/lang/Object;Lzi1;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-ne p1, v7, :cond_4
+
+    :cond_3
+    return-object v7
+
+    :cond_4
+    :goto_1
+    iget-boolean p0, p0, Lap1;->g:Z
+
+    if-eqz p0, :cond_6
+
+    iget-object p0, v3, Lbp1;->g:Lt88;
+
+    new-instance p1, Lrn1;
+
+    if-eqz v2, :cond_5
+
+    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+
+    move-result v0
+
+    goto :goto_2
+
+    :cond_5
+    const/4 v0, 0x0
+
+    :goto_2
+    iget v1, v4, Lf76;->a:I
+
+    invoke-direct {p1, v2, v0, v1}, Lrn1;-><init>(Ljava/lang/Object;II)V
+
+    invoke-virtual {p0, p1}, Lt88;->F(Ln77;)V
+
+    :cond_6
+    sget-object p0, Lmu7;->a:Lmu7;
+
+    return-object p0
+.end method

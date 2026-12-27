@@ -1,0 +1,73 @@
+.class public interface abstract Lmk0;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final a:Llk0;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    sget-object v0, Llk0;->a:Llk0;
+
+    sput-object v0, Lmk0;->a:Llk0;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(FFF)F
+    .locals 1
+
+    sget-object p0, Lmk0;->a:Llk0;
+
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    add-float/2addr p2, p1
+
+    const/4 p0, 0x0
+
+    cmpl-float v0, p1, p0
+
+    if-ltz v0, :cond_0
+
+    cmpg-float v0, p2, p3
+
+    if-lez v0, :cond_1
+
+    :cond_0
+    cmpg-float v0, p1, p0
+
+    if-gez v0, :cond_2
+
+    cmpl-float v0, p2, p3
+
+    if-lez v0, :cond_2
+
+    :cond_1
+    return p0
+
+    :cond_2
+    invoke-static {p1}, Ljava/lang/Math;->abs(F)F
+
+    move-result p0
+
+    sub-float/2addr p2, p3
+
+    invoke-static {p2}, Ljava/lang/Math;->abs(F)F
+
+    move-result p3
+
+    cmpg-float p0, p0, p3
+
+    if-gez p0, :cond_3
+
+    return p1
+
+    :cond_3
+    return p2
+.end method

@@ -1,0 +1,143 @@
+.class public final Lmj;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final synthetic a:B
+
+
+# direct methods
+.method public synthetic constructor <init>(B)V
+    .locals 0
+
+    iput-byte p1, p0, Lmj;->a:B
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Ljava/lang/Object;Lvc5;)Liw7;
+    .locals 1
+
+    iget-byte p0, p0, Lmj;->a:B
+
+    packed-switch p0, :pswitch_data_0
+
+    check-cast p1, Ljava/lang/String;
+
+    invoke-static {p1}, Lxt8;->f(Ljava/lang/String;)Liw7;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_0
+    check-cast p1, Ljava/lang/Number;
+
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    move-result p0
+
+    iget-object p1, p2, Lvc5;->a:Landroid/content/Context;
+
+    :try_start_0
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p2
+
+    invoke-virtual {p2, p0}, Landroid/content/res/Resources;->getResourceEntryName(I)Ljava/lang/String;
+
+    move-result-object p2
+    :try_end_0
+    .catch Landroid/content/res/Resources$NotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+
+    if-eqz p2, :cond_0
+
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    const-string v0, "android.resource://"
+
+    invoke-direct {p2, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageName()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const/16 p1, 0x2f
+
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2, p0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lxt8;->f(Ljava/lang/String;)Liw7;
+
+    move-result-object p0
+
+    goto :goto_0
+
+    :catch_0
+    :cond_0
+    const/4 p0, 0x0
+
+    :goto_0
+    return-object p0
+
+    :pswitch_1
+    check-cast p1, Lfh5;
+
+    iget-object p0, p1, Lfh5;->a:Lao0;
+
+    invoke-virtual {p0}, Lao0;->q()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lxt8;->a(Ljava/lang/String;)Liw7;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_2
+    check-cast p1, Ljava/io/File;
+
+    invoke-virtual {p1}, Ljava/io/File;->getPath()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lxt8;->a(Ljava/lang/String;)Liw7;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_3
+    check-cast p1, Landroid/net/Uri;
+
+    invoke-virtual {p1}, Landroid/net/Uri;->toString()Ljava/lang/String;
+
+    move-result-object p0
+
+    invoke-static {p0}, Lxt8;->f(Ljava/lang/String;)Liw7;
+
+    move-result-object p0
+
+    return-object p0
+
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method

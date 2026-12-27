@@ -1,0 +1,49 @@
+{
+ "id": "obsidian",
+ "version": 1,
+ "order": 30,
+ "name": {
+  "vi": "Obsidian Vàng",
+  "en": "Obsidian Gold"
+ },
+ "tagline": {
+  "vi": "Đen và vàng",
+  "en": "Black and gold"
+ },
+ "dark": {
+  "accent": "#D4AF37",
+  "bg": [
+   "#050505",
+   "#121110"
+  ],
+  "panel": "#D90D0D0F",
+  "panelHigh": "#F21A1916",
+  "text": "#F5EBD3",
+  "textDim": "#A89D84",
+  "dock": "#F2050505",
+  "cell": "#14FFFFFF",
+  "gridGlass": "#24FFFFFF",
+  "gridRim": "#1FFFFFFF",
+  "overlay": "#E6000000",
+  "menu": "#F21A1916",
+  "hairline": "#26FFFFFF",
+  "key": "#1FFFFFFF",
+  "ghost": "#33FFFFFF",
+  "scene": {
+   "kind": "lux",
+   "colors": [
+    "#D4AF37"
+   ],
+   "speed": 1,
+   "density": 1
+  },
+  "rim": "#4DD4AF37",
+  "style": {
+   "radius": 6,
+   "corners": "round",
+   "font": "light",
+   "icons": "square",
+   "rimWidth": 1
+  }
+ }
+}

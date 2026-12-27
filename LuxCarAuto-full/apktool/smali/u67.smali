@@ -286649,7 +286649,7 @@
 
     :cond_1
     :goto_0
-    const-string v0, "LuxTube"
+    const-string v0, "CarTube"
 
     const/4 v1, 0x0
 

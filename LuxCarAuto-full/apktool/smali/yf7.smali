@@ -335,7 +335,7 @@
     sput-boolean v5, Lyf7;->e:Z
 
     :cond_3
-    const-string v0, "LUXCAR"
+    const-string v0, "CARTUBE"
 
     move-object/from16 v6, p2
 

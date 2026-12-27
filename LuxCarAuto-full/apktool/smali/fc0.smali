@@ -121,6 +121,10 @@
 .method public static b(Landroid/content/Context;Z)V
     .locals 2
 
+    # Bypass OTA update check - never trigger download or dialog
+    return-void
+
+    :unreachable_b
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     invoke-static {}, Lfc0;->a()Z
@@ -1087,6 +1091,11 @@
 .method public static g(Lcs7;)Z
     .locals 5
 
+    # Bypass update dialog - always return false
+    const/4 v0, 0x0
+    return v0
+
+    :unreachable_orig
     sget-object v0, Lcom/carluxury/auto/service/ProjectionService;->A0:Lox5;
 
     sget-object v0, Lcom/carluxury/auto/service/ProjectionService;->E0:Lh47;

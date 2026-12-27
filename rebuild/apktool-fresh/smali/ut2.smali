@@ -1,0 +1,691 @@
+.class public final Lut2;
+.super Lvt2;
+.source "SourceFile"
+
+
+# static fields
+.field public static final c:Ljava/lang/Object;
+
+.field public static final d:Lut2;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Ljava/lang/Object;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lut2;->c:Ljava/lang/Object;
+
+    new-instance v0, Lut2;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lut2;->d:Lut2;
+
+    return-void
+.end method
+
+.method public static d(Landroid/app/Activity;ILkk8;Landroid/content/DialogInterface$OnCancelListener;)Landroid/app/AlertDialog;
+    .locals 5
+
+    const/4 v0, 0x0
+
+    if-nez p1, :cond_0
+
+    return-object v0
+
+    :cond_0
+    new-instance v1, Landroid/util/TypedValue;
+
+    invoke-direct {v1}, Landroid/util/TypedValue;-><init>()V
+
+    invoke-virtual {p0}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
+
+    move-result-object v2
+
+    const v3, 0x1010309
+
+    const/4 v4, 0x1
+
+    invoke-virtual {v2, v3, v1, v4}, Landroid/content/res/Resources$Theme;->resolveAttribute(ILandroid/util/TypedValue;Z)Z
+
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v2
+
+    iget v1, v1, Landroid/util/TypedValue;->resourceId:I
+
+    invoke-virtual {v2, v1}, Landroid/content/res/Resources;->getResourceEntryName(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "Theme.Dialog.Alert"
+
+    invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_1
+
+    new-instance v0, Landroid/app/AlertDialog$Builder;
+
+    const/4 v1, 0x5
+
+    invoke-direct {v0, p0, v1}, Landroid/app/AlertDialog$Builder;-><init>(Landroid/content/Context;I)V
+
+    :cond_1
+    if-nez v0, :cond_2
+
+    new-instance v0, Landroid/app/AlertDialog$Builder;
+
+    invoke-direct {v0, p0}, Landroid/app/AlertDialog$Builder;-><init>(Landroid/content/Context;)V
+
+    :cond_2
+    invoke-static {p0, p1}, Ldk8;->b(Landroid/content/Context;I)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Landroid/app/AlertDialog$Builder;->setMessage(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
+
+    if-eqz p3, :cond_3
+
+    invoke-virtual {v0, p3}, Landroid/app/AlertDialog$Builder;->setOnCancelListener(Landroid/content/DialogInterface$OnCancelListener;)Landroid/app/AlertDialog$Builder;
+
+    :cond_3
+    invoke-virtual {p0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p3
+
+    if-eq p1, v4, :cond_6
+
+    const/4 v1, 0x2
+
+    if-eq p1, v1, :cond_5
+
+    const/4 v1, 0x3
+
+    if-eq p1, v1, :cond_4
+
+    const v1, 0x104000a
+
+    invoke-virtual {p3, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object p3
+
+    goto :goto_0
+
+    :cond_4
+    const v1, 0x7f1005d1
+
+    invoke-virtual {p3, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object p3
+
+    goto :goto_0
+
+    :cond_5
+    const v1, 0x7f1005db
+
+    invoke-virtual {p3, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object p3
+
+    goto :goto_0
+
+    :cond_6
+    const v1, 0x7f1005d4
+
+    invoke-virtual {p3, v1}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object p3
+
+    :goto_0
+    if-eqz p3, :cond_7
+
+    invoke-virtual {v0, p3, p2}, Landroid/app/AlertDialog$Builder;->setPositiveButton(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
+
+    :cond_7
+    invoke-static {p0, p1}, Ldk8;->c(Landroid/content/Context;I)Ljava/lang/String;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_8
+
+    invoke-virtual {v0, p0}, Landroid/app/AlertDialog$Builder;->setTitle(Ljava/lang/CharSequence;)Landroid/app/AlertDialog$Builder;
+
+    :cond_8
+    const-string p0, "Creating dialog for Google Play services availability issue. ConnectionResult="
+
+    invoke-static {p1, p0}, Lqi3;->h(ILjava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    invoke-direct {p1}, Ljava/lang/IllegalArgumentException;-><init>()V
+
+    const-string p2, "GoogleApiAvailability"
+
+    invoke-static {p2, p0, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    invoke-virtual {v0}, Landroid/app/AlertDialog$Builder;->create()Landroid/app/AlertDialog;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static e(Landroid/app/Activity;Landroid/app/AlertDialog;Ljava/lang/String;Landroid/content/DialogInterface$OnCancelListener;)V
+    .locals 3
+
+    const-string v0, "Cannot display null dialog"
+
+    const/4 v1, 0x0
+
+    :try_start_0
+    instance-of v2, p0, Lnn2;
+    :try_end_0
+    .catch Ljava/lang/NoClassDefFoundError; {:try_start_0 .. :try_end_0} :catch_0
+
+    if-eqz v2, :cond_1
+
+    check-cast p0, Lnn2;
+
+    iget-object p0, p0, Lnn2;->v:Lt88;
+
+    iget-object p0, p0, Lt88;->b:Ljava/lang/Object;
+
+    check-cast p0, Lmn2;
+
+    iget-object p0, p0, Lrn2;->d:Leo2;
+
+    new-instance v2, Lhc7;
+
+    invoke-direct {v2}, Lhc7;-><init>()V
+
+    invoke-static {p1, v0}, Lmb9;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p1, v1}, Landroid/app/Dialog;->setOnCancelListener(Landroid/content/DialogInterface$OnCancelListener;)V
+
+    invoke-virtual {p1, v1}, Landroid/app/Dialog;->setOnDismissListener(Landroid/content/DialogInterface$OnDismissListener;)V
+
+    iput-object p1, v2, Lhc7;->q:Landroid/app/AlertDialog;
+
+    if-eqz p3, :cond_0
+
+    iput-object p3, v2, Lhc7;->r:Landroid/content/DialogInterface$OnCancelListener;
+
+    :cond_0
+    const/4 p1, 0x0
+
+    iput-boolean p1, v2, Lsx1;->m:Z
+
+    const/4 p3, 0x1
+
+    iput-boolean p3, v2, Lsx1;->n:Z
+
+    new-instance v0, Lcc0;
+
+    invoke-direct {v0, p0}, Lcc0;-><init>(Ldo2;)V
+
+    iput-boolean p3, v0, Lcc0;->o:Z
+
+    invoke-virtual {v0, p1, v2, p2}, Lcc0;->f(ILkn2;Ljava/lang/String;)V
+
+    invoke-virtual {v0, p1, p3}, Lcc0;->e(ZZ)I
+
+    return-void
+
+    :catch_0
+    :cond_1
+    invoke-virtual {p0}, Landroid/app/Activity;->getFragmentManager()Landroid/app/FragmentManager;
+
+    move-result-object p0
+
+    new-instance v2, Lka2;
+
+    invoke-direct {v2}, Landroid/app/DialogFragment;-><init>()V
+
+    invoke-static {p1, v0}, Lmb9;->g(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-virtual {p1, v1}, Landroid/app/Dialog;->setOnCancelListener(Landroid/content/DialogInterface$OnCancelListener;)V
+
+    invoke-virtual {p1, v1}, Landroid/app/Dialog;->setOnDismissListener(Landroid/content/DialogInterface$OnDismissListener;)V
+
+    iput-object p1, v2, Lka2;->a:Landroid/app/AlertDialog;
+
+    if-eqz p3, :cond_2
+
+    iput-object p3, v2, Lka2;->b:Landroid/content/DialogInterface$OnCancelListener;
+
+    :cond_2
+    invoke-virtual {v2, p0, p2}, Landroid/app/DialogFragment;->show(Landroid/app/FragmentManager;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(ILandroid/content/Context;Ljava/lang/String;)Landroid/content/Intent;
+    .locals 0
+
+    invoke-super {p0, p1, p2, p3}, Lvt2;->a(ILandroid/content/Context;Ljava/lang/String;)Landroid/content/Intent;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public final c(Lcom/google/android/gms/common/api/GoogleApiActivity;ILcom/google/android/gms/common/api/GoogleApiActivity;)V
+    .locals 2
+
+    const-string v0, "d"
+
+    invoke-super {p0, p2, p1, v0}, Lvt2;->a(ILandroid/content/Context;Ljava/lang/String;)Landroid/content/Intent;
+
+    move-result-object p0
+
+    new-instance v0, Lkk8;
+
+    const/4 v1, 0x0
+
+    invoke-direct {v0, p0, p1, v1}, Lkk8;-><init>(Landroid/content/Intent;Ljava/lang/Object;B)V
+
+    invoke-static {p1, p2, v0, p3}, Lut2;->d(Landroid/app/Activity;ILkk8;Landroid/content/DialogInterface$OnCancelListener;)Landroid/app/AlertDialog;
+
+    move-result-object p0
+
+    if-nez p0, :cond_0
+
+    return-void
+
+    :cond_0
+    const-string p2, "GooglePlayServicesErrorDialog"
+
+    invoke-static {p1, p0, p2, p3}, Lut2;->e(Landroid/app/Activity;Landroid/app/AlertDialog;Ljava/lang/String;Landroid/content/DialogInterface$OnCancelListener;)V
+
+    return-void
+.end method
+
+.method public final f(Landroid/content/Context;ILandroid/app/PendingIntent;)V
+    .locals 9
+
+    const-string v0, "GMS core API Availability. ConnectionResult="
+
+    const-string v1, ", tag=null"
+
+    invoke-static {p2, v0, v1}, Lqi3;->i(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v1, Ljava/lang/IllegalArgumentException;
+
+    invoke-direct {v1}, Ljava/lang/IllegalArgumentException;-><init>()V
+
+    const-string v2, "GoogleApiAvailability"
+
+    invoke-static {v2, v0, v1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    const/16 v0, 0x12
+
+    const/4 v1, 0x1
+
+    if-ne p2, v0, :cond_0
+
+    new-instance p2, Lmk8;
+
+    invoke-direct {p2, p0, p1}, Lmk8;-><init>(Lut2;Landroid/content/Context;)V
+
+    const-wide/32 p0, 0x1d4c0
+
+    invoke-virtual {p2, v1, p0, p1}, Landroid/os/Handler;->sendEmptyMessageDelayed(IJ)Z
+
+    return-void
+
+    :cond_0
+    const/4 p0, 0x6
+
+    if-nez p3, :cond_2
+
+    if-ne p2, p0, :cond_1
+
+    const-string p0, "GoogleApiAvailability"
+
+    const-string p1, "Missing resolution for ConnectionResult.RESOLUTION_REQUIRED. Call GoogleApiAvailability#showErrorNotification(Context, ConnectionResult) instead."
+
+    invoke-static {p0, p1}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+
+    :cond_1
+    return-void
+
+    :cond_2
+    if-ne p2, p0, :cond_3
+
+    const-string v0, "common_google_play_services_resolution_required_title"
+
+    invoke-static {p1, v0}, Ldk8;->e(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v0
+
+    goto :goto_0
+
+    :cond_3
+    invoke-static {p1, p2}, Ldk8;->c(Landroid/content/Context;I)Ljava/lang/String;
+
+    move-result-object v0
+
+    :goto_0
+    const v2, 0x7f1005d8
+
+    if-nez v0, :cond_4
+
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v2}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    :cond_4
+    if-eq p2, p0, :cond_5
+
+    const/16 p0, 0x13
+
+    if-eq p2, p0, :cond_5
+
+    invoke-static {p1, p2}, Ldk8;->b(Landroid/content/Context;I)Ljava/lang/String;
+
+    move-result-object p0
+
+    goto :goto_1
+
+    :cond_5
+    invoke-static {p1}, Ldk8;->a(Landroid/content/Context;)Ljava/lang/String;
+
+    move-result-object p0
+
+    const-string v3, "common_google_play_services_resolution_required_text"
+
+    invoke-static {p1, v3, p0}, Ldk8;->d(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p0
+
+    :goto_1
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v3
+
+    const-string v4, "notification"
+
+    invoke-virtual {p1, v4}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    move-result-object v4
+
+    invoke-static {v4}, Lmb9;->f(Ljava/lang/Object;)V
+
+    check-cast v4, Landroid/app/NotificationManager;
+
+    new-instance v5, Lv35;
+
+    const/4 v6, 0x0
+
+    invoke-direct {v5, p1, v6}, Lv35;-><init>(Landroid/content/Context;Ljava/lang/String;)V
+
+    iput-boolean v1, v5, Lv35;->n:Z
+
+    const/16 v6, 0x10
+
+    invoke-virtual {v5, v6, v1}, Lv35;->e(IZ)V
+
+    invoke-static {v0}, Lv35;->c(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+
+    move-result-object v0
+
+    iput-object v0, v5, Lv35;->e:Ljava/lang/CharSequence;
+
+    new-instance v0, Lu35;
+
+    const/4 v6, 0x0
+
+    invoke-direct {v0, v6}, Lu35;-><init>(B)V
+
+    invoke-static {p0}, Lv35;->c(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+
+    move-result-object v7
+
+    iput-object v7, v0, Lu35;->f:Ljava/lang/Object;
+
+    invoke-virtual {v5, v0}, Lv35;->g(Lx45;)V
+
+    invoke-virtual {p1}, Landroid/content/Context;->getPackageManager()Landroid/content/pm/PackageManager;
+
+    move-result-object v0
+
+    sget-object v7, Li99;->a:Ljava/lang/Boolean;
+
+    if-nez v7, :cond_6
+
+    const-string v7, "android.hardware.type.watch"
+
+    invoke-virtual {v0, v7}, Landroid/content/pm/PackageManager;->hasSystemFeature(Ljava/lang/String;)Z
+
+    move-result v0
+
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    move-result-object v7
+
+    sput-object v7, Li99;->a:Ljava/lang/Boolean;
+
+    :cond_6
+    invoke-virtual {v7}, Ljava/lang/Boolean;->booleanValue()Z
+
+    move-result v0
+
+    const/4 v7, 0x2
+
+    if-eqz v0, :cond_8
+
+    invoke-virtual {p1}, Landroid/content/Context;->getApplicationInfo()Landroid/content/pm/ApplicationInfo;
+
+    move-result-object p0
+
+    iget p0, p0, Landroid/content/pm/ApplicationInfo;->icon:I
+
+    iget-object v0, v5, Lv35;->v:Landroid/app/Notification;
+
+    iput p0, v0, Landroid/app/Notification;->icon:I
+
+    iput-byte v7, v5, Lv35;->i:B
+
+    invoke-static {p1}, Li99;->b(Landroid/content/Context;)Z
+
+    move-result p0
+
+    if-eqz p0, :cond_7
+
+    const p0, 0x7f1005e4
+
+    invoke-virtual {v3, p0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object p0
+
+    const v0, 0x7f080076
+
+    invoke-virtual {v5, v0, p0, p3}, Lv35;->a(ILjava/lang/String;Landroid/app/PendingIntent;)V
+
+    goto :goto_2
+
+    :cond_7
+    iput-object p3, v5, Lv35;->g:Landroid/app/PendingIntent;
+
+    goto :goto_2
+
+    :cond_8
+    const v0, 0x108008a
+
+    iget-object v8, v5, Lv35;->v:Landroid/app/Notification;
+
+    iput v0, v8, Landroid/app/Notification;->icon:I
+
+    invoke-virtual {v3, v2}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object v0
+
+    iget-object v2, v5, Lv35;->v:Landroid/app/Notification;
+
+    invoke-static {v0}, Lv35;->c(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+
+    move-result-object v0
+
+    iput-object v0, v2, Landroid/app/Notification;->tickerText:Ljava/lang/CharSequence;
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v2
+
+    iget-object v0, v5, Lv35;->v:Landroid/app/Notification;
+
+    iput-wide v2, v0, Landroid/app/Notification;->when:J
+
+    iput-object p3, v5, Lv35;->g:Landroid/app/PendingIntent;
+
+    invoke-static {p0}, Lv35;->c(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
+
+    move-result-object p0
+
+    iput-object p0, v5, Lv35;->f:Ljava/lang/CharSequence;
+
+    :goto_2
+    sget-object p0, Lut2;->c:Ljava/lang/Object;
+
+    monitor-enter p0
+
+    :try_start_0
+    monitor-exit p0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    const-string p0, "com.google.android.gms.availability"
+
+    invoke-virtual {v4, p0}, Landroid/app/NotificationManager;->getNotificationChannel(Ljava/lang/String;)Landroid/app/NotificationChannel;
+
+    move-result-object p3
+
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object p1
+
+    const v0, 0x7f1005d7
+
+    invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+
+    move-result-object p1
+
+    if-nez p3, :cond_9
+
+    new-instance p3, Landroid/app/NotificationChannel;
+
+    const/4 v0, 0x4
+
+    invoke-direct {p3, p0, p1, v0}, Landroid/app/NotificationChannel;-><init>(Ljava/lang/String;Ljava/lang/CharSequence;I)V
+
+    invoke-virtual {v4, p3}, Landroid/app/NotificationManager;->createNotificationChannel(Landroid/app/NotificationChannel;)V
+
+    goto :goto_3
+
+    :cond_9
+    invoke-virtual {p3}, Landroid/app/NotificationChannel;->getName()Ljava/lang/CharSequence;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->contentEquals(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    if-nez v0, :cond_a
+
+    invoke-virtual {p3, p1}, Landroid/app/NotificationChannel;->setName(Ljava/lang/CharSequence;)V
+
+    invoke-virtual {v4, p3}, Landroid/app/NotificationManager;->createNotificationChannel(Landroid/app/NotificationChannel;)V
+
+    :cond_a
+    :goto_3
+    iput-object p0, v5, Lv35;->r:Ljava/lang/String;
+
+    invoke-virtual {v5}, Lv35;->b()Landroid/app/Notification;
+
+    move-result-object p0
+
+    if-eq p2, v1, :cond_b
+
+    if-eq p2, v7, :cond_b
+
+    const/4 p1, 0x3
+
+    if-eq p2, p1, :cond_b
+
+    const p1, 0x9b6d
+
+    goto :goto_4
+
+    :cond_b
+    sget-object p1, Lhu2;->a:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    invoke-virtual {p1, v6}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
+
+    const/16 p1, 0x28c4
+
+    :goto_4
+    invoke-virtual {v4, p1, p0}, Landroid/app/NotificationManager;->notify(ILandroid/app/Notification;)V
+
+    return-void
+
+    :goto_5
+    :try_start_1
+    monitor-exit p0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    throw p1
+
+    :catchall_0
+    move-exception p1
+
+    goto :goto_5
+.end method
+
+.method public final g(Landroid/app/Activity;Liv3;ILandroid/content/DialogInterface$OnCancelListener;)V
+    .locals 2
+
+    const-string v0, "d"
+
+    invoke-super {p0, p3, p1, v0}, Lvt2;->a(ILandroid/content/Context;Ljava/lang/String;)Landroid/content/Intent;
+
+    move-result-object p0
+
+    new-instance v0, Lkk8;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, p0, p2, v1}, Lkk8;-><init>(Landroid/content/Intent;Ljava/lang/Object;B)V
+
+    invoke-static {p1, p3, v0, p4}, Lut2;->d(Landroid/app/Activity;ILkk8;Landroid/content/DialogInterface$OnCancelListener;)Landroid/app/AlertDialog;
+
+    move-result-object p0
+
+    if-nez p0, :cond_0
+
+    return-void
+
+    :cond_0
+    const-string p2, "GooglePlayServicesErrorDialog"
+
+    invoke-static {p1, p0, p2, p4}, Lut2;->e(Landroid/app/Activity;Landroid/app/AlertDialog;Ljava/lang/String;Landroid/content/DialogInterface$OnCancelListener;)V
+
+    return-void
+.end method

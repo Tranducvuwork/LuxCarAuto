@@ -7837,7 +7837,7 @@
 
     const v26, 0x3ffaa
 
-    const-string v2, "LUXCAR"
+    const-string v2, "CARTUBE"
 
     move-object v12, v3
 
@@ -9164,7 +9164,7 @@
 
     const/16 v10, 0x68
 
-    const-string v2, "LUXCAR"
+    const-string v2, "CARTUBE"
 
     const/4 v4, 0x0
 

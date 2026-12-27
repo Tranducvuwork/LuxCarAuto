@@ -1,0 +1,60 @@
+.class public final Lhb9;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lx65;
+
+
+# static fields
+.field public static final a:Lhb9;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
+
+    new-instance v0, Lhb9;
+
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    sput-object v0, Lhb9;->a:Lhb9;
+
+    new-instance v0, Lrp8;
+
+    const/4 v1, 0x1
+
+    invoke-direct {v0, v1}, Lrp8;-><init>(I)V
+
+    const-class v1, Llq8;
+
+    invoke-static {v1, v0}, Lz28;->f(Ljava/lang/Class;Lrp8;)Ljava/util/HashMap;
+
+    move-result-object v0
+
+    const/4 v2, 0x2
+
+    invoke-static {v0, v2}, Lz28;->i(Ljava/util/HashMap;I)Lrp8;
+
+    move-result-object v0
+
+    invoke-static {v1, v0}, Lz28;->f(Ljava/lang/Class;Lrp8;)Ljava/util/HashMap;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lz28;->m(Ljava/util/HashMap;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final synthetic a(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
+
+    invoke-static {p1}, Lde5;->k(Ljava/lang/Object;)Ljava/lang/ClassCastException;
+
+    move-result-object p0
+
+    throw p0
+.end method

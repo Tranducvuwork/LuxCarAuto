@@ -472,7 +472,7 @@
 
     const/16 v2, 0x57
 
-    const-string v3, "LuxMap"
+    const-string v3, "CarMap"
 
     invoke-static {v2, v3, v1}, Lez1;->a(CLjava/lang/String;Ljava/lang/String;)V
 
