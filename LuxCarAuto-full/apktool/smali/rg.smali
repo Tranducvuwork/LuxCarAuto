@@ -903,13 +903,7 @@
 
     if-eqz p4, :cond_5
 
-    new-instance p0, Ljava/lang/StringBuilder;
-
-    invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v3}, Landroid/content/Context;->getApplicationContext()Landroid/content/Context;
-
-    move-result-object p1
+    const-string p1, ".DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
 
     const-string p0, "com.carluxury.auto.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
 
